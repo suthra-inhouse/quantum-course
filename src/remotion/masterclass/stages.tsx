@@ -167,7 +167,7 @@ export const CardsStage: React.FC<StageProps> = ({ t, w, h, scene, spec }) => {
       <T x={60} y={92} size={TYPE_MC.subtitle} weight={600} color={MC.muted} opacity={p0}>{spec.kicker ?? ''}</T>
       {steps.map((s, i) => {
         const at = cueAt(t, sc[i] ?? i);
-        const p = prog(t, at, 20);
+        const p = prog(t, at, 10);
         const nextAt = i + 1 < steps.length ? cueAt(t, sc[i + 1] ?? i + 1) : t.end;
         const active = t.frame >= at && t.frame < nextAt;
         const r = Math.floor(i / cols), c = i % cols;
@@ -176,7 +176,7 @@ export const CardsStage: React.FC<StageProps> = ({ t, w, h, scene, spec }) => {
         const y = 140 + r * (ch + gw);
         const col = colors[i % colors.length];
         return (
-          <g key={i} opacity={0.25 + 0.75 * p} transform={`translate(0 ${(1 - p) * 16})`}>
+          <g key={i} opacity={0.45 + 0.55 * p} transform={`translate(0 ${(1 - p) * 12})`}>
             <Card x={x} y={y} w={cw} h={ch} color={col} fill={active ? 0.16 : 0.06} edge={active ? 1.6 : 0.8} />
             <T x={x + 30} y={y + 50} size={TYPE_MC.small} color={col} weight={700}>{String(i + 1).padStart(2, '0')}</T>
             {glyphs[i] && <T x={x + cw / 2} y={y + ch * 0.46} size={fitSize(glyphs[i], 52, cw - 50, true)} anchor="middle" math color={col}>{glyphs[i]}</T>}
@@ -738,72 +738,74 @@ export const InnerProductStage: React.FC<StageProps> = ({ t, w, spec }) => {
   );
 };
 
-// ═══ F · knowledge check (question + visible thinking time) ═══════════════════════════════════════════
+// ═══ F · knowledge check (question + quiet thinking progress bar) ═════════════════════════════════════════
 export const CheckStage: React.FC<StageProps & { qCue: number }> = ({ t, w, h, scene, qCue }) => {
-  const p0 = prog(t, t.start, 18);
-  const pq = prog(t, t.start + 4, 18);
+  const p0 = prog(t, t.start, 8);
+  const pq = prog(t, t.start + 3, 8);
   const qEnd = cueAt(t, qCue + 1) > cueAt(t, qCue) ? cueAt(t, qCue + 1) : t.end;
   const holdStart = t.holdEnd !== undefined ? t.holdEnd - 120 : qEnd;
   const think = t.holdEnd !== undefined ? interpolate(t.frame, [holdStart, t.holdEnd], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }) : 0;
-  const R = 64, C = 2 * Math.PI * R;
   const rawQ = String(scene.subheading ?? scene.question ?? scene.heading ?? '').trim();
   const qText = rawQ && !rawQ.endsWith('?') ? `${rawQ}?` : rawQ;
-  const qSize = qText.length > 55 ? 36 : 44;
-  const qLines = wrapText(qText, qSize, w - 240, true, 600).slice(0, 3);
+  const qSize = qText.length > 65 ? 42 : 48;
+  const qLines = wrapText(qText, qSize, w - 220, true, 600).slice(0, 3);
   const hint = scene.formula ? `Given: ${scene.formula}` : scene.section ? `Topic: ${scene.section}` : 'Predict the result before the reveal';
+  const barW = Math.min(640, w - 240);
+  const barX = (w - barW) / 2;
+  const barY = Math.min(h - 90, 660);
   return (
     <g>
-      <T x={w / 2} y={132} size={TYPE_MC.small} anchor="middle" color={MC.amber} weight={700} opacity={p0}>KNOWLEDGE CHECK</T>
-      <T x={w / 2} y={184} size={TYPE_MC.subtitle} anchor="middle" color={MC.muted} opacity={p0}>{scene.heading ?? ''}</T>
-      <g opacity={pq} transform={`translate(0 ${(1 - pq) * 24})`}>
-        <Card x={80} y={240} w={w - 160} h={260} color={MC.amber} fill={0.1} edge={1.6} r={24} />
+      <T x={w / 2} y={96} size={TYPE_MC.small} anchor="middle" color={MC.amber} weight={700} opacity={p0}>KNOWLEDGE CHECK</T>
+      <T x={w / 2} y={152} size={fitSize(scene.heading ?? '', TYPE_MC.subtitle, w - 160, false, 600)} anchor="middle" color={MC.muted} opacity={p0}>{scene.heading ?? ''}</T>
+      <g opacity={pq} transform={`translate(0 ${(1 - pq) * 14})`}>
+        <Card x={80} y={200} w={w - 160} h={270} color={MC.amber} fill={0.1} edge={1.6} r={22} />
         {qLines.map((ln, idx) => (
-          <T key={idx} x={w / 2} y={325 + idx * (qSize * 1.32) + (qLines.length === 1 ? 45 : 0)} size={qSize} anchor="middle" math weight={600}>{ln}</T>
+          <T key={idx} x={w / 2} y={288 + idx * (qSize * 1.3) + (qLines.length === 1 ? 45 : 0)} size={qSize} anchor="middle" math weight={600} color={MC.text}>{ln}</T>
         ))}
       </g>
       <g opacity={pq}>
-        <Card x={80} y={536} w={w - 160} h={90} color={MC.cyan} fill={0.07} edge={1.2} r={16} />
-        <T x={w / 2} y={590} size={25} anchor="middle" color={MC.muted}>{hint}</T>
+        <Card x={80} y={500} w={w - 160} h={84} color={MC.cyan} fill={0.07} edge={1.2} r={14} />
+        <T x={w / 2} y={552} size={fitSize(hint, 30, w - 200, true, 500)} anchor="middle" math color={MC.muted}>{hint}</T>
       </g>
       <g opacity={pq}>
-        <circle cx={w / 2} cy={740} r={R} fill="none" stroke={MC.panelEdge} strokeWidth={10} />
-        <circle cx={w / 2} cy={740} r={R} fill="none" stroke={MC.amber} strokeWidth={10} strokeLinecap="round" strokeDasharray={`${C * Math.max(0.03, think)} ${C}`} transform={`rotate(-90 ${w / 2} 740)`} />
-        <T x={w / 2} y={752} size={TYPE_MC.label} anchor="middle" color={MC.amber} weight={600}>{String(Math.max(1, Math.ceil(4 * (1 - think))))}</T>
-        <T x={w / 2} y={845} size={TYPE_MC.small} anchor="middle" color={MC.muted}>pause and predict before the reveal…</T>
+        <rect x={barX} y={barY} width={barW} height={10} rx={5} fill={MC.panelEdge} />
+        <rect x={barX} y={barY} width={barW * Math.max(0.03, think)} height={10} rx={5} fill={MC.amber} />
+        <T x={w / 2} y={barY + 42} size={TYPE_MC.small} anchor="middle" color={MC.muted}>Thinking interval — predict before the reveal</T>
       </g>
     </g>
   );
 };
 
 // ═══ G · outro ═════════════════════════════════════════════════════════════════════════════════════════════
-export const OutroStage: React.FC<StageProps> = ({ t, w, scene, spec }) => {
-  const p0 = prog(t, cueAt(t, 0), 24), p1 = prog(t, cueAt(t, 1), 24);
+export const OutroStage: React.FC<StageProps> = ({ t, w, h, scene, spec }) => {
+  const p0 = prog(t, cueAt(t, 0), 10), p1 = prog(t, cueAt(t, 1), 10);
   const matrix = spec?.picture === 'matrix'; // only when the next class is about matrices
   const turn = prog(t, cueAt(t, 0) + 30, 50);
-  const O: [number, number] = [w - 300, 400];
+  const O: [number, number] = [w - 280, 340];
   const a0 = (20 * Math.PI) / 180, a1 = (75 * Math.PI) / 180;
-  const ang = lerp(a0, a1, turn), len = lerp(170, 200, turn);
-  const head = wrapText(String(scene.headline ?? '').replace(/^Next:\s*/, ''), 68, matrix ? w - 640 : w - 160, false, 700);
-  const cta = wrapText(String(scene.callToAction ?? '').replace(/^(Practi[sc]e|Homework):\s*/, '').replace(/^[a-z]/, (c) => c.toUpperCase()), 38, w - 240, true);
+  const ang = lerp(a0, a1, turn), len = lerp(160, 190, turn);
+  const head = wrapText(String(scene.headline ?? '').replace(/^Next:\s*/, ''), 64, matrix ? w - 600 : w - 140, false, 700);
+  const cta = wrapText(String(scene.callToAction ?? '').replace(/^(Practi[sc]e|Homework):\s*/, '').replace(/^[a-z]/, (c) => c.toUpperCase()), 38, w - 220, true);
+  const ctaY = Math.min(h - 240, 440);
   return (
     <g>
-      <T x={80} y={170} size={26} color={MC.cyan} weight={700} opacity={p0}>NEXT CLASS</T>
-      {head.map((l, i) => <T key={i} x={80} y={250 + i * 82} size={68} weight={700} opacity={p0}>{l}</T>)}
-      <T x={80} y={230 + head.length * 82} size={TYPE_MC.subtitle} color={MC.muted} opacity={p0}>{scene.subtext ?? ''}</T>
+      <T x={64} y={110} size={26} color={MC.cyan} weight={700} opacity={p0}>NEXT CLASS</T>
+      {head.map((l, i) => <T key={i} x={64} y={190 + i * 78} size={64} weight={700} opacity={p0}>{l}</T>)}
+      <T x={64} y={180 + head.length * 78} size={TYPE_MC.subtitle} color={MC.muted} opacity={p0}>{scene.subtext ?? ''}</T>
       {matrix && (
         <g opacity={p0}>
-          <Arrow x1={O[0]} y1={O[1]} x2={O[0] + Math.cos(a0) * 170} y2={O[1] - Math.sin(a0) * 170} color={MC.dim} width={4} opacity={0.6} />
-          <T x={O[0] + Math.cos(a0) * 170 + 12} y={O[1] - Math.sin(a0) * 170 + 8} size={30} math color={MC.dim}>v</T>
+          <Arrow x1={O[0]} y1={O[1]} x2={O[0] + Math.cos(a0) * 160} y2={O[1] - Math.sin(a0) * 160} color={MC.dim} width={4} opacity={0.6} />
+          <T x={O[0] + Math.cos(a0) * 160 + 12} y={O[1] - Math.sin(a0) * 160 + 8} size={30} math color={MC.dim}>v</T>
           <Arrow x1={O[0]} y1={O[1]} x2={O[0] + Math.cos(ang) * len} y2={O[1] - Math.sin(ang) * len} color={MC.violet} width={6} p={turn} />
           <T x={O[0] + Math.cos(ang) * len + 12} y={O[1] - Math.sin(ang) * len} size={30} math color={MC.violet} opacity={turn}>Mv</T>
-          <T x={O[0]} y={O[1] + 70} size={TYPE_MC.small} anchor="middle" color={MC.muted}>a matrix turns one vector into another</T>
+          <T x={O[0]} y={O[1] + 64} size={TYPE_MC.small} anchor="middle" color={MC.muted}>a matrix turns one vector into another</T>
         </g>
       )}
       {scene.callToAction && (
-        <g opacity={p1} transform={`translate(0 ${(1 - p1) * 20})`}>
-          <Card x={80} y={560} w={w - 160} h={116 + cta.length * 54} color={MC.amber} fill={0.1} />
-          <T x={120} y={620} size={24} color={MC.amber} weight={700}>PRACTISE</T>
-          {cta.map((l, i) => <T key={i} x={120} y={682 + i * 54} size={38} math>{l}</T>)}
+        <g opacity={p1} transform={`translate(0 ${(1 - p1) * 14})`}>
+          <Card x={64} y={ctaY} w={w - 128} h={104 + cta.length * 52} color={MC.amber} fill={0.1} />
+          <T x={100} y={ctaY + 52} size={24} color={MC.amber} weight={700}>PRACTISE</T>
+          {cta.map((l, i) => <T key={i} x={100} y={ctaY + 110 + i * 52} size={38} math>{l}</T>)}
         </g>
       )}
     </g>
@@ -1542,8 +1544,8 @@ export const MatrixDisplayStage: React.FC<StageProps> = ({ t, w, h, scene }) => 
 };
 
 // ═══ Typeset Math Formula / Equation Build Stage ═══════════════════════════════════════════════════════════
-export const MathFormulaStage: React.FC<StageProps> = ({ t, w, h, scene, spec }) => {
-  const p0 = prog(t, t.start, 18);
+export const MathFormulaStage: React.FC<StageProps> = ({ t, w, h, scene }) => {
+  const p0 = prog(t, t.start, 8);
   const title = scene.heading ?? scene.title ?? 'Key Concept';
   const titleSize = fitSize(title, TYPE_MC.subtitle, w - 112, false, 600);
   const formula = scene.formula ?? '';
@@ -1552,26 +1554,26 @@ export const MathFormulaStage: React.FC<StageProps> = ({ t, w, h, scene, spec })
 
   return (
     <g>
-      <T x={56} y={88} size={titleSize} weight={600} color={MC.cyan} opacity={p0}>{title}</T>
-      {explanation && <T x={56} y={128} size={fitSize(explanation, 22, w - 112, false, 400)} color={MC.muted} opacity={p0}>{explanation}</T>}
+      <T x={56} y={78} size={titleSize} weight={600} color={MC.cyan} opacity={p0}>{title}</T>
+      {explanation && <T x={56} y={122} size={fitSize(explanation, 28, w - 112, false, 400)} color={MC.muted} opacity={p0}>{explanation}</T>}
 
       {formula && (
-        <g opacity={prog(t, cueAt(t, 0), 20)}>
-          <Card x={56} y={175} w={w - 112} h={132} color={MC.cyan} fill={0.09} edge={1.6} r={18} />
-          <T x={w / 2} y={252} size={fitSize(formula, 38, w - 160, true, 700)} math anchor="middle" weight={700} color={MC.text}>{formula}</T>
+        <g opacity={prog(t, cueAt(t, 0), 8)}>
+          <Card x={56} y={162} w={w - 112} h={138} color={MC.cyan} fill={0.09} edge={1.6} r={18} />
+          <T x={w / 2} y={248} size={Math.max(36, fitSize(formula, 64, w - 160, true, 700))} math anchor="middle" weight={700} color={MC.text}>{formula}</T>
         </g>
       )}
 
       {items.map((pt, i) => {
-        const pi = prog(t, cueAt(t, Math.min(i, Math.max(0, t.cues.length - 1))), 18);
-        const startY = formula ? 342 : 185;
-        const rowH = Math.min(104, Math.floor((h - startY - 60) / Math.max(1, items.length)) - 14);
-        const y = startY + i * (rowH + 14);
+        const pi = prog(t, cueAt(t, Math.min(i, Math.max(0, t.cues.length - 1))), 8);
+        const startY = formula ? 328 : 168;
+        const rowH = Math.min(100, Math.floor((h - startY - 40) / Math.max(1, items.length)) - 12);
+        const y = startY + i * (rowH + 12);
         const col = i % 2 === 0 ? MC.cyan : MC.violet;
         return (
-          <g key={i} opacity={pi} transform={`translate(0 ${(1 - pi) * 12})`}>
+          <g key={i} opacity={0.45 + 0.55 * pi} transform={`translate(0 ${(1 - pi) * 10})`}>
             <Card x={56} y={y} w={w - 112} h={rowH} color={col} fill={0.07} edge={1.1} r={14} />
-            <T x={84} y={y + rowH * 0.62} size={fitSize(pt, 24, w - 170, false, 500)} color={MC.text} weight={500}>{pt}</T>
+            <T x={84} y={y + rowH * 0.64} size={Math.max(26, fitSize(pt, 38, w - 170, false, 500))} color={MC.text} weight={500}>{pt}</T>
           </g>
         );
       })}
@@ -1581,42 +1583,42 @@ export const MathFormulaStage: React.FC<StageProps> = ({ t, w, h, scene, spec })
 
 // ═══ Code Snippet Stage (type: "code_snippet") ════════════════════════════════════════════════════════════
 export const CodeCardStage: React.FC<StageProps> = ({ t, w, h, scene }) => {
-  const p0 = prog(t, t.start, 18);
+  const p0 = prog(t, t.start, 8);
   const title = scene.heading ?? 'Python / Qiskit Simulation';
-  const lines = String(scene.code ?? '').split('\n').slice(0, 14);
+  const lines = String(scene.code ?? '').split('\n').slice(0, 12);
   const lang = String(scene.language ?? 'python').toUpperCase();
   // Badge sized to its text; the title gets the width left of it, so the two never touch.
   const badgeW = Math.max(112, Math.round(lang.length * 18 * 0.68 + 32));
 
-  const baseCodeSize = w > 900 ? (lines.length <= 6 ? 32 : lines.length <= 10 ? 27 : 24) : 23;
+  const baseCodeSize = w > 900 ? (lines.length <= 6 ? 40 : lines.length <= 9 ? 34 : 28) : 26;
   const maxLineLen = Math.max(1, ...lines.map((l) => l.length));
-  const uniformCodeSize = Math.max(15, Math.min(baseCodeSize, Math.floor((w - 170) / (maxLineLen * 0.6))));
+  const uniformCodeSize = Math.max(20, Math.min(baseCodeSize, Math.floor((w - 170) / (maxLineLen * 0.6))));
   const showFooter = Boolean(scene.explanation) && w > 900;
-  const cardH = showFooter ? h - 280 : h - 180;
-  const lineStep = Math.max(36, Math.min(58, Math.floor((cardH - 70) / Math.max(1, lines.length))));
+  const cardH = showFooter ? h - 256 : h - 164;
+  const lineStep = Math.max(38, Math.min(58, Math.floor((cardH - 64) / Math.max(1, lines.length))));
 
   return (
     <g>
-      <T x={56} y={88} size={fitSize(title, TYPE_MC.subtitle, w - 56 - badgeW - 56 - 24, false, 600)} weight={600} color={MC.cyan} opacity={p0}>{title}</T>
+      <T x={56} y={78} size={fitSize(title, TYPE_MC.subtitle, w - 56 - badgeW - 56 - 24, false, 600)} weight={600} color={MC.cyan} opacity={p0}>{title}</T>
       <g opacity={p0}>
-        <Card x={w - 56 - badgeW} y={56} w={badgeW} h={38} color={MC.green} fill={0.14} edge={1.2} r={10} />
-        <T x={w - 56 - badgeW / 2} y={81} size={18} weight={700} anchor="middle" color={MC.green}>{lang}</T>
+        <Card x={w - 56 - badgeW} y={44} w={badgeW} h={38} color={MC.green} fill={0.14} edge={1.2} r={10} />
+        <T x={w - 56 - badgeW / 2} y={70} size={18} weight={700} anchor="middle" color={MC.green}>{lang}</T>
       </g>
 
-      <Card x={56} y={136} w={w - 112} h={cardH} color={MC.blue} fill={0.1} edge={1.4} r={16} />
+      <Card x={56} y={120} w={w - 112} h={cardH} color={MC.blue} fill={0.1} edge={1.4} r={16} />
       {lines.map((ln, i) => {
-        const pi = prog(t, cueAt(t, Math.min(Math.floor(i / 2), Math.max(0, t.cues.length - 1))), 14);
-        const y = 196 + i * lineStep;
+        const pi = prog(t, cueAt(t, Math.min(Math.floor(i / 2), Math.max(0, t.cues.length - 1))), 8);
+        const y = 178 + i * lineStep;
         const isComment = ln.trim().startsWith('#');
         return (
-          <T key={i} x={84} y={y} size={uniformCodeSize} code color={isComment ? MC.muted : MC.text} opacity={pi}>{ln || ' '}</T>
+          <T key={i} x={84} y={y} size={uniformCodeSize} code color={isComment ? MC.muted : MC.text} opacity={0.45 + 0.55 * pi}>{ln || ' '}</T>
         );
       })}
 
       {showFooter && (
-        <g opacity={prog(t, cueAt(t, Math.max(0, t.cues.length - 1)), 18)}>
-          <Card x={56} y={h - 122} w={w - 112} h={72} color={MC.cyan} fill={0.08} edge={1.1} r={12} />
-          <T x={w / 2} y={h - 78} size={fitSize(scene.explanation, 22, w - 160, false, 500)} anchor="middle" color={MC.text}>{scene.explanation}</T>
+        <g opacity={prog(t, cueAt(t, Math.max(0, t.cues.length - 1)), 8)}>
+          <Card x={56} y={h - 112} w={w - 112} h={72} color={MC.amber} fill={0.09} edge={1.2} r={12} />
+          <T x={w / 2} y={h - 68} size={fitSize(scene.explanation, 28, w - 160, false, 600)} anchor="middle" color={MC.amber}>{scene.explanation}</T>
         </g>
       )}
     </g>

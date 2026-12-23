@@ -12,6 +12,7 @@ import React, { useMemo } from 'react';
 import { Easing, interpolate, useCurrentFrame, useVideoConfig } from 'remotion';
 import { NotepadLesson, NoteItem } from '../compositions/Notepad';
 import { WATERMARK } from '../brand/watermark';
+import { QUANTUM_BG } from '../brand/quantumBg';
 import { PRESENTER_CARD_FRAMES } from '../brand/presenter';
 import { FONT, useLocalFonts } from '../styles/fonts';
 import { MC, SceneTime } from './kit';
@@ -59,29 +60,30 @@ const MODE: Record<Mode, { name: string; color: string }> = {
   G: { name: 'Recap', color: MC.green },
 };
 
-export const BOARD = { x: 592, y: 112, w: 1280, h: 920 };
-const STRIP_W = 540;
-const GAP = 24;
-const CAM = { x: 48, y: 112, w: 512, h: 640 };
-const INFO = { x: 48, y: 772, w: 512, h: 260 };
-const TRANS = 22; // frames for a layout change
+export const BOARD = { x: 96, y: 100, w: 1728, h: 806 };
+const STRIP_W = 640;
+const GAP = 28;
+const TRANS = 7; // ~233 ms at 30 fps (restrained fade/layout glide)
 
 type Geo = { s: number; tx: number; ty: number; cx: number; cy: number; cw: number; ch: number; o: number };
 const PAGE_X = 300, PAGE_Y = 64;
 const geoOf = (layout: Layout): Geo => {
   const norm = normalizeLayout(layout);
   if (norm === 'notebook') {
-    const s = 0.9;
-    return { s, tx: BOARD.x + 30 - PAGE_X * s, ty: BOARD.y + 12 - PAGE_Y * s, cx: BOARD.x, cy: BOARD.y, cw: BOARD.w, ch: BOARD.h, o: 1 };
+    const s = 0.82;
+    return { s, tx: BOARD.x + (BOARD.w - 1340 * s) / 2 - PAGE_X * s, ty: BOARD.y + 12 - PAGE_Y * s, cx: BOARD.x, cy: BOARD.y, cw: BOARD.w, ch: BOARD.h, o: 1 };
   }
-  const s = 0.62;
-  // Center: Notepad sits on the left half of the board (middle of 1920x1080 screen)
+  const s = 0.56;
   const cx = BOARD.x + 14;
-  const g = { s, tx: cx - PAGE_X * s, ty: BOARD.y + 20 - PAGE_Y * s, cx, cy: BOARD.y, cw: STRIP_W, ch: BOARD.h, o: 1 };
+  const g = { s, tx: cx - PAGE_X * s, ty: BOARD.y + 24 - PAGE_Y * s, cx, cy: BOARD.y, cw: STRIP_W, ch: BOARD.h, o: 1 };
   return norm === 'strip' ? g : { ...g, o: 0 };
 };
-// Right side: Practical visual proof and interactive diagrams sit on the right half of the board
-const stageRect = (layout: Layout) => (normalizeLayout(layout) === 'strip' ? { x: BOARD.x + STRIP_W + GAP, y: BOARD.y, w: BOARD.w - STRIP_W - GAP, h: BOARD.h } : { ...BOARD });
+const stageRect = (layout: Layout, isOpeningOrOutro = false) => {
+  if (isOpeningOrOutro) return { x: 480, y: 112, w: 1344, h: 780 };
+  return normalizeLayout(layout) === 'strip'
+    ? { x: BOARD.x + STRIP_W + GAP, y: BOARD.y, w: BOARD.w - STRIP_W - GAP, h: BOARD.h }
+    : { ...BOARD };
+};
 
 type Segment = { scene: number; from: number; layout: Layout; stage?: StageSpec; check?: boolean };
 
@@ -136,7 +138,8 @@ export const MasterClass: React.FC<MasterClassProps> = ({ scenes, cues, specs, n
 
   const renderStage = (sg: Segment | undefined, opacity: number) => {
     if (!sg || sg.layout === 'notebook' || opacity <= 0.01) return null;
-    const r = stageRect(sg.layout);
+    const isOpeningOrOutro = sg.scene === 0 || sg.scene === scenes.length - 1;
+    const r = stageRect(sg.layout, isOpeningOrOutro);
     const sc = scenes[sg.scene];
     const t = timeOf(sg.scene);
     let body: React.ReactNode = null;
@@ -152,7 +155,7 @@ export const MasterClass: React.FC<MasterClassProps> = ({ scenes, cues, specs, n
       </svg>
     );
   };
-  const stageFade = interpolate(frame, [seg.from, seg.from + 14], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
+  const stageFade = interpolate(frame, [seg.from, seg.from + 7], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
 
   // voice level (smoothed) for the camera frame and the meter
   const lvl = (f: number) => {
@@ -162,29 +165,42 @@ export const MasterClass: React.FC<MasterClassProps> = ({ scenes, cues, specs, n
   };
   const level = lvl(frame);
   const chapter = Math.max(1, plan.sections.indexOf(scene.section) + 1);
+  const isChapterOpening = seg.scene === 0 || (seg.scene > 0 && scenes[seg.scene - 1]?.section !== scene.section && seg.scene < 2);
+  const isBookend = seg.scene === 0 || seg.scene === scenes.length - 1;
+  const sceneTitle = scene.heading ?? scene.title ?? scene.headline ?? '';
 
   return (
-    <div style={{ position: 'absolute', inset: 0, background: `radial-gradient(ellipse at 60% 35%, #0F2E52 0%, ${MC.bg} 58%, #030B17 100%)`, fontFamily: FONT.ui, overflow: 'hidden' }}>
-      {/* faint studio grid */}
-      <svg width={1920} height={1080} style={{ position: 'absolute', inset: 0, opacity: 0.35 }}>
-        {Array.from({ length: 25 }, (_, i) => <line key={`v${i}`} x1={i * 80} y1={0} x2={i * 80} y2={1080} stroke={MC.grid} strokeWidth={1} />)}
-        {Array.from({ length: 14 }, (_, i) => <line key={`h${i}`} x1={0} y1={i * 80} x2={1920} y2={i * 80} stroke={MC.grid} strokeWidth={1} />)}
-      </svg>
+    <div style={{ position: 'absolute', inset: 0, background: MC.bg, fontFamily: FONT.ui, overflow: 'hidden' }}>
+      {/* Gold hardware & glowing network on chapter openings; solid #081524 navy behind teaching material */}
+      {isChapterOpening && (
+        <>
+          <img src={QUANTUM_BG} alt="" style={{ position: 'absolute', inset: 0, width: 1920, height: 1080, objectFit: 'cover', opacity: 0.42 }} />
+          <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(90deg, rgba(8,21,36,0.92) 0%, rgba(8,21,36,0.72) 55%, rgba(8,21,36,0.58) 100%)' }} />
+        </>
+      )}
 
-      {/* header: chapter, section, lecture progress; watermark top right */}
-      <div style={{ position: 'absolute', left: 48, top: 30, display: 'flex', alignItems: 'center', gap: 18 }}>
-        <div style={{ padding: '6px 14px', borderRadius: 10, border: `1.5px solid ${MC.cyan}66`, color: MC.cyan, fontSize: 20, fontWeight: 700, letterSpacing: 1.5 }}>
-          {`CHAPTER ${String(chapter).padStart(2, '0')} / ${String(plan.sections.length).padStart(2, '0')}`}
+      {/* One compact header + one title + one quiet progress cue */}
+      <div style={{ position: 'absolute', left: 96, right: 356, top: 26, display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 16 }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 14, minWidth: 0 }}>
+          <div style={{ padding: '5px 12px', borderRadius: 8, border: `1.5px solid ${MC.cyan}66`, background: MC.panel, color: MC.cyan, fontSize: 18, fontWeight: 700, letterSpacing: 1.2, whiteSpace: 'nowrap' }}>
+            {`CH ${String(chapter).padStart(2, '0')}/${String(plan.sections.length).padStart(2, '0')}`}
+          </div>
+          <div style={{ color: MC.text, fontSize: 26, fontWeight: 600, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
+            {scene.section || sceneTitle}
+          </div>
         </div>
-        <div style={{ color: MC.text, fontSize: 28, fontWeight: 600 }}>{scene.section ?? ''}</div>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 12, whiteSpace: 'nowrap' }}>
+          <span style={{ color: mode.color, fontSize: 16, fontWeight: 700, letterSpacing: 1.2 }}>{mode.name.toUpperCase()}</span>
+          <span style={{ color: MC.dim, fontSize: 16, fontWeight: 600 }}>{`${String(seg.scene + 1).padStart(2, '0')}/${String(scenes.length).padStart(2, '0')}`}</span>
+        </div>
       </div>
-      <div style={{ position: 'absolute', left: 48, right: 424, top: 88, height: 4, borderRadius: 2, background: MC.panelEdge }}>
+      <div style={{ position: 'absolute', left: 96, right: 96, top: 82, height: 4, borderRadius: 2, background: MC.panelEdge }}>
         <div style={{ width: `${(100 * frame) / durationInFrames}%`, height: '100%', borderRadius: 2, background: MC.cyan }} />
       </div>
-      <img src={WATERMARK} alt="" style={{ position: 'absolute', top: 20, right: 36, width: 360, opacity: 0.98, zIndex: 60 }} />
+      <img src={WATERMARK} alt="" style={{ position: 'absolute', top: 18, right: 96, width: 240, opacity: 0.96, zIndex: 60 }} />
 
-      {/* the board */}
-      <div style={{ position: 'absolute', left: BOARD.x, top: BOARD.y, width: BOARD.w, height: BOARD.h, borderRadius: 24, background: `linear-gradient(180deg, ${MC.panel} 0%, ${MC.bg2} 100%)`, border: `1.5px solid ${MC.panelEdge}`, boxShadow: '0 24px 60px rgba(0,0,0,0.45)' }} />
+      {/* Teaching board: full-width (5% side margins, clear lower zone for captions & presenter inset) */}
+      <div style={{ position: 'absolute', left: BOARD.x, top: BOARD.y, width: BOARD.w, height: BOARD.h, borderRadius: 20, background: isChapterOpening ? 'rgba(17, 40, 61, 0.72)' : MC.panel, border: `1.5px solid ${MC.panelEdge}`, boxShadow: '0 20px 50px rgba(0,0,0,0.45)' }} />
       {k < 0.45 && renderStage(prevSeg, Math.max(0, 1 - k / 0.45))}
       {renderStage(seg, prevSeg && prevSeg.stage ? Math.min(stageFade, Math.max(0, (k - 0.45) / 0.55)) : stageFade)}
 
@@ -195,20 +211,17 @@ export const MasterClass: React.FC<MasterClassProps> = ({ scenes, cues, specs, n
         </div>
       </div>
 
-      {/* presenter "on camera" with real-time lip movement: Full-Stage at Intro/Outro, Round Circle during Lecture */}
+      {/* Presenter: prominent for intro/outro (left of stage), small inset in reserved bottom-left margin during detailed work (no equalizers, no zoom loop) */}
       {(() => {
-        const isFullScene = (s: number) => fullStagePresenter && (s === 0 || s === scenes.length - 1);
-        const full0 = isFullScene(prevSeg?.scene ?? seg.scene) ? 1 : 0;
-        const full1 = isFullScene(seg.scene) ? 1 : 0;
-        const fullP = L(full0, full1);
-        const M = (a: number, b: number) => a + (b - a) * fullP;
+        const prevBookend = (prevSeg?.scene ?? seg.scene) === 0 || (prevSeg?.scene ?? seg.scene) === scenes.length - 1;
+        const p0 = prevBookend ? 1 : 0;
+        const p1 = isBookend ? 1 : 0;
+        const bp = L(p0, p1);
+        const M = (a: number, b: number) => a + (b - a) * bp;
 
-        // Lecture round circle geometry (inside CAM) vs Full-Stage Intro/Outro geometry
-        const px = M(CAM.x + 34, 48);
-        const py = M(CAM.y + 52, 112);
-        const pw = M(444, 1824);
-        const ph = M(444, 920);
-        const pr = M(222, 24);
+        const px = M(28, 128);
+        const py = M(916, 260);
+        const size = M(136, 320);
 
         const lipPhoto =
           level < 0.035
@@ -218,75 +231,12 @@ export const MasterClass: React.FC<MasterClassProps> = ({ scenes, cues, specs, n
             : (level * (0.35 + 0.65 * (Math.sin(frame * 1.6) * 0.5 + 0.5))) > 0.12
             ? PRESENTER_CARD_FRAMES[2]
             : PRESENTER_CARD_FRAMES[1];
-        const isIntro = seg.scene === 0;
-        const isOutro = seg.scene === scenes.length - 1;
         return (
-          <>
-            {/* Background card behind the round circle during the main lecture */}
-            <div style={{ position: 'absolute', left: CAM.x, top: CAM.y, width: CAM.w, height: CAM.h, borderRadius: 24, background: `linear-gradient(180deg, ${MC.panel} 0%, ${MC.bg2} 100%)`, border: `1.5px solid ${MC.panelEdge}`, boxShadow: '0 20px 50px rgba(0,0,0,0.45)', opacity: 1 - fullP }}>
-              <div style={{ position: 'absolute', left: 22, top: 18, padding: '4px 12px', borderRadius: 8, background: 'rgba(7,17,31,0.72)', color: MC.cyan, fontSize: 16, fontWeight: 700, letterSpacing: 1.6 }}>MASTER CLASS</div>
-              <div style={{ position: 'absolute', left: 24, bottom: 22, color: MC.text }}>
-                <div style={{ fontSize: 26, fontWeight: 700 }}>Your instructor</div>
-                <div style={{ fontSize: 18, color: MC.muted, marginTop: 2 }}>Quantum Computing · Beginner</div>
-              </div>
-              <div style={{ position: 'absolute', right: 24, bottom: 30, display: 'flex', alignItems: 'flex-end', gap: 5, height: 34 }}>
-                {[-8, -4, 0, 4, 8].map((d, i) => (
-                  <div key={i} style={{ width: 6, borderRadius: 3, height: 6 + 28 * lvl(frame + d), background: MC.cyan, opacity: 0.85 }} />
-                ))}
-              </div>
-            </div>
-
-            {/* Morphing Avatar Frame: Round Circle during lecture ↔ Full-Stage at Intro & Outro */}
-            <div style={{ position: 'absolute', left: px, top: py, width: pw, height: ph, borderRadius: pr, overflow: 'hidden', zIndex: fullP > 0.05 ? 45 : 15, border: `${M(4, 2)}px solid ${MC.cyan}${Math.round(0x66 + 0x66 * level).toString(16).padStart(2, '0')}`, boxShadow: `0 20px 50px rgba(0,0,0,0.55), 0 0 ${12 + 24 * level}px ${MC.cyan}44`, background: MC.bg2 }}>
-              <img src={lipPhoto} alt="" style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: `50% ${M(26, 22)}%`, transform: `scale(${M(1.12, 1.02) + 0.012 * Math.sin(frame / 160)}) translate(${2 * Math.sin(frame / 230)}px, ${1.5 * Math.sin(frame / 190)}px)`, transformOrigin: '50% 25%' }} />
-              {fullP > 0.05 && (
-                <div style={{ position: 'absolute', inset: 0, opacity: fullP, pointerEvents: 'none' }}>
-                  <div style={{ position: 'absolute', left: 0, right: 0, bottom: 0, height: 320, background: 'linear-gradient(180deg, rgba(7,23,43,0) 0%, rgba(7,23,43,0.92) 70%, rgba(7,23,43,0.98) 100%)' }} />
-                  <div style={{ position: 'absolute', left: 48, top: 36, padding: '8px 18px', borderRadius: 10, background: 'rgba(7,23,43,0.8)', border: `1px solid ${MC.cyan}55`, color: MC.cyan, fontSize: 18, fontWeight: 700, letterSpacing: 1.8 }}>
-                    {isIntro ? 'CLASS INTRODUCTION · QUANTUM NOVA' : isOutro ? 'CLASS CONCLUSION · NEXT STEPS' : 'MASTER CLASS'}
-                  </div>
-                  <div style={{ position: 'absolute', left: 48, right: 240, bottom: 44, color: MC.text }}>
-                    <div style={{ fontSize: 52, fontWeight: 700, lineHeight: 1.15 }}>
-                      {isIntro ? (scene.title ?? scene.heading ?? 'Welcome to Quantum Computing') : (scene.headline ?? 'Great work today!')}
-                    </div>
-                    <div style={{ fontSize: 26, color: MC.muted, marginTop: 10 }}>
-                      {isIntro ? (scene.subtitle ?? 'Foundations & Mathematical Language') : (scene.subtext ?? scene.callToAction ?? '')}
-                    </div>
-                  </div>
-                  <div style={{ position: 'absolute', right: 48, bottom: 52, display: 'flex', alignItems: 'flex-end', gap: 7, height: 46 }}>
-                    {[-8, -4, 0, 4, 8].map((d, i) => (
-                      <div key={i} style={{ width: 8, borderRadius: 4, height: 8 + 38 * lvl(frame + d), background: MC.cyan, opacity: 0.9 }} />
-                    ))}
-                  </div>
-                </div>
-              )}
-            </div>
-          </>
+          <div style={{ position: 'absolute', left: px, top: py, width: size, height: size, borderRadius: size / 2, overflow: 'hidden', zIndex: 50, border: `${M(2.5, 4)}px solid ${MC.cyan}${Math.round(0x77 + 0x55 * level).toString(16).padStart(2, '0')}`, boxShadow: `0 12px 32px rgba(0,0,0,0.55), 0 0 ${8 + 16 * level}px ${MC.cyan}33`, background: MC.bg2 }}>
+            <img src={lipPhoto} alt="" style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 24%' }} />
+          </div>
         );
       })()}
-
-      {/* what she is explaining right now */}
-      <div style={{ position: 'absolute', left: INFO.x, top: INFO.y, width: INFO.w, height: INFO.h, borderRadius: 22, background: MC.panel, border: `1.5px solid ${MC.panelEdge}`, padding: '22px 26px', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
-        <div>
-          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-            <div style={{ color: mode.color, fontSize: 18, fontWeight: 700, letterSpacing: 1.8 }}>{`${spec.mode} · ${mode.name.toUpperCase()}`}</div>
-            <div style={{ color: MC.dim, fontSize: 15, fontWeight: 600 }}>{`SCENE ${String(seg.scene + 1).padStart(2, '0')} / ${String(scenes.length).padStart(2, '0')}`}</div>
-          </div>
-          <div style={{ color: MC.text, fontSize: 31, fontWeight: 600, lineHeight: 1.22, marginTop: 10, fontFamily: `${FONT.ui}, ${FONT.math}` }}>
-            {scene.heading ?? scene.title ?? scene.headline ?? ''}
-          </div>
-          {(scene.subheading ?? scene.explanation) && (
-            <div style={{ color: MC.muted, fontSize: 19, lineHeight: 1.35, marginTop: 10, overflow: 'hidden', display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical' }}>
-              {scene.subheading ?? scene.explanation}
-            </div>
-          )}
-        </div>
-        <div style={{ display: 'flex', gap: 6 }}>
-          {plan.sections.map((s, i) => (
-            <div key={s} style={{ flex: 1, height: 6, borderRadius: 3, background: i + 1 < chapter ? `${MC.cyan}99` : i + 1 === chapter ? MC.cyan : MC.panelEdge }} />
-          ))}
-        </div>
-      </div>
     </div>
   );
 };

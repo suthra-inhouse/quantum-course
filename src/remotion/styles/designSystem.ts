@@ -11,28 +11,28 @@
  *   green  – a verified result or final answer
  */
 export const COLOR = {
-  // backgrounds
-  bg: '#07172B', // Master primary background
-  bg2: '#0B2038',
-  card: '#0D233E',
+  // backgrounds (Shared Brief Decision 1)
+  bg: '#081524', // Solid navy behind teaching material
+  bg2: '#0B1E33',
+  card: '#11283D', // Panel surface
   // content
-  text: '#F4F7FB', // Master primary text
-  muted: '#A5B9D4',
-  cyan: '#00D4FF', // Master accent cyan
+  text: '#F4F8FF', // Primary text
+  muted: '#B6C7DE',
+  cyan: '#57E5DB', // Current operation / primary accent
   pink: '#F472B6',
-  violet: '#8B5CF6', // Master accent violet
-  amber: '#FBBF24',
+  violet: '#9475E8', // Second basis / transformed description
+  amber: '#FFD06E', // Result / highlight
   green: '#34D399',
   axis: '#E2E8F0',
-  grid: 'rgba(255,255,255,0.08)',
-  gridMajor: 'rgba(0, 212, 255, 0.14)',
+  grid: 'rgba(255,255,255,0.06)',
+  gridMajor: 'rgba(87, 229, 219, 0.14)',
   /** card surfaces */
-  surface: 'rgba(13, 35, 62, 0.85)',
-  surfaceBorder: 'rgba(0, 212, 255, 0.25)',
-  surfaceShadow: '0 20px 45px rgba(0, 0, 0, 0.60), inset 0 1px 0 rgba(255, 255, 255, 0.10)',
-  glowCyan: 'rgba(0, 212, 255, 0.38)',
+  surface: 'rgba(17, 40, 61, 0.92)',
+  surfaceBorder: 'rgba(87, 229, 219, 0.28)',
+  surfaceShadow: '0 20px 45px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.08)',
+  glowCyan: 'rgba(87, 229, 219, 0.35)',
   glowPink: 'rgba(244, 114, 182, 0.35)',
-  glowAmber: 'rgba(251, 191, 36, 0.40)',
+  glowAmber: 'rgba(255, 208, 110, 0.40)',
   glowGreen: 'rgba(52, 211, 153, 0.40)',
 } as const;
 

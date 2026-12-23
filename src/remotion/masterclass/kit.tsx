@@ -8,26 +8,26 @@ import { Easing, interpolate } from 'remotion';
 import { FONT } from '../styles/fonts';
 import { prettyMath, MathTspans } from '../compositions/Notepad';
 
-// ── design tokens (MasterClass Design System) ────────────────────────────────────────────────────────────
+// ── design tokens (MasterClass Design System — Shared Brief) ──────────────────────────────────────────────
 export const MC = {
-  bg: '#071426', // Master primary background (dark navy)
-  bg2: '#0B2038', // Secondary deep navy
-  panel: '#0D233E', // Card/board surface
-  panelEdge: '#1E3E66', // Clean border
-  grid: '#132A47', // Subtle studio grid
+  bg: '#081524', // Solid navy behind teaching material
+  bg2: '#0B1E33', // Deep navy gradient stop
+  panel: '#11283D', // Card/board surface
+  panelEdge: '#23496B', // Clean border
+  grid: '#132A47', // Subtle grid
   gridMajor: '#1B3B63',
-  axis: '#6B89B0',
-  text: '#F4F7FC', // Master primary text
-  muted: '#A8B7CC', // Subtitle / secondary text
-  dim: '#657E9E',
-  cyan: '#16C7D9', // Master accent cyan (primary highlight)
-  blue: '#3B82F6', // Electric blue (second quantity)
-  violet: '#9475E8', // Secondary highlight purple (quantum concepts / phase)
-  amber: '#FBBF24', // Questions, highlights, warnings
-  green: '#19B89A', // Secondary accent teal (verified results, checks, recap)
+  axis: '#8AA4C4',
+  text: '#F4F8FF', // Primary text
+  muted: '#B6C7DE', // Secondary text
+  dim: '#7D97B8',
+  cyan: '#57E5DB', // Current operation / primary highlight
+  blue: '#4EA1FF', // Second quantity
+  violet: '#9E85F2', // Quantum concepts / second basis
+  amber: '#FFD06E', // Result / highlight / question
+  green: '#34D399', // Verified secondary accent
   pink: '#F472B6',
 } as const;
-export const TYPE_MC = { title: 54, subtitle: 32, eq: 50, eqLarge: 66, label: 30, note: 27, small: 22 } as const;
+export const TYPE_MC = { title: 66, subtitle: 42, eq: 58, eqLarge: 72, label: 40, note: 34, small: 26, code: 40 } as const;
 
 // ── timing ─────────────────────────────────────────────────────────────────────────────────────────────────
 /** Frame-level timing of one scene: `cue(k)` = frame where sentence k starts (clamped), `holdEnd` after a pause question. */
@@ -40,8 +40,8 @@ export interface SceneTime {
 }
 export const cueAt = (t: SceneTime, k: number) => t.cues[Math.max(0, Math.min(t.cues.length - 1, k))] ?? t.start;
 const EASE = Easing.bezier(0.33, 0, 0.2, 1);
-/** 0→1 eased progress of an animation that starts at frame `at` and lasts `dur` frames. */
-export const prog = (t: SceneTime, at: number, dur = 18) => interpolate(t.frame, [at, at + dur], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: EASE });
+/** 0→1 eased progress of an animation that starts at frame `at` and lasts `dur` frames (restrained ~230ms default). */
+export const prog = (t: SceneTime, at: number, dur = 7) => interpolate(t.frame, [at, at + dur], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: EASE });
 export const lerp = (a: number, b: number, p: number) => a + (b - a) * p;
 
 // ── text ───────────────────────────────────────────────────────────────────────────────────────────────────

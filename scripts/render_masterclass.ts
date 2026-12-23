@@ -454,10 +454,10 @@ async function main() {
   });
   const presenterVid = path.resolve('output/lipsync_work/E1', `${classId}_presenter.mp4`);
   if (fs.existsSync(presenterVid) && process.env.SKIP_PRESENTER_OVERLAY !== '1') {
-    // with the full-screen intro/outro off, the presenter circle is on screen for the whole video
-    const tLecStart = fullStagePresenter ? (cues.find((c) => c.scene >= 1)?.start ?? 8).toFixed(3) : '0';
-    const tOutroStart = fullStagePresenter ? (cues.find((c) => c.scene >= ep.scenes.length - 1)?.start ?? (durationInSeconds - 20)).toFixed(3) : String(durationInSeconds + 10);
-    const filter = `[1:v]scale=420:420,format=yuva420p,geq=lum='p(X,Y)':a='if(lte((X-210)*(X-210)+(Y-210)*(Y-210),206*206),255,0)'[pres];[0:v][pres]overlay=94:148:enable='between(t,${tLecStart},${tOutroStart})'[vout]`;
+    // Match the new bottom-left 136x136 presenter inset during detailed teaching scenes (scenes 1..N-2)
+    const tLecStart = (cues.find((c) => c.scene >= 1)?.start ?? 8).toFixed(3);
+    const tOutroStart = (cues.find((c) => c.scene >= ep.scenes.length - 1)?.start ?? (durationInSeconds - 20)).toFixed(3);
+    const filter = `[1:v]scale=136:136,format=yuva420p,geq=lum='p(X,Y)':a='if(lte((X-68)*(X-68)+(Y-68)*(Y-68),66*66),255,0)'[pres];[0:v][pres]overlay=28:916:enable='between(t,${tLecStart},${tOutroStart})'[vout]`;
     ff(['-i', silent, '-i', presenterVid, '-i', audio, '-filter_complex', filter, '-map', '[vout]', '-map', '2:a', '-c:v', 'libx264', '-crf', '18', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11', '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out]);
   } else {
     ff(['-i', silent, '-i', audio, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11', '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out]);
