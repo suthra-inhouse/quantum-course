@@ -113,7 +113,13 @@ def main():
             if not longp:
                 finding(cid, sid, "no_hold", "no sentence of this scene has a thinking pause", "high")
             else:
-                if not longp[0]["text"].rstrip().endswith("?"):
+                # the hold follows the question, or a spoken thinking prompt ("Pause the video…") right after it
+                k = mine.index(longp[0])
+                after_prompt = bool(it.get("thinkingPrompt")) and norm(longp[0]["text"]) == norm(it["thinkingPrompt"]) and k > 0 and mine[k - 1]["text"].rstrip().endswith("?")
+                pending = it.get("reviewStatus") == "answer_verified__new_wording_needs_approval"  # D2: original statement kept until approved
+                if pending and not longp[0]["text"].rstrip().endswith("?"):
+                    finding(cid, sid, "hold_after_statement_pending_d2", f"original wording kept (D2): hold follows '{longp[0]['text'][-70:]}'", "low")
+                elif not longp[0]["text"].rstrip().endswith("?") and not after_prompt:
                     finding(cid, sid, "hold_misplaced", f"thinking pause follows '{longp[0]['text'][-70:]}'", "high")
                 if SPLIT_MERGE.search(longp[0]["text"]):
                     finding(cid, sid, "question_merged", f"question and following words voiced as one sentence: '{longp[0]['text'][-90:]}'", "high")

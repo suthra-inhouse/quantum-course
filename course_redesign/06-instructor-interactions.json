@@ -6736,7 +6736,7 @@
    ],
    "proposedVisualImprovements": [
     "park the pen off the text when a note ends; fit the page to its content (strip when <= 4 lines); re-check handwriting height after the v24 scale change",
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)",
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)",
     "add the expected-value line 0.6 from the scene's own numbers; no invented running-mean curve"
    ],
    "proposedAnimation": [
@@ -8016,7 +8016,7 @@
     }
    ],
    "proposedVisualImprovements": [
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"
    ],
    "proposedAnimation": [
     "concept cards",
@@ -10048,7 +10048,7 @@
     }
    ],
    "proposedVisualImprovements": [
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"
    ],
    "proposedAnimation": [
     "concept cards",
@@ -10693,7 +10693,7 @@
     }
    ],
    "proposedVisualImprovements": [
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"
    ],
    "proposedAnimation": [
     "concept cards",
@@ -11904,7 +11904,7 @@
     }
    ],
    "proposedVisualImprovements": [
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"
    ],
    "proposedAnimation": [
     "concept cards",
@@ -11957,7 +11957,7 @@
    "timing": {
     "plannedHoldSeconds": 12,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 12.0
    },
    "questionType": "Predict the outcome",
    "instructorQuestionNarration": "Before I show you, make a prediction. Suppose ket plus was measured and yielded outcome one. What does an immediate second measurement in the same basis produce?",
@@ -12115,7 +12115,7 @@
    "timing": {
     "plannedHoldSeconds": 8,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 8.0
    },
    "questionType": "True or false",
    "instructorQuestionNarration": "Here is a yes-or-no question. Can a qubit ever possess simultaneously definite values for both Pauli X and Pauli Z observables?",
@@ -12277,7 +12277,7 @@
    "timing": {
     "plannedHoldSeconds": 10,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 10.0
    },
    "questionType": "Conceptual understanding",
    "instructorQuestionNarration": "Let's check that this idea is clear. If the Z expectation value is zero point six and the Y expectation value is zero, how large can the X expectation value be?",
@@ -12429,7 +12429,7 @@
    "timing": {
     "plannedHoldSeconds": 12,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 12.0
    },
    "questionType": "Explain in your own words",
    "instructorQuestionNarration": "Try to put this in your own words. Why is the eavesdropping error rate in BB84 about twenty-five percent, rather than fifty percent?",
@@ -12572,7 +12572,7 @@
    "timing": {
     "plannedHoldSeconds": 10,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 10.0
    },
    "questionType": "Conceptual understanding",
    "instructorQuestionNarration": "Before we move on, let me ask you something. What fundamental physical capabilities does a system require to function as a viable quantum processor qubit?",
@@ -12711,7 +12711,7 @@
    "timing": {
     "plannedHoldSeconds": 12,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 12.0
    },
    "questionType": "Predict the outcome",
    "instructorQuestionNarration": "Let's see if you can predict the result. Predict the sequence: if we measure spin along z, then along x, and then along z again, what happens to the state?",
@@ -12854,7 +12854,7 @@
    "timing": {
     "plannedHoldSeconds": 12,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 12.0
    },
    "questionType": "Practical application",
    "instructorQuestionNarration": "Let's put that idea to work. Which physical qubit implementation would you select to transmit quantum information across cities?",
@@ -12998,7 +12998,7 @@
    "timing": {
     "plannedHoldSeconds": 12,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 12.0
    },
    "questionType": "Explain in your own words",
    "instructorQuestionNarration": "Explain this to yourself first. Why does qubit leakage beyond the computational subspace cause such severe concern for hardware error correction teams?",
@@ -13152,7 +13152,7 @@
    "timing": {
     "plannedHoldSeconds": 10,
     "measuredHoldOriginalSeconds": 0.65,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 10.0
    },
    "questionType": "Conceptual understanding",
    "instructorQuestionNarration": "Let's finish with a challenge that uses today's ideas. Quick check: the Z average is zero point eight and the Y average is zero. How large can the X average be?",
@@ -13347,7 +13347,7 @@
     }
    ],
    "proposedVisualImprovements": [
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"
    ],
    "proposedAnimation": [
     "concept cards",
@@ -13404,7 +13404,7 @@
    "timing": {
     "plannedHoldSeconds": 10,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 10.0
    },
    "questionType": "Compare and contrast",
    "instructorQuestionNarration": "Let's compare the options. Bit or qubit?",
@@ -13562,7 +13562,7 @@
    "timing": {
     "plannedHoldSeconds": 15,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 15.0
    },
    "questionType": "Find the mistake",
    "instructorQuestionNarration": "Let's look for the mistake. How would you repair the vector three, four?",
@@ -13703,7 +13703,7 @@
    "timing": {
     "plannedHoldSeconds": 8,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 8.0
    },
    "questionType": "True or false",
    "instructorQuestionNarration": "Decide for yourself first. Could we store a very long number inside one qubit's amplitudes, and read it later?",
@@ -13855,7 +13855,7 @@
    "timing": {
     "plannedHoldSeconds": 15,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 15.0
    },
    "questionType": "Mathematical calculation",
    "instructorQuestionNarration": "Work this one out yourself first. Ten qubits need how many amplitudes, and give how many bits per run?",
@@ -14012,7 +14012,7 @@
    "timing": {
     "plannedHoldSeconds": 12,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 12.0
    },
    "questionType": "Explain in your own words",
    "instructorQuestionNarration": "Explain this to yourself first. Why is debugging on real quantum hardware so hard?",
@@ -14151,7 +14151,7 @@
    "timing": {
     "plannedHoldSeconds": 8,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 8.0
    },
    "questionType": "True or false",
    "instructorQuestionNarration": "Decide for yourself first. a headline says a fifty-qubit computer stores two to the fifty answers we can read. Is it right?",
@@ -14291,7 +14291,7 @@
    "timing": {
     "plannedHoldSeconds": 15,
     "measuredHoldOriginalSeconds": 0.65,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 15.0
    },
    "questionType": "Mathematical calculation",
    "instructorQuestionNarration": "Here is your end-of-class challenge. Quick check: if alpha is zero point six, how large must beta be?",
@@ -14465,7 +14465,7 @@
    "timing": {
     "plannedHoldSeconds": 10,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 10.0
    },
    "questionType": "Fill in the blank",
    "instructorQuestionNarration": "Let's put that idea to work. How do you write zero point eight ket zero, minus zero point six ket one, as a column?",
@@ -14613,7 +14613,7 @@
    "timing": {
     "plannedHoldSeconds": 15,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 15.0
    },
    "questionType": "Mathematical calculation",
    "instructorQuestionNarration": "Here is a calculation to try. Can you compute the length of zero point six, zero point eight i?",
@@ -14778,7 +14778,7 @@
    "timing": {
     "plannedHoldSeconds": 15,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 15.0
    },
    "questionType": "Mathematical calculation",
    "instructorQuestionNarration": "Grab a pen for this one. For zero point six ket zero plus zero point eight ket one, what is the chance of one?",
@@ -14935,7 +14935,7 @@
    "timing": {
     "plannedHoldSeconds": 8,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 8.0
    },
    "questionType": "Visual identification",
    "instructorQuestionNarration": "Let's check that this idea is clear. What does Z, written as ket zero bra zero minus ket one bra one, do?",
@@ -15080,7 +15080,7 @@
    "timing": {
     "plannedHoldSeconds": 12,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 12.0
    },
    "questionType": "Predict the outcome",
    "instructorQuestionNarration": "Here is a prediction for you to make. If hardware only reads the Z basis, how can we measure in any other basis?",
@@ -15186,7 +15186,7 @@
    ],
    "proposedVisualImprovements": [
     "no label below 26 px at 1080p (32 px preferred for mobile landscape); matrix names left of the matrix at equation size; Bloch labels outside the sphere",
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"
    ],
    "proposedAnimation": [
     "knowledge check",
@@ -15239,7 +15239,7 @@
    "timing": {
     "plannedHoldSeconds": 12,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 12.0
    },
    "questionType": "Predict the outcome",
    "instructorQuestionNarration": "Let's see if you can predict the result. How could we tell ket plus from ket minus?",
@@ -15396,7 +15396,7 @@
    "timing": {
     "plannedHoldSeconds": 12,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 12.0
    },
    "questionType": "Explain in your own words",
    "instructorQuestionNarration": "Try to put this in your own words. Why would anyone measure in all three bases?",
@@ -15547,7 +15547,7 @@
    "timing": {
     "plannedHoldSeconds": 12,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 12.0
    },
    "questionType": "Practical application",
    "instructorQuestionNarration": "Let's put that idea to work. Is ket zero a superposition?",
@@ -15692,7 +15692,7 @@
    "timing": {
     "plannedHoldSeconds": 12,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 12.0
    },
    "questionType": "Predict the outcome",
    "instructorQuestionNarration": "Let's see if you can predict the result. An eavesdropper measures ket zero in the X basis. What happens?",
@@ -15832,7 +15832,7 @@
    "timing": {
     "plannedHoldSeconds": 20,
     "measuredHoldOriginalSeconds": 0.65,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 20.0
    },
    "questionType": "Mathematical calculation",
    "instructorQuestionNarration": "Here is your end-of-class challenge. Quick check: what is the overlap of ket one with ket plus, and the chance of outcome one?",
@@ -16011,7 +16011,7 @@
    "timing": {
     "plannedHoldSeconds": 10,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 10.0
    },
    "questionType": "Compare and contrast",
    "instructorQuestionNarration": "Let's compare the options. Global or relative?",
@@ -16163,7 +16163,7 @@
    "timing": {
     "plannedHoldSeconds": 8,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 8.0
    },
    "questionType": "True or false",
    "instructorQuestionNarration": "Here is a yes-or-no question. two sources write different matrices for the same operation. Is one wrong?",
@@ -16324,7 +16324,7 @@
    "timing": {
     "plannedHoldSeconds": 12,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 12.0
    },
    "questionType": "Practical application",
    "instructorQuestionNarration": "Before we move on, let me ask you something. If two states give equal probabilities, are they the same state?",
@@ -16447,7 +16447,7 @@
    ],
    "proposedVisualImprovements": [
     "park the pen off the text when a note ends; fit the page to its content (strip when <= 4 lines); re-check handwriting height after the v24 scale change",
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"
    ],
    "proposedAnimation": [
     "concept cards",
@@ -16500,7 +16500,7 @@
    "timing": {
     "plannedHoldSeconds": 12,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 12.0
    },
    "questionType": "Predict the outcome",
    "instructorQuestionNarration": "Before I show you, make a prediction. What does Z do to ket plus?",
@@ -16651,7 +16651,7 @@
    "timing": {
     "plannedHoldSeconds": 12,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 12.0
    },
    "questionType": "Predict the outcome",
    "instructorQuestionNarration": "Here is a prediction for you to make. What happens with H then H, and no Z in between?",
@@ -16798,7 +16798,7 @@
    "timing": {
     "plannedHoldSeconds": 8,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 8.0
    },
    "questionType": "Visual identification",
    "instructorQuestionNarration": "Time to test the idea. Where does theta equal one hundred eighty degrees put the state?",
@@ -16952,7 +16952,7 @@
    "timing": {
     "plannedHoldSeconds": 15,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 15.0
    },
    "questionType": "Mathematical calculation",
    "instructorQuestionNarration": "Here is a calculation to try. the height of the point is the Z expectation value, cos theta. What is it here?",
@@ -17099,7 +17099,7 @@
    "timing": {
     "plannedHoldSeconds": 12,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 12.0
    },
    "questionType": "Predict the outcome",
    "instructorQuestionNarration": "Here is a prediction for you to make. What happens if we measure ket plus i in the X basis?",
@@ -17246,7 +17246,7 @@
    "timing": {
     "plannedHoldSeconds": 12,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 12.0
    },
    "questionType": "Predict the outcome",
    "instructorQuestionNarration": "Let's see if you can predict the result. What does X do to ket zero, pictured as a rotation?",
@@ -17396,7 +17396,7 @@
    "timing": {
     "plannedHoldSeconds": 10,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 10.0
    },
    "questionType": "Conceptual understanding",
    "instructorQuestionNarration": "Before we move on, let me ask you something. How could we find a real qubit's Bloch vector?",
@@ -17536,7 +17536,7 @@
    "timing": {
     "plannedHoldSeconds": 15,
     "measuredHoldOriginalSeconds": 0.65,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 15.0
    },
    "questionType": "Mathematical calculation",
    "instructorQuestionNarration": "One last challenge before we finish. Quick check: at theta equal to one hundred twenty degrees, what is the chance of zero?",
@@ -17709,7 +17709,7 @@
    "timing": {
     "plannedHoldSeconds": 8,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 8.0
    },
    "questionType": "True or false",
    "instructorQuestionNarration": "Yes or no: decide before the reveal. Does the factor i change the odds compared with plain zero point eight?",
@@ -17812,7 +17812,7 @@
     }
    ],
    "proposedVisualImprovements": [
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"
    ],
    "proposedAnimation": [
     "concept cards",
@@ -17869,7 +17869,7 @@
    "timing": {
     "plannedHoldSeconds": 10,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 10.0
    },
    "questionType": "Compare and contrast",
    "instructorQuestionNarration": "Weigh these two against each other. you expected three hundred zeros but counted three hundred nine. Is the prediction wrong?",
@@ -18018,7 +18018,7 @@
    "timing": {
     "plannedHoldSeconds": 12,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 12.0
    },
    "questionType": "Predict the outcome",
    "instructorQuestionNarration": "Let's see if you can predict the result. Could a second measurement tell us what the state was before?",
@@ -18167,7 +18167,7 @@
    "timing": {
     "plannedHoldSeconds": 12,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 12.0
    },
    "questionType": "Predict the outcome",
    "instructorQuestionNarration": "Before I show you, make a prediction. What do we get if we measure ket minus in the X basis?",
@@ -18325,7 +18325,7 @@
    "timing": {
     "plannedHoldSeconds": 12,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 12.0
    },
    "questionType": "Explain in your own words",
    "instructorQuestionNarration": "Explain this to yourself first. Why do quantum computations usually end with measurement?",
@@ -18471,7 +18471,7 @@
    "timing": {
     "plannedHoldSeconds": 10,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 10.0
    },
    "questionType": "Conceptual understanding",
    "instructorQuestionNarration": "One quick question before we continue. If an algorithm makes the answer likely, why run it many times?",
@@ -18611,7 +18611,7 @@
    "timing": {
     "plannedHoldSeconds": 15,
     "measuredHoldOriginalSeconds": 0.65,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 15.0
    },
    "questionType": "Mathematical calculation",
    "instructorQuestionNarration": "Here is your end-of-class challenge. Quick check: for zero point eight ket zero minus zero point six i ket one, how many ones in a thousand shots?",
@@ -18859,7 +18859,7 @@
    "timing": {
     "plannedHoldSeconds": 10,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 10.0
    },
    "questionType": "Conceptual understanding",
    "instructorQuestionNarration": "Try this one yourself. What number is one zero one one?",
@@ -19012,7 +19012,7 @@
    "timing": {
     "plannedHoldSeconds": 8,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 8.0
    },
    "questionType": "Visual identification",
    "instructorQuestionNarration": "Let's check that this idea is clear. What are XOR and OR of one and one?",
@@ -19162,7 +19162,7 @@
    "timing": {
     "plannedHoldSeconds": 12,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 12.0
    },
    "questionType": "Practical application",
    "instructorQuestionNarration": "One quick question before we continue. How could you build OR from NAND gates alone?",
@@ -19311,7 +19311,7 @@
    "timing": {
     "plannedHoldSeconds": 12,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 12.0
    },
    "questionType": "Predict the outcome",
    "instructorQuestionNarration": "Before I show you, make a prediction. What does a half adder give for one plus one?",
@@ -19465,7 +19465,7 @@
    "timing": {
     "plannedHoldSeconds": 10,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 10.0
    },
    "questionType": "Compare and contrast",
    "instructorQuestionNarration": "Weigh these two against each other. Is the NOT gate reversible?",
@@ -19618,7 +19618,7 @@
    "timing": {
     "plannedHoldSeconds": 15,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 15.0
    },
    "questionType": "Circuit interpretation",
    "instructorQuestionNarration": "Here is a circuit question. What happens if we apply CNOT twice to one, zero?",
@@ -19764,7 +19764,7 @@
    "timing": {
     "plannedHoldSeconds": 15,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 15.0
    },
    "questionType": "Circuit interpretation",
    "instructorQuestionNarration": "Let's read a circuit. What does a Toffoli do to one, one, one?",
@@ -19908,7 +19908,7 @@
    "timing": {
     "plannedHoldSeconds": 10,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 10.0
    },
    "questionType": "Compare and contrast",
    "instructorQuestionNarration": "Weigh these two against each other. In our example, how do we reset the ancilla after using it?",
@@ -20058,7 +20058,7 @@
    "timing": {
     "plannedHoldSeconds": 15,
     "measuredHoldOriginalSeconds": 0.65,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 15.0
    },
    "questionType": "Mathematical calculation",
    "instructorQuestionNarration": "Let's finish with a challenge that uses today's ideas. Quick check: what does a Toffoli do to one, zero, one?",
@@ -20234,7 +20234,7 @@
    "timing": {
     "plannedHoldSeconds": 10,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 12.0
    },
    "questionType": "Multiple choice",
    "instructorQuestionNarration": "Two options: choose one before the reveal. At x equal to minus one, should we increase or decrease x to go downhill?",
@@ -20399,7 +20399,7 @@
    "timing": {
     "plannedHoldSeconds": 15,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 15.0
    },
    "questionType": "Mathematical calculation",
    "instructorQuestionNarration": "Here is a calculation to try. What is the slope of sine at theta equal to zero?",
@@ -20552,7 +20552,7 @@
    "timing": {
     "plannedHoldSeconds": 10,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 10.0
    },
    "questionType": "Conceptual understanding",
    "instructorQuestionNarration": "Let's put that idea to work. a quantum program has fifty adjustable settings. What does its gradient cost?",
@@ -20694,7 +20694,7 @@
    "timing": {
     "plannedHoldSeconds": 12,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 12.0
    },
    "questionType": "Predict the outcome",
    "instructorQuestionNarration": "Before I show you, make a prediction. What happens from the same start with eta equal to one point one?",
@@ -20868,7 +20868,7 @@
    "timing": {
     "plannedHoldSeconds": 12,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 12.0
    },
    "questionType": "Explain in your own words",
    "instructorQuestionNarration": "Explain this to yourself first. Why not just nudge the angle by a tiny amount and compare?",
@@ -21023,7 +21023,7 @@
    "timing": {
     "plannedHoldSeconds": 10,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 10.0
    },
    "questionType": "Conceptual understanding",
    "instructorQuestionNarration": "Let's check that this idea is clear. What goes wrong if the cost does not match the real goal?",
@@ -21163,7 +21163,7 @@
    "timing": {
     "plannedHoldSeconds": 12,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 12.0
    },
    "questionType": "Predict the outcome",
    "instructorQuestionNarration": "Before I show you, make a prediction. we start at theta equal to zero point five and follow the slope down. Where do we end up?",
@@ -21317,7 +21317,7 @@
    "timing": {
     "plannedHoldSeconds": 12,
     "measuredHoldOriginalSeconds": 4.6,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 12.0
    },
    "questionType": "Practical application",
    "instructorQuestionNarration": "Before we move on, let me ask you something. You have noisy hardware, two hundred settings and a small budget. Which optimiser?",
@@ -21456,7 +21456,7 @@
    "timing": {
     "plannedHoldSeconds": 20,
     "measuredHoldOriginalSeconds": 0.65,
-    "measuredHoldRevoicedSeconds": "unknown: class not re-voiced or files disagree"
+    "measuredHoldRevoicedSeconds": 20.0
    },
    "questionType": "Mathematical calculation",
    "instructorQuestionNarration": "Let's finish with a challenge that uses today's ideas. Quick check: f is theta squared, theta is two, and eta is a quarter. What is the next theta?",
@@ -24095,7 +24095,7 @@
     }
    ],
    "proposedVisualImprovements": [
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"
    ],
    "proposedAnimation": [
     "concept cards",
@@ -28915,7 +28915,7 @@
     }
    ],
    "proposedVisualImprovements": [
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"
    ],
    "proposedAnimation": [
     "concept cards",
@@ -35204,7 +35204,7 @@
     }
    ],
    "proposedVisualImprovements": [
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"
    ],
    "proposedAnimation": [
     "concept cards",
@@ -37024,7 +37024,7 @@
     }
    ],
    "proposedVisualImprovements": [
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"
    ],
    "proposedAnimation": [
     "concept cards",
@@ -41546,7 +41546,7 @@
     }
    ],
    "proposedVisualImprovements": [
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"
    ],
    "proposedAnimation": [
     "concept cards",
@@ -43995,7 +43995,7 @@
    ],
    "proposedVisualImprovements": [
     "size the card to its lines (lines x lineStep + 70) and centre it; add active-line highlight synced to cues; output panel only for verified output",
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)",
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)",
     "reveal lines in step with the narration sentences; every line fully visible >= 3 s before the scene ends"
    ],
    "proposedAnimation": [
@@ -47900,7 +47900,7 @@
     }
    ],
    "proposedVisualImprovements": [
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"
    ],
    "proposedAnimation": [
     "concept cards",
@@ -50682,7 +50682,7 @@
     }
    ],
    "proposedVisualImprovements": [
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"
    ],
    "proposedAnimation": [
     "concept cards",
@@ -52584,7 +52584,7 @@
    ],
    "proposedVisualImprovements": [
     "no label below 26 px at 1080p (32 px preferred for mobile landscape); matrix names left of the matrix at equation size; Bloch labels outside the sphere",
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"
    ],
    "proposedAnimation": [
     "circuit walk-through",
@@ -54937,7 +54937,7 @@
    ],
    "proposedVisualImprovements": [
     "park the pen off the text when a note ends; fit the page to its content (strip when <= 4 lines); re-check handwriting height after the v24 scale change",
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"
    ],
    "proposedAnimation": [
     "concept cards",

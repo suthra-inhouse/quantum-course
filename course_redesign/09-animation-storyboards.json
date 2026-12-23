@@ -96,8 +96,7 @@
    "name": "measurement demo",
    "beats": [
     "ideal Born-rule bars (existing data)",
-    "PROPOSED (needs approval): seeded shot-by-shot tally filling across the sentences, labelled 'simulated shots'",
-    "final counts add up to the shots value shown"
+    "no sampled counts or shot label (D4)"
    ]
   },
   "bars": {
@@ -3880,7 +3879,7 @@
      "step": "hold",
      "plannedSeconds": 12,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 12.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -3933,7 +3932,7 @@
      "step": "hold",
      "plannedSeconds": 8,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 8.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -3986,7 +3985,7 @@
      "step": "hold",
      "plannedSeconds": 10,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 10.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -4044,7 +4043,7 @@
      "step": "hold",
      "plannedSeconds": 12,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 12.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -4092,7 +4091,7 @@
      "step": "hold",
      "plannedSeconds": 10,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 10.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -4140,7 +4139,7 @@
      "step": "hold",
      "plannedSeconds": 12,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 12.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -4193,7 +4192,7 @@
      "step": "hold",
      "plannedSeconds": 12,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 12.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -4246,7 +4245,7 @@
      "step": "hold",
      "plannedSeconds": 12,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 12.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -4299,7 +4298,7 @@
      "step": "hold",
      "plannedSeconds": 10,
      "measuredOriginalSeconds": 0.65,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 10.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -4341,7 +4340,7 @@
      "step": "hold",
      "plannedSeconds": 10,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 10.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -4394,7 +4393,7 @@
      "step": "hold",
      "plannedSeconds": 15,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 15.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -4441,7 +4440,7 @@
      "step": "hold",
      "plannedSeconds": 8,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 8.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -4494,7 +4493,7 @@
      "step": "hold",
      "plannedSeconds": 15,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 15.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -4551,7 +4550,7 @@
      "step": "hold",
      "plannedSeconds": 12,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 12.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -4599,7 +4598,7 @@
      "step": "hold",
      "plannedSeconds": 8,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 8.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -4647,7 +4646,7 @@
      "step": "hold",
      "plannedSeconds": 15,
      "measuredOriginalSeconds": 0.65,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 15.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -4689,7 +4688,7 @@
      "step": "hold",
      "plannedSeconds": 10,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 10.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -4742,7 +4741,7 @@
      "step": "hold",
      "plannedSeconds": 15,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 15.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -4794,7 +4793,7 @@
      "step": "hold",
      "plannedSeconds": 15,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 15.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -4847,7 +4846,7 @@
      "step": "hold",
      "plannedSeconds": 8,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 8.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -4894,7 +4893,7 @@
      "step": "hold",
      "plannedSeconds": 12,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 12.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -4952,7 +4951,7 @@
      "step": "hold",
      "plannedSeconds": 12,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 12.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -5004,7 +5003,7 @@
      "step": "hold",
      "plannedSeconds": 12,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 12.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -5046,7 +5045,7 @@
      "step": "hold",
      "plannedSeconds": 12,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 12.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -5088,7 +5087,7 @@
      "step": "hold",
      "plannedSeconds": 12,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 12.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -5146,7 +5145,7 @@
      "step": "hold",
      "plannedSeconds": 20,
      "measuredOriginalSeconds": 0.65,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 20.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -5188,7 +5187,7 @@
      "step": "hold",
      "plannedSeconds": 10,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 10.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -5241,7 +5240,7 @@
      "step": "hold",
      "plannedSeconds": 8,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 8.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -5283,7 +5282,7 @@
      "step": "hold",
      "plannedSeconds": 12,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 12.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -5330,7 +5329,7 @@
      "step": "hold",
      "plannedSeconds": 12,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 12.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -5388,7 +5387,7 @@
      "step": "hold",
      "plannedSeconds": 12,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 12.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -5441,7 +5440,7 @@
      "step": "hold",
      "plannedSeconds": 8,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 8.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -5488,7 +5487,7 @@
      "step": "hold",
      "plannedSeconds": 15,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 15.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -5535,7 +5534,7 @@
      "step": "hold",
      "plannedSeconds": 12,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 12.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -5588,7 +5587,7 @@
      "step": "hold",
      "plannedSeconds": 12,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 12.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -5635,7 +5634,7 @@
      "step": "hold",
      "plannedSeconds": 10,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 10.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -5683,7 +5682,7 @@
      "step": "hold",
      "plannedSeconds": 15,
      "measuredOriginalSeconds": 0.65,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 15.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -5725,7 +5724,7 @@
      "step": "hold",
      "plannedSeconds": 8,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 8.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -5767,7 +5766,7 @@
      "step": "hold",
      "plannedSeconds": 10,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 10.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -5820,7 +5819,7 @@
      "step": "hold",
      "plannedSeconds": 12,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 12.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -5878,7 +5877,7 @@
      "step": "hold",
      "plannedSeconds": 12,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 12.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -5935,7 +5934,7 @@
      "step": "hold",
      "plannedSeconds": 12,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 12.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -5983,7 +5982,7 @@
      "step": "hold",
      "plannedSeconds": 10,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 10.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -6031,7 +6030,7 @@
      "step": "hold",
      "plannedSeconds": 15,
      "measuredOriginalSeconds": 0.65,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 15.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -6073,7 +6072,7 @@
      "step": "hold",
      "plannedSeconds": 10,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 10.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -6121,7 +6120,7 @@
      "step": "hold",
      "plannedSeconds": 8,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 8.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -6168,7 +6167,7 @@
      "step": "hold",
      "plannedSeconds": 12,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 12.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -6221,7 +6220,7 @@
      "step": "hold",
      "plannedSeconds": 12,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 12.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -6279,7 +6278,7 @@
      "step": "hold",
      "plannedSeconds": 10,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 10.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -6327,7 +6326,7 @@
      "step": "hold",
      "plannedSeconds": 15,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 15.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -6374,7 +6373,7 @@
      "step": "hold",
      "plannedSeconds": 15,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 15.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -6427,7 +6426,7 @@
      "step": "hold",
      "plannedSeconds": 10,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 10.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -6480,7 +6479,7 @@
      "step": "hold",
      "plannedSeconds": 15,
      "measuredOriginalSeconds": 0.65,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 15.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -6525,7 +6524,7 @@
      "step": "hold",
      "plannedSeconds": 10,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 12.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -6578,7 +6577,7 @@
      "step": "hold",
      "plannedSeconds": 15,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 15.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -6631,7 +6630,7 @@
      "step": "hold",
      "plannedSeconds": 10,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 10.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -6679,7 +6678,7 @@
      "step": "hold",
      "plannedSeconds": 12,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 12.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -6742,7 +6741,7 @@
      "step": "hold",
      "plannedSeconds": 12,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 12.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -6795,7 +6794,7 @@
      "step": "hold",
      "plannedSeconds": 10,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 10.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -6843,7 +6842,7 @@
      "step": "hold",
      "plannedSeconds": 12,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 12.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -6901,7 +6900,7 @@
      "step": "hold",
      "plannedSeconds": 12,
      "measuredOriginalSeconds": 4.6,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 12.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {
@@ -6954,7 +6953,7 @@
      "step": "hold",
      "plannedSeconds": 20,
      "measuredOriginalSeconds": 0.65,
-     "measuredRevoicedSeconds": null,
+     "measuredRevoicedSeconds": 20.0,
      "visual": "card + thinking bar; answer hidden"
     },
     {

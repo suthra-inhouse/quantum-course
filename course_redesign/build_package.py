@@ -78,7 +78,7 @@ TAGS = {
            "change": "park the pen off the text when a note ends; fit the page to its content (strip when <= 4 lines); re-check handwriting height after the v24 scale change"},
     "G6": {"issue": "measurement scenes describe shots but show fixed bars", "v24": "open",
            "v24Evidence": "stages.tsx MeasurementStage unchanged: probability bars + '<shots> shots' subtitle at 22 px; no sampling",
-           "change": "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"},
+           "change": "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"},
     "R1": {"issue": "more than 15 on-screen characters per second", "v24": "open",
            "v24Evidence": "content pacing; not changed by v24",
            "change": "reveal lines in step with the narration sentences; every line fully visible >= 3 s before the scene ends"},
@@ -99,7 +99,7 @@ LAYOUT_BA = {  # before (18-12-2026 renders, visual-plan.md) / after (proposal) 
     "G3": ("code in the top 35-55% of a fixed-height card", "card height = lines x lineStep + 70, centred; active line tinted; output panel below only when verified", ["src/remotion/masterclass/stages.tsx CodeCardStage"]),
     "G4": ("22 px names under matrices, 19 px gate labels, Bloch labels on the equator", "names left of the matrix at equation size, labels >= 32 px, Bloch labels outside with leaders", ["src/remotion/masterclass/stages.tsx (75 literal sizes 18-25 px)", "src/remotion/masterclass/kit.tsx matrix label"]),
     "G5": ("white page 60-70% blank at 95%, pen over the last note", "page fitted to content (strip for <= 4 lines), pen parked off the ink", ["src/remotion/masterclass/MasterClass.tsx geoOf", "src/remotion/compositions/Notepad.tsx Pen"]),
-    "G6": ("2-4 bars grow once to Born-rule values; subtitle says '100 shots'", "ideal bars + seeded tally filling per sentence, labelled 'simulated shots' (approval D4)", ["src/remotion/masterclass/stages.tsx MeasurementStage", "scene data `shots`"]),
+    "G6": ("2-4 bars grow once to Born-rule values; subtitle says '100 shots'", "ideal bars labelled 'Ideal Born-rule distribution', no shot label (D4)", ["src/remotion/masterclass/stages.tsx MeasurementStage", "scene data `shots`"]),
     "R1": ("all text at once, > 15 characters/s", "lines revealed one per narration sentence", ["the stage component of each listed scene"]),
 }
 STRESS_TXT = {"T1": "longest text (301-character code block)", "T2": "densest layout (438 characters, 23/s)",
@@ -166,8 +166,7 @@ ANIM = {
     "protocol": ("protocol timeline", ["left-to-right timeline using the scene's own step labels", "each stage lights up with its sentence", "classical bits drawn as amber arrows"]),
     "codeCard": ("IDE code walk-through", ["code card fitted to its lines (G3), syntax colouring", "active line highlighted with its sentence",
                                            "output panel only when the output is in the scene data and verified (see qa/code-cards.json)"]),
-    "measurement": ("measurement demo", ["ideal Born-rule bars (existing data)", "PROPOSED (needs approval): seeded shot-by-shot tally filling across the sentences, labelled 'simulated shots'",
-                                         "final counts add up to the shots value shown"]),
+    "measurement": ("measurement demo", ["ideal Born-rule bars (existing data)", "no sampled counts or shot label (D4)"]),
     "bars": ("probability bars", ["bars grow with the sentence that gives the value", "values printed on the bars at ≥ 26 px", "sum-to-one check shown when the narration states it"]),
     "bloch": ("Bloch sphere", ["state arrow moves only between angles given in the scene data", "axis labels outside the sphere with leader lines (G4)"]),
     "geometry": ("vectors / complex plane", ["axes, then vectors in narration order", "rotation animated only between angles in the scene data"]),
@@ -323,7 +322,7 @@ def main():
                 "inaccessible": ["Course-redesign.md: not found in the repository, Downloads, Desktop or Documents",
                                  "Lesson-checklist.csv: not found in the same places",
                                  "the uploaded representative first-of-module videos: not in this workspace (all 38 rendered videos were used instead)",
-                                 "Qiskit and NumPy: not installed, so 21 code cards could not be executed",
+                                 "an IBM Quantum account: 2 code cards using qiskit_ibm_runtime were not run",
                                  "rendered v24 videos: none exist (8 v24 stills of B1_04 were rendered for this audit)"]}
     lesson_bounds = []
     topics_out, scenes_out, inter_out, csv_rows, cue_sheets, class_rows = [], [], [], [], [], []

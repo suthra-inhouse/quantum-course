@@ -34,7 +34,7 @@ Your class list matches `lectures_workspace/course/curriculum.json` exactly [ver
 
 - `Course-redesign.md`: not found.
 - `Lesson-checklist.csv`: not found. Every count here therefore comes from the course's own files (`curriculum.json`, `course_content/`, the rendered scene files), not from a checklist.
-- Qiskit and NumPy: not installed (21 code cards could not be executed).
+- An IBM Quantum account: 2 code cards that use `qiskit_ibm_runtime` were not run (no credentials are entered by this audit).
 
 **Versions** (details in `02-course-manifest.json` → `versionIssues`):
 
@@ -116,16 +116,16 @@ Historical logs were used only to locate files. Coverage, counts and statuses he
     - B10_03 s11/12/31 (the OpenQASM 2 simplification);
     - B10_01 s13 (`git push` needs a configured remote);
     - B10_03 s13 (`qasm3.loads` needs `qiskit-qasm3-import`).
-- **Code cards** (`qa/code-cards.json`):
+- **Code cards** (`qa/code-cards.json`; run 2026-12-23 with Qiskit 2.6.3, Qiskit Aer 0.18.4, NumPy 2.4.6, matplotlib 3.11.2 in an isolated folder, decision D7):
 
   | Result | Cards |
   |---|---|
-  | Self-contained Python, run here, output matches the card's comment (B5_03 seg_05, seg_06) | 2 |
-  | **Blocked:** needs NumPy or Qiskit, neither installed here | 21 |
-  | Fragment that needs names from an earlier card | 6 |
+  | Ran; output matches the card (2 of them by simulating the `counts -> {…}` claim, 1,024 shots) | 11 |
+  | Ran without error; prints nothing, or its comments state no output | 9 |
+  | **Ran; output differs:** B10_01 seg_09 prints `{np.str_('00'): np.float64(0.4999999999999999), …}` under NumPy 2, not `{'00': 0.5, '11': 0.5}` | 1 |
+  | Fragment using `qc`/`backend` defined outside its class | 6 |
+  | Needs an IBM Quantum account (`qiskit_ibm_runtime`): not run | 2 |
   | Bash, OpenQASM or pseudocode | 9 |
-
-  Displayed outputs for the blocked cards are not execution-verified.
 
 ## 6. Visual problems [verified in frames of the 18-12-2026 renders; evidence in `visual-plan.md` §5–6]
 
@@ -191,7 +191,7 @@ This package edits none of those files. `tools/check_applied_interactions.py` co
 
 ## 8. Missing dependencies
 
-- **Qiskit and NumPy** are not installed. Code outputs can't be run here, and installing them needs your OK.
+- **Qiskit and NumPy:** installed 2026-12-23 in `tools/codecheck/site` (D7); see section 5.
 - **v24 renders:** no v24 video exists. Only 8 v24 stills of B1_04 have been seen (section 6.1).
 - **Writer and approval inputs:**
   - 6 rewordings to approve;

@@ -1746,7 +1746,7 @@
   "Course-redesign.md: not found in the repository, Downloads, Desktop or Documents",
   "Lesson-checklist.csv: not found in the same places",
   "the uploaded representative first-of-module videos: not in this workspace (all 38 rendered videos were used instead)",
-  "Qiskit and NumPy: not installed, so 21 code cards could not be executed",
+  "an IBM Quantum account: 2 code cards using qiskit_ibm_runtime were not run",
   "rendered v24 videos: none exist (8 v24 stills of B1_04 were rendered for this audit)"
  ]
 }

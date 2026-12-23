@@ -136,7 +136,7 @@ Counts are scenes per module, from `09-animation-storyboards.json` → `moduleSc
 | B7 | registers, tensor products | mathFormula 11, bars 6, circuit 6 | — |
 | B8 | CNOT, controlled phase, truth tables | mathFormula 12, circuit 5, bars 5 | control/target colours |
 | B9 | circuits, execution order | mathFormula 11, circuit 6, codeCard 3 | T1 stress scene (B9_01 s16) |
-| B10 | Python, Git, Qiskit | **codeCard 19**, cards 38 | G3 + code verification blocked (no Qiskit) |
+| B10 | Python, Git, Qiskit | **codeCard 19**, cards 38 | G3; code verified with Qiskit 2.6 (1 output differs: B10_01 seg_09) |
 | B11 | teleportation stages | cards 42, circuit 6, codeCard 5, protocol **1** | only one protocol scene exists (S8); a timeline needs the scenes' own step labels |
 | B12 | oracles, measurement outcomes | cards 64, mathFormula 10, circuit 6 | T4 stress scenes |
 

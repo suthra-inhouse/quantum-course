@@ -35,7 +35,7 @@
    "issue": "measurement scenes describe shots but show fixed bars",
    "v24": "open",
    "v24Evidence": "stages.tsx MeasurementStage unchanged: probability bars + '<shots> shots' subtitle at 22 px; no sampling",
-   "change": "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"
+   "change": "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"
   },
   "R1": {
    "issue": "more than 15 on-screen characters per second",
@@ -135,7 +135,7 @@
   },
   "G6": {
    "before": "2-4 bars grow once to Born-rule values; subtitle says '100 shots'",
-   "after": "ideal bars + seeded tally filling per sentence, labelled 'simulated shots' (approval D4)",
+   "after": "ideal bars labelled 'Ideal Born-rule distribution', no shot label (D4)",
    "sourceLocations": [
     "src/remotion/masterclass/stages.tsx MeasurementStage",
     "scene data `shots`"
@@ -5407,14 +5407,14 @@
    ],
    "stressTest": null,
    "proposedChanges": [
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)",
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)",
     "add the expected-value line 0.6 from the scene's own numbers; no invented running-mean curve"
    ],
    "beforeAfter": [
     {
      "tag": "G6",
      "before": "2-4 bars grow once to Born-rule values; subtitle says '100 shots'",
-     "after": "ideal bars + seeded tally filling per sentence, labelled 'simulated shots' (approval D4)",
+     "after": "ideal bars labelled 'Ideal Born-rule distribution', no shot label (D4)",
      "sourceLocations": [
       "src/remotion/masterclass/stages.tsx MeasurementStage",
       "scene data `shots`"
@@ -6536,13 +6536,13 @@
    ],
    "stressTest": null,
    "proposedChanges": [
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"
    ],
    "beforeAfter": [
     {
      "tag": "G6",
      "before": "2-4 bars grow once to Born-rule values; subtitle says '100 shots'",
-     "after": "ideal bars + seeded tally filling per sentence, labelled 'simulated shots' (approval D4)",
+     "after": "ideal bars labelled 'Ideal Born-rule distribution', no shot label (D4)",
      "sourceLocations": [
       "src/remotion/masterclass/stages.tsx MeasurementStage",
       "scene data `shots`"
@@ -8288,13 +8288,13 @@
    ],
    "stressTest": null,
    "proposedChanges": [
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"
    ],
    "beforeAfter": [
     {
      "tag": "G6",
      "before": "2-4 bars grow once to Born-rule values; subtitle says '100 shots'",
-     "after": "ideal bars + seeded tally filling per sentence, labelled 'simulated shots' (approval D4)",
+     "after": "ideal bars labelled 'Ideal Born-rule distribution', no shot label (D4)",
      "sourceLocations": [
       "src/remotion/masterclass/stages.tsx MeasurementStage",
       "scene data `shots`"
@@ -8897,13 +8897,13 @@
    ],
    "stressTest": null,
    "proposedChanges": [
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"
    ],
    "beforeAfter": [
     {
      "tag": "G6",
      "before": "2-4 bars grow once to Born-rule values; subtitle says '100 shots'",
-     "after": "ideal bars + seeded tally filling per sentence, labelled 'simulated shots' (approval D4)",
+     "after": "ideal bars labelled 'Ideal Born-rule distribution', no shot label (D4)",
      "sourceLocations": [
       "src/remotion/masterclass/stages.tsx MeasurementStage",
       "scene data `shots`"
@@ -10028,13 +10028,13 @@
    ],
    "stressTest": null,
    "proposedChanges": [
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"
    ],
    "beforeAfter": [
     {
      "tag": "G6",
      "before": "2-4 bars grow once to Born-rule values; subtitle says '100 shots'",
-     "after": "ideal bars + seeded tally filling per sentence, labelled 'simulated shots' (approval D4)",
+     "after": "ideal bars labelled 'Ideal Born-rule distribution', no shot label (D4)",
      "sourceLocations": [
       "src/remotion/masterclass/stages.tsx MeasurementStage",
       "scene data `shots`"
@@ -11325,13 +11325,13 @@
    ],
    "stressTest": null,
    "proposedChanges": [
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"
    ],
    "beforeAfter": [
     {
      "tag": "G6",
      "before": "2-4 bars grow once to Born-rule values; subtitle says '100 shots'",
-     "after": "ideal bars + seeded tally filling per sentence, labelled 'simulated shots' (approval D4)",
+     "after": "ideal bars labelled 'Ideal Born-rule distribution', no shot label (D4)",
      "sourceLocations": [
       "src/remotion/masterclass/stages.tsx MeasurementStage",
       "scene data `shots`"
@@ -12912,13 +12912,13 @@
    ],
    "stressTest": null,
    "proposedChanges": [
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"
    ],
    "beforeAfter": [
     {
      "tag": "G6",
      "before": "2-4 bars grow once to Born-rule values; subtitle says '100 shots'",
-     "after": "ideal bars + seeded tally filling per sentence, labelled 'simulated shots' (approval D4)",
+     "after": "ideal bars labelled 'Ideal Born-rule distribution', no shot label (D4)",
      "sourceLocations": [
       "src/remotion/masterclass/stages.tsx MeasurementStage",
       "scene data `shots`"
@@ -13983,13 +13983,13 @@
    ],
    "stressTest": null,
    "proposedChanges": [
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"
    ],
    "beforeAfter": [
     {
      "tag": "G6",
      "before": "2-4 bars grow once to Born-rule values; subtitle says '100 shots'",
-     "after": "ideal bars + seeded tally filling per sentence, labelled 'simulated shots' (approval D4)",
+     "after": "ideal bars labelled 'Ideal Born-rule distribution', no shot label (D4)",
      "sourceLocations": [
       "src/remotion/masterclass/stages.tsx MeasurementStage",
       "scene data `shots`"
@@ -14966,14 +14966,14 @@
    ],
    "stressTest": null,
    "proposedChanges": [
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)",
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)",
     "set shots to 1024 in the scene data (no narration change)"
    ],
    "beforeAfter": [
     {
      "tag": "G6",
      "before": "2-4 bars grow once to Born-rule values; subtitle says '100 shots'",
-     "after": "ideal bars + seeded tally filling per sentence, labelled 'simulated shots' (approval D4)",
+     "after": "ideal bars labelled 'Ideal Born-rule distribution', no shot label (D4)",
      "sourceLocations": [
       "src/remotion/masterclass/stages.tsx MeasurementStage",
       "scene data `shots`"
@@ -15182,13 +15182,13 @@
    ],
    "stressTest": null,
    "proposedChanges": [
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"
    ],
    "beforeAfter": [
     {
      "tag": "G6",
      "before": "2-4 bars grow once to Born-rule values; subtitle says '100 shots'",
-     "after": "ideal bars + seeded tally filling per sentence, labelled 'simulated shots' (approval D4)",
+     "after": "ideal bars labelled 'Ideal Born-rule distribution', no shot label (D4)",
      "sourceLocations": [
       "src/remotion/masterclass/stages.tsx MeasurementStage",
       "scene data `shots`"
@@ -19203,12 +19203,10 @@
    "instructorLayoutNote": "v24 inset 136 px",
    "animationTemplate": "codeCard",
    "codeVerification": {
-    "status": "blocked_missing_package",
-    "missing": [
-     "numpy"
-    ],
+    "status": "executed_match",
+    "missing": null,
     "undefined": null,
-    "stdout": null
+    "stdout": "[0.5 0.5]"
    },
    "redesignStatus": "needs_design_work"
   },
@@ -19320,10 +19318,10 @@
    "instructorLayoutNote": "v24 inset 136 px",
    "animationTemplate": "codeCard",
    "codeVerification": {
-    "status": "blocked_fragment",
+    "status": "executed_match",
     "missing": null,
     "undefined": null,
-    "stdout": null
+    "stdout": "[-1.  1.]"
    },
    "redesignStatus": "needs_design_work"
   },
@@ -19453,12 +19451,10 @@
    "instructorLayoutNote": "v24 inset 136 px",
    "animationTemplate": "codeCard",
    "codeVerification": {
-    "status": "blocked_missing_package",
-    "missing": [
-     "matplotlib"
-    ],
+    "status": "executed_no_output",
+    "missing": null,
     "undefined": null,
-    "stdout": null
+    "stdout": ""
    },
    "redesignStatus": "needs_design_work"
   },
@@ -20770,13 +20766,13 @@
    ],
    "stressTest": null,
    "proposedChanges": [
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"
    ],
    "beforeAfter": [
     {
      "tag": "G6",
      "before": "2-4 bars grow once to Born-rule values; subtitle says '100 shots'",
-     "after": "ideal bars + seeded tally filling per sentence, labelled 'simulated shots' (approval D4)",
+     "after": "ideal bars labelled 'Ideal Born-rule distribution', no shot label (D4)",
      "sourceLocations": [
       "src/remotion/masterclass/stages.tsx MeasurementStage",
       "scene data `shots`"
@@ -21765,12 +21761,10 @@
    "instructorLayoutNote": "v24 inset 136 px",
    "animationTemplate": "codeCard",
    "codeVerification": {
-    "status": "blocked_missing_package",
-    "missing": [
-     "numpy"
-    ],
+    "status": "executed_match",
+    "missing": null,
     "undefined": null,
-    "stdout": null
+    "stdout": "True\nTrue"
    },
    "redesignStatus": "needs_design_work"
   },
@@ -22158,12 +22152,10 @@
    "instructorLayoutNote": "v24 inset 136 px",
    "animationTemplate": "codeCard",
    "codeVerification": {
-    "status": "blocked_missing_package",
-    "missing": [
-     "numpy"
-    ],
+    "status": "executed_match",
+    "missing": null,
     "undefined": null,
-    "stdout": null
+    "stdout": "[0.75 0.25]"
    },
    "redesignStatus": "needs_design_work"
   },
@@ -22522,12 +22514,10 @@
    "instructorLayoutNote": "v24 inset 136 px",
    "animationTemplate": "codeCard",
    "codeVerification": {
-    "status": "blocked_missing_package",
-    "missing": [
-     "numpy"
-    ],
+    "status": "executed_no_stated_output",
+    "missing": null,
     "undefined": null,
-    "stdout": null
+    "stdout": "0.5 [0.93879128 0.06120872]\n1.0 [0.77015115 0.22984885]\n1.5 [0.5353686 0.4646314]"
    },
    "redesignStatus": "needs_design_work"
   },
@@ -25044,13 +25034,13 @@
    ],
    "stressTest": null,
    "proposedChanges": [
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"
    ],
    "beforeAfter": [
     {
      "tag": "G6",
      "before": "2-4 bars grow once to Born-rule values; subtitle says '100 shots'",
-     "after": "ideal bars + seeded tally filling per sentence, labelled 'simulated shots' (approval D4)",
+     "after": "ideal bars labelled 'Ideal Born-rule distribution', no shot label (D4)",
      "sourceLocations": [
       "src/remotion/masterclass/stages.tsx MeasurementStage",
       "scene data `shots`"
@@ -25885,12 +25875,10 @@
    "instructorLayoutNote": "v24 inset 136 px",
    "animationTemplate": "codeCard",
    "codeVerification": {
-    "status": "blocked_missing_package",
-    "missing": [
-     "numpy"
-    ],
+    "status": "executed_match",
+    "missing": null,
     "undefined": null,
-    "stdout": null
+    "stdout": "[0.5 0.  0.  0.5]"
    },
    "redesignStatus": "needs_design_work"
   },
@@ -30326,12 +30314,10 @@
    "instructorLayoutNote": "v24 inset 136 px",
    "animationTemplate": "codeCard",
    "codeVerification": {
-    "status": "blocked_missing_package",
-    "missing": [
-     "numpy"
-    ],
+    "status": "executed_match",
+    "missing": null,
     "undefined": null,
-    "stdout": null
+    "stdout": "0.4999999999999999"
    },
    "redesignStatus": "needs_design_work"
   },
@@ -30401,13 +30387,13 @@
    ],
    "stressTest": null,
    "proposedChanges": [
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"
    ],
    "beforeAfter": [
     {
      "tag": "G6",
      "before": "2-4 bars grow once to Born-rule values; subtitle says '100 shots'",
-     "after": "ideal bars + seeded tally filling per sentence, labelled 'simulated shots' (approval D4)",
+     "after": "ideal bars labelled 'Ideal Born-rule distribution', no shot label (D4)",
      "sourceLocations": [
       "src/remotion/masterclass/stages.tsx MeasurementStage",
       "scene data `shots`"
@@ -32049,13 +32035,13 @@
    ],
    "stressTest": null,
    "proposedChanges": [
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"
    ],
    "beforeAfter": [
     {
      "tag": "G6",
      "before": "2-4 bars grow once to Born-rule values; subtitle says '100 shots'",
-     "after": "ideal bars + seeded tally filling per sentence, labelled 'simulated shots' (approval D4)",
+     "after": "ideal bars labelled 'Ideal Born-rule distribution', no shot label (D4)",
      "sourceLocations": [
       "src/remotion/masterclass/stages.tsx MeasurementStage",
       "scene data `shots`"
@@ -33036,12 +33022,10 @@
    "instructorLayoutNote": "v24 inset 136 px",
    "animationTemplate": "codeCard",
    "codeVerification": {
-    "status": "blocked_missing_package",
-    "missing": [
-     "numpy"
-    ],
+    "status": "executed_no_stated_output",
+    "missing": null,
     "undefined": null,
-    "stdout": null
+    "stdout": "[[ 0.707  0.     0.707  0.   ]\n [ 0.     0.707  0.     0.707]\n [ 0.     0.707  0.    -0.707]\n [ 0.707  0.    -0.707  0.   ]]\n[0.70710678 0.         0.         0.70710678]"
    },
    "redesignStatus": "needs_design_work"
   },
@@ -35985,13 +35969,13 @@
    ],
    "stressTest": null,
    "proposedChanges": [
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"
    ],
    "beforeAfter": [
     {
      "tag": "G6",
      "before": "2-4 bars grow once to Born-rule values; subtitle says '100 shots'",
-     "after": "ideal bars + seeded tally filling per sentence, labelled 'simulated shots' (approval D4)",
+     "after": "ideal bars labelled 'Ideal Born-rule distribution', no shot label (D4)",
      "sourceLocations": [
       "src/remotion/masterclass/stages.tsx MeasurementStage",
       "scene data `shots`"
@@ -37171,12 +37155,10 @@
    "instructorLayoutNote": "v24 inset 136 px",
    "animationTemplate": "codeCard",
    "codeVerification": {
-    "status": "blocked_missing_package",
-    "missing": [
-     "qiskit"
-    ],
+    "status": "executed_match",
+    "missing": null,
     "undefined": null,
-    "stdout": null
+    "stdout": "2 2"
    },
    "redesignStatus": "needs_design_work"
   },
@@ -37306,10 +37288,10 @@
    "instructorLayoutNote": "v24 inset 136 px",
    "animationTemplate": "codeCard",
    "codeVerification": {
-    "status": "blocked_fragment",
+    "status": "executed_no_output",
     "missing": null,
     "undefined": null,
-    "stdout": null
+    "stdout": ""
    },
    "redesignStatus": "needs_design_work"
   },
@@ -37439,10 +37421,10 @@
    "instructorLayoutNote": "v24 inset 136 px",
    "animationTemplate": "codeCard",
    "codeVerification": {
-    "status": "blocked_fragment",
+    "status": "executed_no_stated_output",
     "missing": null,
     "undefined": null,
-    "stdout": null
+    "stdout": "┌───┐                ┌─┐   \nq_0: ┤ H ├──■─────────────┤M├───\n     └───┘┌─┴─┐┌─────────┐└╥┘┌─┐\nq_1: ─────┤ X ├┤ Rz(0.5) ├─╫─┤M├\n          └───┘└─────────┘ ║ └╥┘\nc: 2/══════════════════════╩══╩═\n                           0  1"
    },
    "redesignStatus": "needs_design_work"
   },
@@ -37586,12 +37568,10 @@
    "instructorLayoutNote": "v24 inset 136 px",
    "animationTemplate": "codeCard",
    "codeVerification": {
-    "status": "blocked_missing_package",
-    "missing": [
-     "qiskit"
-    ],
+    "status": "executed_mismatch",
+    "missing": null,
     "undefined": null,
-    "stdout": null
+    "stdout": "{np.str_('00'): np.float64(0.4999999999999999), np.str_('11'): np.float64(0.4999999999999999)}"
    },
    "redesignStatus": "needs_design_work"
   },
@@ -38197,13 +38177,10 @@
    "instructorLayoutNote": "v24 inset 136 px",
    "animationTemplate": "codeCard",
    "codeVerification": {
-    "status": "blocked_missing_package",
-    "missing": [
-     "qiskit",
-     "qiskit_aer"
-    ],
+    "status": "executed_no_stated_output",
+    "missing": null,
     "undefined": null,
-    "stdout": null
+    "stdout": "{'00': 500, '11': 500}"
    },
    "redesignStatus": "needs_design_work"
   },
@@ -38230,13 +38207,13 @@
    ],
    "stressTest": null,
    "proposedChanges": [
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"
    ],
    "beforeAfter": [
     {
      "tag": "G6",
      "before": "2-4 bars grow once to Born-rule values; subtitle says '100 shots'",
-     "after": "ideal bars + seeded tally filling per sentence, labelled 'simulated shots' (approval D4)",
+     "after": "ideal bars labelled 'Ideal Born-rule distribution', no shot label (D4)",
      "sourceLocations": [
       "src/remotion/masterclass/stages.tsx MeasurementStage",
       "scene data `shots`"
@@ -38347,12 +38324,12 @@
    "instructorLayoutNote": "v24 inset 136 px",
    "animationTemplate": "codeCard",
    "codeVerification": {
-    "status": "blocked_missing_package",
-    "missing": [
-     "qiskit_aer"
+    "status": "blocked_fragment",
+    "missing": null,
+    "undefined": [
+     "backend"
     ],
-    "undefined": null,
-    "stdout": null
+    "stdout": ""
    },
    "redesignStatus": "needs_design_work"
   },
@@ -38754,10 +38731,8 @@
    "instructorLayoutNote": "v24 inset 136 px",
    "animationTemplate": "codeCard",
    "codeVerification": {
-    "status": "blocked_missing_package",
-    "missing": [
-     "qiskit_ibm_runtime"
-    ],
+    "status": "blocked_needs_ibm_account",
+    "missing": null,
     "undefined": null,
     "stdout": null
    },
@@ -38903,11 +38878,8 @@
    "instructorLayoutNote": "v24 inset 136 px",
    "animationTemplate": "codeCard",
    "codeVerification": {
-    "status": "blocked_missing_package",
-    "missing": [
-     "qiskit",
-     "qiskit_ibm_runtime"
-    ],
+    "status": "blocked_needs_ibm_account",
+    "missing": null,
     "undefined": null,
     "stdout": null
    },
@@ -39900,12 +39872,12 @@
    "instructorLayoutNote": "v24 inset 136 px",
    "animationTemplate": "codeCard",
    "codeVerification": {
-    "status": "blocked_missing_package",
-    "missing": [
-     "qiskit"
+    "status": "blocked_fragment",
+    "missing": null,
+    "undefined": [
+     "qc"
     ],
-    "undefined": null,
-    "stdout": null
+    "stdout": ""
    },
    "redesignStatus": "needs_design_work"
   },
@@ -40049,12 +40021,12 @@
    "instructorLayoutNote": "v24 inset 136 px",
    "animationTemplate": "codeCard",
    "codeVerification": {
-    "status": "blocked_missing_package",
-    "missing": [
-     "qiskit"
+    "status": "blocked_fragment",
+    "missing": null,
+    "undefined": [
+     "qc"
     ],
-    "undefined": null,
-    "stdout": null
+    "stdout": ""
    },
    "redesignStatus": "needs_design_work"
   },
@@ -40198,12 +40170,12 @@
    "instructorLayoutNote": "v24 inset 136 px",
    "animationTemplate": "codeCard",
    "codeVerification": {
-    "status": "blocked_missing_package",
-    "missing": [
-     "qiskit"
+    "status": "blocked_fragment",
+    "missing": null,
+    "undefined": [
+     "qc"
     ],
-    "undefined": null,
-    "stdout": null
+    "stdout": ""
    },
    "redesignStatus": "needs_design_work"
   },
@@ -40336,7 +40308,7 @@
     "status": "blocked_fragment",
     "missing": null,
     "undefined": [
-     "QuantumCircuit"
+     "qc"
     ],
     "stdout": ""
    },
@@ -41467,12 +41439,10 @@
    "instructorLayoutNote": "v24 inset 136 px",
    "animationTemplate": "codeCard",
    "codeVerification": {
-    "status": "blocked_missing_package",
-    "missing": [
-     "qiskit"
-    ],
+    "status": "executed_no_output",
+    "missing": null,
     "undefined": null,
-    "stdout": null
+    "stdout": ""
    },
    "redesignStatus": "needs_design_work"
   },
@@ -41602,10 +41572,10 @@
    "instructorLayoutNote": "v24 inset 136 px",
    "animationTemplate": "codeCard",
    "codeVerification": {
-    "status": "blocked_fragment",
+    "status": "executed_no_output",
     "missing": null,
     "undefined": null,
-    "stdout": null
+    "stdout": ""
    },
    "redesignStatus": "needs_design_work"
   },
@@ -41718,13 +41688,13 @@
    ],
    "stressTest": null,
    "proposedChanges": [
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"
    ],
    "beforeAfter": [
     {
      "tag": "G6",
      "before": "2-4 bars grow once to Born-rule values; subtitle says '100 shots'",
-     "after": "ideal bars + seeded tally filling per sentence, labelled 'simulated shots' (approval D4)",
+     "after": "ideal bars labelled 'Ideal Born-rule distribution', no shot label (D4)",
      "sourceLocations": [
       "src/remotion/masterclass/stages.tsx MeasurementStage",
       "scene data `shots`"
@@ -41907,10 +41877,10 @@
    "instructorLayoutNote": "v24 inset 136 px",
    "animationTemplate": "codeCard",
    "codeVerification": {
-    "status": "blocked_fragment",
+    "status": "executed_no_output",
     "missing": null,
     "undefined": null,
-    "stdout": null
+    "stdout": ""
    },
    "redesignStatus": "needs_design_work"
   },
@@ -42878,12 +42848,10 @@
    "instructorLayoutNote": "v24 inset 136 px",
    "animationTemplate": "codeCard",
    "codeVerification": {
-    "status": "blocked_missing_package",
-    "missing": [
-     "qiskit"
-    ],
+    "status": "executed_match",
+    "missing": null,
     "undefined": null,
-    "stdout": null
+    "stdout": ""
    },
    "redesignStatus": "needs_design_work"
   },
@@ -44137,13 +44105,12 @@
    "instructorLayoutNote": "v24 inset 136 px",
    "animationTemplate": "codeCard",
    "codeVerification": {
-    "status": "blocked_missing_package",
-    "missing": [
-     "numpy",
-     "qiskit"
+    "status": "blocked_fragment",
+    "missing": null,
+    "undefined": [
+     "qc"
     ],
-    "undefined": null,
-    "stdout": null
+    "stdout": ""
    },
    "redesignStatus": "needs_design_work"
   },
@@ -44256,13 +44223,13 @@
    ],
    "stressTest": null,
    "proposedChanges": [
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"
    ],
    "beforeAfter": [
     {
      "tag": "G6",
      "before": "2-4 bars grow once to Born-rule values; subtitle says '100 shots'",
-     "after": "ideal bars + seeded tally filling per sentence, labelled 'simulated shots' (approval D4)",
+     "after": "ideal bars labelled 'Ideal Born-rule distribution', no shot label (D4)",
      "sourceLocations": [
       "src/remotion/masterclass/stages.tsx MeasurementStage",
       "scene data `shots`"
@@ -45940,13 +45907,13 @@
    ],
    "stressTest": null,
    "proposedChanges": [
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"
    ],
    "beforeAfter": [
     {
      "tag": "G6",
      "before": "2-4 bars grow once to Born-rule values; subtitle says '100 shots'",
-     "after": "ideal bars + seeded tally filling per sentence, labelled 'simulated shots' (approval D4)",
+     "after": "ideal bars labelled 'Ideal Born-rule distribution', no shot label (D4)",
      "sourceLocations": [
       "src/remotion/masterclass/stages.tsx MeasurementStage",
       "scene data `shots`"
@@ -47296,12 +47263,10 @@
    "instructorLayoutNote": "v24 inset 136 px",
    "animationTemplate": "codeCard",
    "codeVerification": {
-    "status": "blocked_missing_package",
-    "missing": [
-     "qiskit"
-    ],
+    "status": "executed_match",
+    "missing": null,
     "undefined": null,
-    "stdout": null
+    "stdout": ""
    },
    "redesignStatus": "needs_design_work"
   },
@@ -48008,13 +47973,13 @@
    ],
    "stressTest": null,
    "proposedChanges": [
-    "ideal bars plus a seeded shot-by-shot tally that fills across the scene's sentences, labelled 'simulated shots' (needs approval: new on-screen numbers)"
+    "D4 (2026-12-23): keep the ideal Born-rule bars and label them 'Ideal Born-rule distribution'; drop the 'N shots' label (staged in course_redesign/implementation)"
    ],
    "beforeAfter": [
     {
      "tag": "G6",
      "before": "2-4 bars grow once to Born-rule values; subtitle says '100 shots'",
-     "after": "ideal bars + seeded tally filling per sentence, labelled 'simulated shots' (approval D4)",
+     "after": "ideal bars labelled 'Ideal Born-rule distribution', no shot label (D4)",
      "sourceLocations": [
       "src/remotion/masterclass/stages.tsx MeasurementStage",
       "scene data `shots`"

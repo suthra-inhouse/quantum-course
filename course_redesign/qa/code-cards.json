@@ -1,5 +1,5 @@
 {
- "python": "3.14.7",
+ "python": "3.11.15",
  "cards": [
   {
    "classId": "B5_03",
@@ -36,10 +36,11 @@
     "numpy"
    ],
    "lines": 5,
-   "status": "blocked_missing_package",
-   "missing": [
-    "numpy"
-   ]
+   "stdout": "[0.5 0.5]",
+   "expectedComments": [
+    "[0.5 0.5]"
+   ],
+   "status": "executed_match"
   },
   {
    "classId": "B5_03",
@@ -48,7 +49,14 @@
    "language": "python",
    "imports": [],
    "lines": 6,
-   "status": "blocked_fragment"
+   "ranWithEarlierCards": true,
+   "stdout": "[-1.  1.]",
+   "expectedComments": [
+    "tensor product X ⊗ I",
+    "conjugate transpose",
+    "[-1.  1.]"
+   ],
+   "status": "executed_match"
   },
   {
    "classId": "B5_03",
@@ -59,10 +67,9 @@
     "matplotlib"
    ],
    "lines": 6,
-   "status": "blocked_missing_package",
-   "missing": [
-    "matplotlib"
-   ]
+   "stdout": "",
+   "expectedComments": [],
+   "status": "executed_no_output"
   },
   {
    "classId": "B6_02",
@@ -73,10 +80,12 @@
     "numpy"
    ],
    "lines": 5,
-   "status": "blocked_missing_package",
-   "missing": [
-    "numpy"
-   ]
+   "stdout": "True\nTrue",
+   "expectedComments": [
+    "True",
+    "True"
+   ],
+   "status": "executed_match"
   },
   {
    "classId": "B6_02",
@@ -87,10 +96,11 @@
     "numpy"
    ],
    "lines": 6,
-   "status": "blocked_missing_package",
-   "missing": [
-    "numpy"
-   ]
+   "stdout": "[0.75 0.25]",
+   "expectedComments": [
+    "[0.75 0.25]"
+   ],
+   "status": "executed_match"
   },
   {
    "classId": "B6_02",
@@ -101,10 +111,11 @@
     "numpy"
    ],
    "lines": 6,
-   "status": "blocked_missing_package",
-   "missing": [
-    "numpy"
-   ]
+   "stdout": "0.5 [0.93879128 0.06120872]\n1.0 [0.77015115 0.22984885]\n1.5 [0.5353686 0.4646314]",
+   "expectedComments": [
+    "try several angles"
+   ],
+   "status": "executed_no_stated_output"
   },
   {
    "classId": "B7_02",
@@ -115,10 +126,11 @@
     "numpy"
    ],
    "lines": 5,
-   "status": "blocked_missing_package",
-   "missing": [
-    "numpy"
-   ]
+   "stdout": "[0.5 0.  0.  0.5]",
+   "expectedComments": [
+    "[0.5 0.  0.  0.5]"
+   ],
+   "status": "executed_match"
   },
   {
    "classId": "B8_02",
@@ -129,10 +141,12 @@
     "numpy"
    ],
    "lines": 5,
-   "status": "blocked_missing_package",
-   "missing": [
-    "numpy"
-   ]
+   "stdout": "0.4999999999999999",
+   "expectedComments": [
+    "(|00> + |11>)/√2",
+    "0.5"
+   ],
+   "status": "executed_match"
   },
   {
    "classId": "B9_01",
@@ -143,10 +157,11 @@
     "numpy"
    ],
    "lines": 6,
-   "status": "blocked_missing_package",
-   "missing": [
-    "numpy"
-   ]
+   "stdout": "[[ 0.707  0.     0.707  0.   ]\n [ 0.     0.707  0.     0.707]\n [ 0.     0.707  0.    -0.707]\n [ 0.707  0.    -0.707  0.   ]]\n[0.70710678 0.         0.         0.70710678]",
+   "expectedComments": [
+    "first column: the Bell state"
+   ],
+   "status": "executed_no_stated_output"
   },
   {
    "classId": "B9_02",
@@ -211,10 +226,12 @@
     "qiskit"
    ],
    "lines": 4,
-   "status": "blocked_missing_package",
-   "missing": [
-    "qiskit"
-   ]
+   "stdout": "2 2",
+   "expectedComments": [
+    "2 qubits, 2 classical bits",
+    "2 2"
+   ],
+   "status": "executed_match"
   },
   {
    "classId": "B10_01",
@@ -223,7 +240,10 @@
    "language": "python",
    "imports": [],
    "lines": 5,
-   "status": "blocked_fragment"
+   "ranWithEarlierCards": true,
+   "stdout": "",
+   "expectedComments": [],
+   "status": "executed_no_output"
   },
   {
    "classId": "B10_01",
@@ -232,7 +252,13 @@
    "language": "python",
    "imports": [],
    "lines": 2,
-   "status": "blocked_fragment"
+   "ranWithEarlierCards": true,
+   "stdout": "┌───┐                ┌─┐   \nq_0: ┤ H ├──■─────────────┤M├───\n     └───┘┌─┴─┐┌─────────┐└╥┘┌─┐\nq_1: ─────┤ X ├┤ Rz(0.5) ├─╫─┤M├\n          └───┘└─────────┘ ║ └╥┘\nc: 2/══════════════════════╩══╩═\n                           0  1",
+   "expectedComments": [
+    "quick text diagram",
+    "Matplotlib figure for reports"
+   ],
+   "status": "executed_no_stated_output"
   },
   {
    "classId": "B10_01",
@@ -243,10 +269,12 @@
     "qiskit"
    ],
    "lines": 6,
-   "status": "blocked_missing_package",
-   "missing": [
-    "qiskit"
-   ]
+   "stdout": "{np.str_('00'): np.float64(0.4999999999999999), np.str_('11'): np.float64(0.4999999999999999)}",
+   "expectedComments": [
+    "no measurements!",
+    "{'00': 0.5, '11': 0.5}"
+   ],
+   "status": "executed_mismatch"
   },
   {
    "classId": "B10_02",
@@ -258,11 +286,9 @@
     "qiskit_aer"
    ],
    "lines": 7,
-   "status": "blocked_missing_package",
-   "missing": [
-    "qiskit",
-    "qiskit_aer"
-   ]
+   "stdout": "{'00': 500, '11': 500}",
+   "expectedComments": [],
+   "status": "executed_no_stated_output"
   },
   {
    "classId": "B10_02",
@@ -273,9 +299,14 @@
     "qiskit_aer"
    ],
    "lines": 5,
-   "status": "blocked_missing_package",
-   "missing": [
-    "qiskit_aer"
+   "ranWithEarlierCards": true,
+   "stdout": "",
+   "expectedComments": [
+    "calibration data"
+   ],
+   "status": "blocked_fragment",
+   "undefined": [
+    "backend"
    ]
   },
   {
@@ -287,10 +318,7 @@
     "qiskit_ibm_runtime"
    ],
    "lines": 4,
-   "status": "blocked_missing_package",
-   "missing": [
-    "qiskit_ibm_runtime"
-   ]
+   "status": "blocked_needs_ibm_account"
   },
   {
    "classId": "B10_02",
@@ -302,11 +330,7 @@
     "qiskit_ibm_runtime"
    ],
    "lines": 6,
-   "status": "blocked_missing_package",
-   "missing": [
-    "qiskit",
-    "qiskit_ibm_runtime"
-   ]
+   "status": "blocked_needs_ibm_account"
   },
   {
    "classId": "B10_03",
@@ -344,9 +368,15 @@
     "qiskit"
    ],
    "lines": 5,
-   "status": "blocked_missing_package",
-   "missing": [
-    "qiskit"
+   "stdout": "",
+   "expectedComments": [
+    "circuit -> OpenQASM text",
+    "text -> circuit",
+    "older tools: from qiskit import qasm2"
+   ],
+   "status": "blocked_fragment",
+   "undefined": [
+    "qc"
    ]
   },
   {
@@ -358,9 +388,12 @@
     "qiskit"
    ],
    "lines": 3,
-   "status": "blocked_missing_package",
-   "missing": [
-    "qiskit"
+   "ranWithEarlierCards": true,
+   "stdout": "",
+   "expectedComments": [],
+   "status": "blocked_fragment",
+   "undefined": [
+    "qc"
    ]
   },
   {
@@ -372,9 +405,15 @@
     "qiskit"
    ],
    "lines": 5,
-   "status": "blocked_missing_package",
-   "missing": [
-    "qiskit"
+   "ranWithEarlierCards": true,
+   "stdout": "",
+   "expectedComments": [
+    "one Bloch sphere per qubit",
+    "real and imaginary bars"
+   ],
+   "status": "blocked_fragment",
+   "undefined": [
+    "qc"
    ]
   },
   {
@@ -384,6 +423,7 @@
    "language": "python",
    "imports": [],
    "lines": 5,
+   "ranWithEarlierCards": true,
    "stdout": "",
    "expectedComments": [
     "counts -> {'001': 1024}",
@@ -391,7 +431,7 @@
    ],
    "status": "blocked_fragment",
    "undefined": [
-    "QuantumCircuit"
+    "qc"
    ]
   },
   {
@@ -403,10 +443,12 @@
     "qiskit"
    ],
    "lines": 5,
-   "status": "blocked_missing_package",
-   "missing": [
-    "qiskit"
-   ]
+   "stdout": "",
+   "expectedComments": [
+    "example |psi> on q0",
+    "q1, q2 now (|00> + |11>)/sqrt(2)"
+   ],
+   "status": "executed_no_output"
   },
   {
    "classId": "B11_01",
@@ -415,7 +457,13 @@
    "language": "python",
    "imports": [],
    "lines": 2,
-   "status": "blocked_fragment"
+   "ranWithEarlierCards": true,
+   "stdout": "",
+   "expectedComments": [
+    "link the unknown qubit to Alice's half",
+    "complete the basis change"
+   ],
+   "status": "executed_no_output"
   },
   {
    "classId": "B11_01",
@@ -424,7 +472,12 @@
    "language": "python",
    "imports": [],
    "lines": 6,
-   "status": "blocked_fragment"
+   "ranWithEarlierCards": true,
+   "stdout": "",
+   "expectedComments": [
+    "c0 = m0, c1 = m1"
+   ],
+   "status": "executed_no_output"
   },
   {
    "classId": "B11_02",
@@ -435,10 +488,17 @@
     "qiskit"
    ],
    "lines": 6,
-   "status": "blocked_missing_package",
-   "missing": [
-    "qiskit"
-   ]
+   "simulatedCounts": "{'11': 1024}",
+   "claimedCounts": "{'11': 1024}",
+   "stdout": "",
+   "expectedComments": [
+    "shared Bell pair",
+    "Alice encodes '11'",
+    "Bob decodes",
+    "counts -> {'11': 1024}"
+   ],
+   "status": "executed_match",
+   "comparedWith": "simulated counts (AerSimulator, 1024 shots, seed 7)"
   },
   {
    "classId": "B11_03",
@@ -450,10 +510,16 @@
     "qiskit"
    ],
    "lines": 7,
-   "status": "blocked_missing_package",
-   "missing": [
-    "numpy",
-    "qiskit"
+   "stdout": "",
+   "expectedComments": [
+    "random |psi> on q0",
+    "... teleportation steps from q0 to q2 ...",
+    "undo it on q2",
+    "measure q2: ideally always 0"
+   ],
+   "status": "blocked_fragment",
+   "undefined": [
+    "qc"
    ]
   },
   {
@@ -465,10 +531,15 @@
     "qiskit"
    ],
    "lines": 9,
-   "status": "blocked_missing_package",
-   "missing": [
-    "qiskit"
-   ]
+   "simulatedCounts": "{'1011': 1024}",
+   "claimedCounts": "{'1011': 1024}",
+   "stdout": "",
+   "expectedComments": [
+    "oracle",
+    "counts -> {'1011': 1024}"
+   ],
+   "status": "executed_match",
+   "comparedWith": "simulated counts (AerSimulator, 1024 shots, seed 7)"
   }
  ]
 }

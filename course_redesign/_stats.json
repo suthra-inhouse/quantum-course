@@ -40,8 +40,11 @@
  "rollout_options_missing": 8,
  "rollout_voice_not_regenerated": 31,
  "rollout_no_hold": 1,
- "code_executed_match": 2,
- "code_blocked_missing_package": 21,
+ "code_executed_match": 11,
+ "code_executed_no_output": 5,
+ "code_executed_no_stated_output": 4,
+ "code_not_python": 9,
+ "code_executed_mismatch": 1,
  "code_blocked_fragment": 6,
- "code_not_python": 9
+ "code_blocked_needs_ibm_account": 2
 }
