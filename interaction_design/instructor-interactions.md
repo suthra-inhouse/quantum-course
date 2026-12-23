@@ -55,7 +55,7 @@ How to read each entry:
 - **Hold 20 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Let's work through it together. Expanding the brackets gives one plus two i plus i squared. Since i squared is minus one, the real parts cancel out, leaving exactly two i.
 - *Answer shown:* (1 + i)(1 + i) = 1 + i + i + i², and 1 + i² = 0 · (1 + i)² = i + i = 2i
-- *Spoken:* If you reached this answer, well done.
+- *Spoken:* If you chose a different answer, let's trace that step together.
 - *Spoken (summary):* The takeaway: Add part by part.
 - *Spoken (transition):* Our next topic: Conjugate and Magnitude.
 - *Verification:* recomputed automatically: 3 on-screen equation(s); final answer also checked by the reviewer.
@@ -70,7 +70,7 @@ How to read each entry:
 - **Hold 20 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Let's check. We multiply both numerator and denominator by the complex conjugate, one minus i. The denominator simplifies to two, giving zero point five minus zero point five i.
 - *Answer shown:* 1 / (1 + i) = (1 − i) / ((1 + i)(1 − i)) = (1 − i) / 2 · 1 / (1 + i) = 0.5 − 0.5i
-- *Spoken:* If your answer was different, look for the step where it changed.
+- *Spoken:* If you reached this answer, well done.
 - *Spoken (summary):* Keep this in mind: Division: multiply top and bottom by the conjugate.
 - *Spoken (transition):* Next: Angles, Sine and Cosine.
 - *Verification:* recomputed automatically: 3 on-screen equation(s); final answer also checked by the reviewer.
@@ -98,7 +98,7 @@ How to read each entry:
 - **Hold 20 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Let's see. Both a and b equal one, so tangent theta is one. That places our angle theta at pi over four, or exactly forty-five degrees.
 - *Answer shown:* z = 1 + 1i, so a = 1, b = 1 · tan θ = 1/1 = 1 · θ = 45° = π/4
-- *Spoken:* If you chose something else, compare your reasoning with these steps.
+- *Spoken:* If you got that, nicely done.
 - *Spoken (summary):* So, remember: Always magnitude 1.
 - *Spoken (transition):* Keep this in mind as we move on to Multiplying Rotates.
 - *Verification:* recomputed automatically: 1 on-screen equation(s); final answer also checked by the reviewer.
@@ -112,7 +112,7 @@ How to read each entry:
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's work through it together. The number has magnitude root two and angle forty-five degrees. Squaring doubles the angle to ninety degrees and squares the length to two, landing precisely on two i.
 - *Answer shown:* |1 + i| = √2, angle = 45° · squared: size 2, angle 90°, so (1 + i)² = 2i
-- *Spoken:* If that matches your answer, great.
+- *Spoken:* If you chose something else, compare your reasoning with these steps.
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that multiplying by e^(iθ) changes a number's size. That idea is not correct. ✱
 - *Summary on screen:* Angles add: e^(iα)·e^(iβ) = e^(i(α+β)) (spoken form still to be written)
 - *Spoken (transition):* Our next topic: Why Quantum Needs Complex Numbers.
@@ -124,7 +124,8 @@ How to read each entry:
 
 - *Spoken:* Explain this to yourself first. Consider this fundamental distinction: why cannot classical probabilities cancel?
 - *Card:* Why can't classical probabilities cancel?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Pause the video if you need more time.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Let's check. Real probabilities are strictly non-negative, so they only accumulate. In quantum mechanics, complex amplitudes carry phase angles, allowing opposite signs to subtract and cancel destructively to zero.
 - *Answer shown:* classical probability: real number ≥ 0 · adding positives only grows: 0.5 + 0.5 = 1 · quantum amplitudes have phase: 1 + (−1) = 0
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that real and imaginary parts can be added together. That idea is not correct. ✱
@@ -146,7 +147,7 @@ How to read each entry:
 - **Hold 20 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Here is the reasoning. Square three and four to get nine and sixteen, summing to twenty-five. The square root is five.
 - *Answer shown:* 3² + 4² = 9 + 16 = 25 · |3 + 4i| = √25 = 5
-- *Spoken:* If your answer was different, look for the step where it changed.
+- *Spoken:* If you chose a different answer, let's trace that step together.
 - *Verification:* recomputed automatically: 3 on-screen equation(s); final answer also checked by the reviewer.
 
 3. **Application (Pause and solve, take-home):** Homework: expand (1 − 2i)(3 + i) and find its size  
@@ -175,7 +176,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's check. The top entry becomes i times one, which is i. The bottom entry becomes i times i, which is minus one. So the result is the column i, minus one.
 - *Answer shown:* Top: i × 1 = i · Bottom: i × i = i² = −1 · Result: [i, −1]
-- *Spoken:* If your answer was different, look for the step where it changed.
+- *Spoken:* If you reached this answer, well done.
 - *Spoken (summary):* Keep this in mind: Vectors add entry by entry and scale by a number.
 - *Spoken (transition):* Next: Kets: Names for Columns.
 - *Verification:* recomputed automatically: 1 on-screen equation(s); final answer also checked by the reviewer.
@@ -242,7 +243,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 0.0 s)
 - *Spoken (reveal):* Here is the reasoning. Swapping the order conjugates the result. So it becomes one plus i, over two. Its size is unchanged, so the squared size is still zero point five.
 - *Answer shown:* Swapping the order conjugates the result · ⟨b|a⟩ = ((1 − i)/2)* = (1 + i)/2 · Same size, so the same 0.5
-- *Spoken:* If your answer was different, look for the step where it changed.
+- *Spoken:* If you chose a different answer, let's trace that step together.
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that the inner product needs no conjugation. That idea is not correct. ✱
 - *Spoken (transition):* Next up: Length and Normalisation.
 - *Verification:* re-derived by hand by the reviewer from the stated data (2026-12-23). no spoken question in the video (spoken as a statement ('Now, notice what happens when...'), so no thinking hold was given); question rewritten from the lesson's own sentence
@@ -256,7 +257,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's see. Its inner product with itself is nine plus sixteen, twenty-five. So its length is five. Dividing gives zero point six, zero point eight, whose squares add to one.
 - *Answer shown:* ⟨v|v⟩ = 9 + 16 = 25 · Length = 5 · Divide: [0.6, 0.8], since 0.36 + 0.64 = 1
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If you reached this answer, well done.
 - *Spoken (summary):* So, remember: States have length 1; divide by the norm.
 - *Spoken (transition):* Keep this in mind as we move on to Orthogonal Vectors.
 - *Verification:* recomputed automatically: 1 on-screen equation(s); final answer also checked by the reviewer.
@@ -267,7 +268,8 @@ Placement: after seg_01_s1 (title), before the class objectives.
 
 - *Spoken:* Explain this to yourself first. Consider the physical consequence: why would quantum cryptography deliberately use overlapping states?
 - *Card:* Why does cryptography use overlapping states?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Take your time, and pause the video if you need to.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Let's work through it together. Overlapping states can never be told apart with certainty. So anyone trying to read them makes mistakes. And those mistakes can be detected.
 - *Answer shown:* Overlapping states can't be told apart for certain · A spy who reads them makes mistakes · Those mistakes can be detected
 - *Spoken (summary):* The takeaway: Orthogonal states are perfectly distinguishable.
@@ -283,7 +285,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 12 s** (today: 0.0 s)
 - *Spoken (reveal):* Let's check. Its overlap with ket plus is one, so that result is certain. Its overlap with ket minus is zero. So the basis we choose decides what we see.
 - *Answer shown:* ⟨+|+⟩ = 1, so P(+) = 1 · ⟨−|+⟩ = 0, so P(−) = 0 · Certain: the basis decides what we see
-- *Spoken:* If that matches your answer, great.
+- *Spoken:* If you got that, nicely done.
 - *Spoken (summary):* Keep this in mind: Orthonormal: unit length and mutually orthogonal.
 - *Spoken (transition):* Let's bring everything from this class together.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. no spoken question in the video (spoken as an instruction ('Now, predict what happens if...'), so no thinking hold was given); question rewritten from the lesson's own sentence
@@ -301,7 +303,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 0.0 s)
 - *Spoken (reveal):* Here is the reasoning. With conjugation, its inner product with itself is one plus minus i times i, which is one plus one, two. So the normalised vector is one, i, over root two.
 - *Answer shown:* ⟨v|v⟩ = 1·1 + (−i)·i = 1 + 1 = 2 · Normalised: [1, i]/√2
-- *Spoken:* If you reached this answer, well done.
+- *Spoken:* If you chose something else, compare your reasoning with these steps.
 - *Verification:* recomputed automatically: 2 on-screen equation(s); final answer also checked by the reviewer. no spoken question in the video (spoken as an instruction ('Quick check: normalise...'), so no thinking hold was given); question rewritten from the lesson's own sentence type corrected by the reviewer to 'Mathematical calculation' (a task, not a yes/no question)
 
 3. **Application (Pause and solve, take-home):** Practise: is [1, i]/√2 orthogonal to [1, −i]/√2?  
@@ -331,7 +333,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 20 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Let's work through it together. X on ket one gives one on top and zero below, which is ket zero. In quantum computing, a matrix that acts on a state is called a gate. Three qubits have eight entries, so their gates are eight by eight.
 - *Answer shown:* X|1⟩: top 0·0 + 1·1 = 1, bottom 1·0 + 0·1 = 0 → |0⟩ · In quantum computing such matrices are called gates · 3 qubits: 2³ = 8 entries, so an 8 × 8 matrix
-- *Spoken:* If that matches your answer, great.
+- *Spoken:* If you chose something else, compare your reasoning with these steps.
 - *Summary on screen:* Output entry = row · vector (spoken form still to be written)
 - *Spoken (transition):* Our next topic: Columns Tell the Story.
 - *Verification:* re-derived by hand by the reviewer from the stated data (2026-12-23).
@@ -423,7 +425,8 @@ Placement: after seg_01_s1 (title), before the class objectives.
 
 - *Spoken:* Explain this to yourself first. Why are these specific four matrices so foundational across all of quantum computing?
 - *Card:* Why learn just four matrices?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Pause the video if you need more time.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Let's see. Every two by two Hermitian matrix is a times I, plus b X, plus c Y, plus d Z. Here a, b, c and d are real numbers. So the identity and the three Paulis describe every one-qubit observable.
 - *Answer shown:* Every 2×2 Hermitian matrix = aI + bX + cY + dZ · a, b, c, d are real numbers · So I, X, Y, Z describe every one-qubit observable
 - *Spoken (summary):* So, remember: X, Y, Z are unitary and Hermitian.
@@ -443,7 +446,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 10 s** (today: 0.65 s)
 - *Spoken (reveal):* Let's work through it together. The product is X times Z. Z leaves ket zero unchanged, and then X turns it into ket one.
 - *Answer shown:* Product: X·Z · Z|0⟩ = |0⟩, then X|0⟩ = |1⟩
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If you chose a different answer, let's trace that step together.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
 
 3. **Application (Pause and solve, take-home):** Practise: check that Z·Z = I and that H·H = I  
@@ -484,7 +487,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's work through it together. Subtracting lambda gives one minus lambda, and minus one minus lambda, on the diagonal. The determinant is their product. It is zero when lambda is one or minus one, matching what we found directly.
 - *Answer shown:* Z − λI = [[1 − λ, 0], [0, −1 − λ]] · det = (1 − λ)(−1 − λ) − 0 · Zero when λ = 1 or λ = −1
-- *Spoken:* If you chose something else, compare your reasoning with these steps.
+- *Spoken:* If your answer was different, look for the step where it changed.
 - *Summary on screen:* det(A − λI) = 0 (spoken form still to be written)
 - *Spoken (transition):* Our next topic: Finding Eigenvectors.
 - *Verification:* re-derived by hand by the reviewer from the stated data (2026-12-23). type corrected by the reviewer to 'Mathematical calculation' (a task, not a yes/no question)
@@ -495,7 +498,8 @@ Placement: after seg_01_s1 (title), before the class objectives.
 
 - *Spoken:* Say it in your own words before the reveal. Why is it essential that we divide eigenvectors by their total geometric length?
 - *Card:* Why normalise eigenvectors?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Pause the video if you need more time.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Let's check. Any multiple of an eigenvector is also an eigenvector. So one, one and five, five both work. Only the version with length one is a valid quantum state.
 - *Answer shown:* Any multiple of an eigenvector is also one · So [1, 1] and [5, 5] both work · Only length 1 gives a valid state
 - *Summary on screen:* Solve (A − λI)v = 0, then normalise (spoken form still to be written)
@@ -511,7 +515,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Here is the reasoning. Ket plus is the eigenvector for plus one. Its overlap with itself is one. So the result is plus one, every single time.
 - *Answer shown:* |+⟩ is the eigenvector for +1 · P(+1) = |⟨+|+⟩|² = 1 · Result: +1, every time
-- *Spoken:* If you reached this answer, well done.
+- *Spoken:* If you chose something else, compare your reasoning with these steps.
 - *Spoken (summary):* The key point: Measuring an observable returns an eigenvalue.
 - *Spoken (transition):* Next up: Joining Two Vectors.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -552,7 +556,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's check. It has two to the ten, ten twenty-four, rows and as many columns. Ten twenty-four squared is about a million. That is a million numbers for just ten parts.
 - *Answer shown:* 2¹⁰ = 1024 rows and 1024 columns · 1024 × 1024 ≈ 1,000,000 entries · About a million numbers for just 10 parts
-- *Spoken:* If you chose something else, compare your reasoning with these steps.
+- *Spoken:* If you reached this answer, well done.
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that multi-part matrices grow only a little with size. That idea is not correct. ✱
 - *Summary on screen:* X ⊗ I flips the first part only (spoken form still to be written)
 - *Spoken (transition):* Now let's pull the whole class together.
@@ -571,7 +575,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 0.65 s)
 - *Spoken (reveal):* Here is the reasoning. Zero point six times the second vector gives zero point six, zero. Zero point eight times it gives zero point eight, zero. So the answer is zero point six, zero, zero point eight, zero.
 - *Answer shown:* 0.6 × [1, 0] = 0.6, 0 · 0.8 × [1, 0] = 0.8, 0 → [0.6, 0, 0.8, 0]
-- *Spoken:* If that matches your answer, great.
+- *Spoken:* If your answer was different, look for the step where it changed.
 - *Verification:* re-derived by hand by the reviewer from the stated data (2026-12-23).
 
 3. **Application (Pause and solve, take-home):** Practise: find the eigenvalues of [[2, 1], [1, 2]]  
@@ -618,7 +622,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 20 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Here is the reasoning. An event's probability is the sum of its outcomes' probabilities. That gives one sixth, three times, which equals one half. Next, we see how to combine different events.
 - *Answer shown:* Sum the probabilities in the event · P(even) = P(2) + P(4) + P(6) · 1/6 + 1/6 + 1/6 = 3/6 = 1/2
-- *Spoken:* If you reached this answer, well done.
+- *Spoken:* If you chose something else, compare your reasoning with these steps.
 - *Spoken (summary):* The key point: Probability: 0 impossible, 1 certain.
 - *Spoken (transition):* Next up: Combining Events.
 - *Verification:* recomputed automatically: 2 on-screen equation(s); final answer also checked by the reviewer.
@@ -632,7 +636,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's see. At least one one is the complement of zero-zero. The outcome zero-zero has probability one quarter. So the answer is one minus a quarter, which is three quarters. Next, notice the universal rule that keeps our odds physically meaningful.
 - *Answer shown:* 'At least one 1' is the complement of '00' · P(00) = 0.25 · P(at least one 1) = 1 − 0.25 · = 0.75
-- *Spoken:* If your answer was different, look for the step where it changed.
+- *Spoken:* If that matches your answer, great.
 - *Summary on screen:* Disjoint events: P(A or B) = P(A) + P(B) (spoken form still to be written)
 - *Spoken (transition):* Keep this in mind as we move on to Probabilities Sum to 1.
 - *Verification:* re-derived by hand by the reviewer from the stated data (2026-12-23).
@@ -701,7 +705,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 20 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Let's work through it together. Sum one through six to get twenty-one, and divide by six. The answer is three point five, a value no single roll can show. Next, we measure spread with variance.
 - *Answer shown:* Values: 1, 2, 3, 4, 5, 6; each probability = 1/6 · Sum: (1 + 2 + 3 + 4 + 5 + 6) / 6 = 21/6 · Expected value = 3.5 (never observed on a single roll)
-- *Spoken:* If your answer was different, look for the step where it changed.
+- *Spoken:* If you chose something else, compare your reasoning with these steps.
 - *Summary on screen:* Quantum form ⟨ψ|O|ψ⟩; never a single result (spoken form still to be written)
 - *Spoken (transition):* Our next topic: Variance and Spread.
 - *Verification:* re-derived by hand by the reviewer from the stated data (2026-12-23).
@@ -715,7 +719,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's check. Uncertainty scales as one over the square root of N. The square root of four is two, so quadrupling runs cuts error in half. Next, we see how expectation values add.
 - *Answer shown:* Uncertainty scales with 1 / √N · Four times N: √(4N) = 2√N · Uncertainty is cut exactly in half
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If that matches your answer, great.
 - *Summary on screen:* Var = E[X²] − (E[X])² (spoken form still to be written)
 - *Spoken (transition):* Next: Averages of Sums.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -747,7 +751,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 25 s** (today: 0.65 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Let's see. The probability of one is zero point seven, giving an expectation of minus zero point four. The variance is one minus minus zero point four squared, which gives zero point eight four.
 - *Answer shown:* P(1) = 1 − 0.3 = 0.7 · ⟨Z⟩ = (+1)(0.3) + (−1)(0.7) = −0.4 · Var = 1 − (−0.4)² = 1 − 0.16 = 0.84
-- *Spoken:* If that matches your answer, great.
+- *Spoken:* If you reached this answer, well done.
 - *Verification:* recomputed automatically: 4 on-screen equation(s); final answer also checked by the reviewer.
 
 3. **Application (Pause and solve, take-home):** Homework: for our linked pair, calculate P(second = 1 | first = 1)  
@@ -789,7 +793,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Here is the reasoning. Likelihood times prior is zero point four seven five. Divide by the evidence, zero point five. The posterior is zero point nine five.
 - *Answer shown:* Likelihood × prior = 0.95 × 0.5 = 0.475 · Divide by P(read 1) = 0.5 · Posterior = 0.95
-- *Spoken:* If that matches your answer, great.
+- *Spoken:* If your answer was different, look for the step where it changed.
 - *Summary on screen:* P(read 1) = 0.95·0.5 + 0.05·0.5 = 0.5 (spoken form still to be written)
 - *Spoken (transition):* Next up: The Base-Rate Trap.
 - *Verification:* recomputed automatically: 1 on-screen equation(s); final answer also checked by the reviewer.
@@ -868,7 +872,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's work through it together. Error is proportional to one over root N. To halve it, root N must double. So N must grow four times.
 - *Answer shown:* Error ∝ 1/√N · To halve it, √N must double · So N must grow 4 times
-- *Spoken:* If you reached this answer, well done.
+- *Spoken:* If your answer was different, look for the step where it changed.
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that ten times more shots give ten times less error. That idea is not correct. ✱
 - *Spoken (transition):* Our next topic: Planning a Shot Budget.
 - *Verification:* re-derived by hand by the reviewer from the stated data (2026-12-23).
@@ -879,7 +883,8 @@ Placement: after seg_01_s1 (title), before the class objectives.
 
 - *Spoken:* Say it in your own words before the reveal. Why is it so critical to plan our shot budget carefully before running jobs on real quantum hardware?
 - *Card:* Why plan shots at all?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Pause the video if you need more time.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Let's check. Cloud providers often charge per shot or per second. Totals multiply very quickly. So planning precision first saves real money.
 - *Answer shown:* Cloud providers charge per shot or per second · Totals multiply quickly · Planning saves real money
 - *Summary on screen:* SE = 0.01 at p = 0.5: 2,500 shots (spoken form still to be written)
@@ -899,7 +904,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 0.65 s)
 - *Spoken (reveal):* Here is the reasoning. Zero point two five divided by two thousand five hundred is zero point zero zero zero one. Its square root is zero point zero one.
 - *Answer shown:* 0.25 / 2500 = 0.0001 · √0.0001 = 0.01
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If you chose something else, compare your reasoning with these steps.
 - *Verification:* recomputed automatically: 2 on-screen equation(s); final answer also checked by the reviewer.
 
 3. **Application (Pause and solve, take-home):** Practise: with prior 0.3, find P(was 1 | read 1) for the 95% device  
@@ -956,7 +961,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 10 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's check. Each red photon is too weak, however many arrive. So only the dim blue light ejects electrons.
 - *Answer shown:* Suppose blue is above the metal's threshold, red below · Each red photon is too weak, however many arrive · Only the dim blue light ejects electrons
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If that matches your answer, great.
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that brighter light gives each photon more energy. That idea is not correct. ✱
 - *Spoken (summary):* Keep this in mind: Electrons are ejected only above a threshold frequency.
 - *Spoken (transition):* Next: Discrete Energy Levels.
@@ -968,7 +973,8 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 
 - *Spoken:* Say it in your own words before the reveal. Why must microwave control pulses be tuned so precisely to the qubit's transition frequency?
 - *Card:* Why must the drive be tuned exactly?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Take your time, and pause the video if you need to.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Here is the reasoning. A jump needs a photon carrying exactly the gap energy. Since energy is h f, that means one exact frequency. Other frequencies cannot make the jump.
 - *Answer shown:* A jump needs a photon of exactly ΔE · Energy hf, so one exact frequency · Other frequencies cannot move the electron
 - *Spoken (summary):* The key point: Electrons have only certain energies.
@@ -984,7 +990,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's see. Then only one path counts for each particle. There is no second amplitude to cancel with. So the stripes disappear.
 - *Answer shown:* Now only one path counts for each particle · No second amplitude to cancel with · The stripes disappear
-- *Spoken:* If that matches your answer, great.
+- *Spoken:* If you reached this answer, well done.
 - *Spoken (summary):* So, remember: Each particle lands as one dot.
 - *Spoken (transition):* Keep this in mind as we move on to Superposition Is a Definite State.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -1056,7 +1062,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 15 s** (today: 0.65 s)
 - *Spoken (reveal):* Let's work through it together. Add first, to get one. Then square: the probability is one.
 - *Answer shown:* 0.5 + 0.5 = 1 · P = 1² = 1
-- *Spoken:* If that matches your answer, great.
+- *Spoken:* If you chose a different answer, let's trace that step together.
 - *Verification:* recomputed automatically: 2 on-screen equation(s); final answer also checked by the reviewer.
 
 3. **Application (Pause and solve, take-home):** Practise: find the result of H, then Z, then H on |1⟩  
@@ -1095,7 +1101,8 @@ Placement: after seg_01_s1 (title), before the class objectives.
 
 - *Spoken:* Explain this to yourself first. Why is it mathematically impossible for any unitary operation to delete or erase information?
 - *Card:* Why can't a unitary delete information?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Take your time, and pause the video if you need to.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Let's work through it together. Deleting would send different states to the same state. But unitaries always keep different states different. So deleting needs a non-unitary step, such as measurement and reset.
 - *Answer shown:* Deleting sends different states to the same one · Unitaries keep different states different · So deleting needs a non-unitary step
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that a qubit can be overwritten like a classical variable. That idea is not correct. ✱
@@ -1112,7 +1119,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's check. The state has collapsed to ket one. So we get one with certainty. The original amplitudes, zero point six and zero point eight, are gone for good.
 - *Answer shown:* The state collapsed to |1⟩ · Measuring |1⟩ gives 1 with certainty · The original 0.6 and 0.8 cannot be recovered
-- *Spoken:* If your answer was different, look for the step where it changed.
+- *Spoken:* If you got that, nicely done.
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that measuring again reveals the original amplitudes. That idea is not correct. ✱
 - *Spoken (summary):* Keep this in mind: Irreversible; only statistics are predictable.
 - *Spoken (transition):* Next: Postulate 4: Composite Systems.
@@ -1127,7 +1134,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Here is the reasoning. Each one has dimension two. Joining multiplies them: two times two times two. So the joint space has dimension eight.
 - *Answer shown:* Each has dimension 2 · Dimensions multiply: 2 × 2 × 2 · Joint dimension = 8
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If you chose something else, compare your reasoning with these steps.
 - *Spoken (summary):* The key point: Most joint states cannot be split: entanglement.
 - *Spoken (transition):* Next up: The Schrödinger Equation.
 - *Verification:* re-derived by hand by the reviewer from the stated data (2026-12-23).
@@ -1242,7 +1249,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Here is the reasoning. The state collapsed to ket one. The same basis gives the same result. So one, with certainty.
 - *Answer shown:* The state collapsed to |1⟩ · Same basis, same result · 1 with certainty
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If you chose something else, compare your reasoning with these steps.
 - *Spoken (summary):* The key point: Measuring part-way is done only on purpose.
 - *Spoken (transition):* Next up: Incompatible Observables.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -1281,7 +1288,8 @@ Placement: after seg_01_s1 (title), before the class objectives.
 
 - *Spoken:* Try to put this in your own words. Why is the eavesdropping error rate in BB84 about twenty-five percent, rather than fifty percent?
 - *Card:* Why about 25%, not 50%?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Pause the video if you need more time.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Let's check. Eve picks the wrong basis only half the time. When she does, Bob's result is wrong half the time. A half times a half is a quarter.
 - *Answer shown:* Eve picks the wrong basis half the time · Then Bob's result is wrong half the time · ½ × ½ = ¼ of the checked bits
 - *Spoken (summary):* Keep this in mind: Wrong-basis measurement disturbs the state.
@@ -1334,7 +1342,8 @@ Placement: after seg_01_s1 (title), before the class objectives.
 
 - *Spoken:* Explain this to yourself first. Why does qubit leakage beyond the computational subspace cause such severe concern for hardware error correction teams?
 - *Card:* Why does leakage worry hardware teams?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Pause the video if you need more time.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Let's check. A leaked qubit sits outside ket zero and ket one. Simple error models and most codes ignore that possibility. So teams use special operations to bring leaked qubits back.
 - *Answer shown:* A leaked qubit sits outside |0⟩ and |1⟩ · Simple error models and codes ignore that · So special operations return leaked qubits
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that physical qubits only ever have two levels. That idea is not correct. ✱
@@ -1355,7 +1364,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 10 s** (today: 0.65 s)
 - *Spoken (reveal):* Here is the reasoning. Its square is at most one minus zero point six four, zero point three six. So it is at most zero point six.
 - *Answer shown:* ⟨X⟩² ≤ 1 − 0.64 = 0.36 · ⟨X⟩ ≤ 0.6
-- *Spoken:* If you reached this answer, well done.
+- *Spoken:* If you chose a different answer, let's trace that step together.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
 
 3. **Application (Pause and solve, take-home):** Practise: explain to a friend why a superposition is not 'secretly 0 or 1'  
@@ -1453,7 +1462,8 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 
 - *Spoken:* Explain this to yourself first. Why is debugging on real quantum hardware so hard?
 - *Card:* Why is debugging on hardware hard?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Pause the video if you need more time.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Let's check. You cannot print the amplitudes in the middle of a computation. Looking would collapse the state. So you rely on counts from many repeated runs.
 - *Answer shown:* You cannot print amplitudes mid-computation · Looking would collapse the state · So you rely on counts from repeated runs
 - *Spoken (summary):* Keep this in mind: Simulators can show amplitudes; hardware cannot.
@@ -1486,7 +1496,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 15 s** (today: 0.65 s)
 - *Spoken (reveal):* Let's see. Its square must be one minus zero point three six, which is zero point six four. So the size of beta is zero point eight.
 - *Answer shown:* |β|² = 1 − 0.36 = 0.64 · |β| = 0.8
-- *Spoken:* If your answer was different, look for the step where it changed.
+- *Spoken:* If you reached this answer, well done.
 - *Verification:* recomputed automatically: 1 on-screen equation(s); final answer also checked by the reviewer.
 
 3. **Application (Pause and solve, take-home):** Practise: is 0.5|0⟩ + 0.5|1⟩ a valid state? Fix it if not  
@@ -1544,7 +1554,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Here is the reasoning. The overlap with ket one is zero point eight. Squared, that is zero point six four. Hardware fidelity scores use exactly this kind of overlap.
 - *Answer shown:* ⟨1|ψ⟩ = 0.8 · P(1) = 0.8² = 0.64 · Fidelity uses the same overlap
-- *Spoken:* If you reached this answer, well done.
+- *Spoken:* If you chose a different answer, let's trace that step together.
 - *Spoken (summary):* The key point: Zero overlap means orthogonal.
 - *Spoken (transition):* Next up: Outer Products and Operators.
 - *Verification:* recomputed automatically: 1 on-screen equation(s); final answer also checked by the reviewer.
@@ -1558,7 +1568,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 8 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's see. It keeps ket zero unchanged. It flips the sign of ket one. And summing the projectors without the minus sign gives the identity.
 - *Answer shown:* |0⟩ stays |0⟩ · |1⟩ becomes −|1⟩ · Summing all projectors gives I
-- *Spoken:* If your answer was different, look for the step where it changed.
+- *Spoken:* If you reached this answer, well done.
 - *Summary on screen:* |a⟩⟨b| sends |b⟩ to |a⟩ (spoken form still to be written)
 - *Spoken (transition):* Keep this in mind as we move on to The Z Basis.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -1572,7 +1582,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's work through it together. We first rotate the basis we want onto Z, using gates. Then we measure as usual.
 - *Answer shown:* Hardware only reads Z · So rotate the wanted basis onto Z with gates · Then measure as usual
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If your answer was different, look for the step where it changed.
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that hardware can measure directly in any basis. That idea is not correct. ✱
 - *Spoken (summary):* The takeaway: Hardware measures only in Z; other bases need gates first.
 - *Spoken (transition):* Our next topic: The X Basis.
@@ -1587,7 +1597,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's check. A Hadamard gate turns ket plus into ket zero. It turns ket minus into ket one. So applying H and then measuring reads the X basis.
 - *Answer shown:* H|+⟩ = |0⟩ · H|−⟩ = |1⟩ · So H, then measure, reads the X basis
-- *Spoken:* If you chose something else, compare your reasoning with these steps.
+- *Spoken:* If you got that, nicely done.
 - *Summary on screen:* |±⟩ = (|0⟩ ± |1⟩)/√2 differ only by a sign (spoken form still to be written)
 - *Spoken (transition):* Next: The Y Basis.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -1598,7 +1608,8 @@ Placement: after seg_01_s1 (title), before the class objectives.
 
 - *Spoken:* Try to put this in your own words. Why would anyone measure in all three bases?
 - *Card:* Why measure in all three bases?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Take your time, and pause the video if you need to.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Here is the reasoning. Each basis gives only one view of the qubit. X, Y and Z results together pin down the full one-qubit state. This procedure is called state tomography.
 - *Answer shown:* Each basis gives one view · X, Y and Z together fix the full state · This is state tomography
 - *Summary on screen:* |±i⟩ = (|0⟩ ± i|1⟩)/√2 have complex amplitudes (spoken form still to be written)
@@ -1627,7 +1638,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's work through it together. They get plus or minus at random. So they learn nothing useful about the bit. And their measurement disturbs the qubit, which can reveal them.
 - *Answer shown:* They get + or − at random · They learn nothing about the bit · Their measurement disturbs the qubit
-- *Spoken:* If your answer was different, look for the step where it changed.
+- *Spoken:* If you chose a different answer, let's trace that step together.
 - *Spoken (summary):* The takeaway: Certain in one basis means random in a complementary one.
 - *Spoken (transition):* Let's bring everything from this class together.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -1646,7 +1657,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 20 s** (today: 0.65 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Let's check. The overlap is one over root two. Squared, that gives a probability of one half.
 - *Answer shown:* ⟨1|+⟩ = 1/√2 · P(1) = (1/√2)² = 0.5
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If you reached this answer, well done.
 - *Verification:* recomputed automatically: 1 on-screen equation(s); final answer also checked by the reviewer.
 
 3. **Application (Pause and solve, take-home):** Practise: compute ⟨+|−⟩ and ⟨+i|−i⟩ by hand  
@@ -1716,7 +1727,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Here is the reasoning. Ket plus is ket zero plus ket one, over root two. Z flips the sign of the ket one part. So the result is ket minus.
 - *Answer shown:* |+⟩ = (|0⟩ + |1⟩)/√2 · Z flips the sign of |1⟩ · Result: (|0⟩ − |1⟩)/√2 = |−⟩
-- *Spoken:* If that matches your answer, great.
+- *Spoken:* If you chose something else, compare your reasoning with these steps.
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that phase gates do nothing because Z counts do not change. That idea is not correct. ✱
 - *Spoken (summary):* The key point: Z counts unchanged; rotation about Z.
 - *Spoken (transition):* Next up: Interference Reveals Phase.
@@ -1731,7 +1742,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's see. The first H gives ket plus. The second H returns ket zero. So we get zero every time, because the two ket one contributions cancel.
 - *Answer shown:* H|0⟩ = |+⟩ · H|+⟩ = |0⟩ · Result: 0 every time; the |1⟩ parts cancel
-- *Spoken:* If you reached this answer, well done.
+- *Spoken:* If that matches your answer, great.
 - *Spoken (summary):* So, remember: H recombines amplitudes.
 - *Spoken (transition):* Keep this in mind as we move on to The Bloch Sphere.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -1745,7 +1756,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 8 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's work through it together. Cos of ninety degrees is zero, and sin is one. So the state is ket one. That is the south pole.
 - *Answer shown:* cos(90°) = 0, sin(90°) = 1 · The state is |1⟩ · The south pole
-- *Spoken:* If your answer was different, look for the step where it changed.
+- *Spoken:* If you chose a different answer, let's trace that step together.
 - *Summary on screen:* North |0⟩, south |1⟩, equator equal superpositions (spoken form still to be written)
 - *Spoken (transition):* Our next topic: From Angles to Probabilities.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -1759,7 +1770,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's check. Cos of sixty degrees is zero point five. And P zero minus P one is also zero point five. Geometry and measurement agree.
 - *Answer shown:* θ = 60°: cos 60° = 0.5 · Check: P(0) − P(1) = 0.75 − 0.25 = 0.5 · Height and measurement agree
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If you reached this answer, well done.
 - *Summary on screen:* P(0) = cos²(θ/2), φ does not affect Z odds (spoken form still to be written)
 - *Spoken (transition):* Next: Six Key Points.
 - *Verification:* recomputed automatically: 1 on-screen equation(s); final answer also checked by the reviewer.
@@ -1773,7 +1784,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Here is the reasoning. The plus y point is ninety degrees from both ends of the x axis. It is equally far from ket plus and ket minus. So we get plus or minus with equal odds.
 - *Answer shown:* +y is 90° from both +x and −x · Equally far from |+⟩ and |−⟩ · So + or − with 50/50 odds
-- *Spoken:* If you chose something else, compare your reasoning with these steps.
+- *Spoken:* If your answer was different, look for the step where it changed.
 - *Spoken (summary):* The key point: Opposite points are orthogonal.
 - *Spoken (transition):* Next up: Gates Are Rotations.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -1787,7 +1798,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's see. X is a half turn about the x axis. The north pole swings over to the south pole. So X turns ket zero into ket one, exactly as expected.
 - *Answer shown:* X is a 180° turn about the x axis · The north pole swings to the south pole · X|0⟩ = |1⟩
-- *Spoken:* If that matches your answer, great.
+- *Spoken:* If you got that, nicely done.
 - *Summary on screen:* Ry(90°) then Rz(90°) takes |0⟩ to |+i⟩ (spoken form still to be written)
 - *Spoken (transition):* Keep this in mind as we move on to Noise Shrinks the Vector.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -1818,7 +1829,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 0.65 s)
 - *Spoken (reveal):* Let's check. Half the angle is sixty degrees. Cos squared of sixty degrees is zero point two five.
 - *Answer shown:* θ/2 = 60° · cos²(60°) = 0.25
-- *Spoken:* If your answer was different, look for the step where it changed.
+- *Spoken:* If that matches your answer, great.
 - *Verification:* re-derived by hand by the reviewer from the stated data (2026-12-23).
 
 3. **Application (Pause and solve, take-home):** Practise: place θ = 90°, φ = 270° on the sphere  
@@ -1874,7 +1885,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's work through it together. No, it only sees the collapsed state. The original superposition cannot be recovered. That is why one qubit yields only one bit.
 - *Answer shown:* It only sees the collapsed state · The original superposition is gone · One qubit cannot be re-read for more information
-- *Spoken:* If your answer was different, look for the step where it changed.
+- *Spoken:* If you chose a different answer, let's trace that step together.
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that measuring again can recover the original superposition. That idea is not correct. ✱
 - *Spoken (summary):* The takeaway: The qubit becomes the observed basis state.
 - *Spoken (transition):* Our next topic: Measuring in Other Bases.
@@ -1889,7 +1900,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's check. Applying H turns ket minus into ket one. Measuring then gives one every time. So the X-basis result is minus, with certainty.
 - *Answer shown:* Apply H: H|−⟩ = |1⟩ · Measure: 1 every time · So the X result is − with certainty
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If you reached this answer, well done.
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that measurement is just another gate. That idea is not correct. ✱
 - *Summary on screen:* Apply U mapping the basis onto |0⟩, |1⟩, then measure (spoken form still to be written)
 - *Spoken (transition):* Next: Measurement Is Not a Gate.
@@ -1901,7 +1912,8 @@ Placement: after seg_01_s1 (title), before the class objectives.
 
 - *Spoken:* Explain this to yourself first. Why do quantum computations usually end with measurement?
 - *Card:* Why do computations usually end with measurement?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Take your time, and pause the video if you need to.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Here is the reasoning. Measuring destroys the superposition. Any gates after it would act on a collapsed state. So we measure last, unless we deliberately need a result early.
 - *Answer shown:* Measurement destroys the superposition · Later gates would act on a collapsed state · So we measure last, unless we need the result early
 - *Spoken (summary):* The key point: Irreversible, random, no unitary matrix.
@@ -1934,7 +1946,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 0.65 s)
 - *Spoken (reveal):* Let's work through it together. The magnitude squared is zero point three six. So expect about three hundred sixty ones.
 - *Answer shown:* P(1) = |−0.6i|² = 0.36 · Expected ones ≈ 360
-- *Spoken:* If you reached this answer, well done.
+- *Spoken:* If you chose something else, compare your reasoning with these steps.
 - *Verification:* re-derived by hand by the reviewer from the stated data (2026-12-23).
 
 3. **Application (Pause and solve, take-home):** Practise: predict the counts for 0.6|0⟩ + 0.8|1⟩ over 500 shots  
@@ -1993,7 +2005,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 8 s** (today: 4.6 s)
 - *Spoken (reveal):* Here is the reasoning. The inputs are equal, so XOR gives zero. At least one is one, so OR gives one. This is the only row where they differ.
 - *Answer shown:* XOR: the inputs are equal, so 0 · OR: at least one is 1, so 1 · They differ only on this row
-- *Spoken:* If you chose something else, compare your reasoning with these steps.
+- *Spoken:* If your answer was different, look for the step where it changed.
 - *Spoken (transition):* Next up: NAND Builds Everything.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
 
@@ -2020,7 +2032,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's work through it together. The sum bit is one XOR one, which is zero. The carry bit is one AND one, which is one. So the result is one zero in binary: two, as it should be.
 - *Answer shown:* Sum: 1 XOR 1 = 0 · Carry: 1 AND 1 = 1 · Result: carry 1, sum 0 = 10₂ = 2 ✓
-- *Spoken:* If you reached this answer, well done.
+- *Spoken:* If you chose something else, compare your reasoning with these steps.
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that reversible logic needs entirely new kinds of functions. That idea is not correct. ✱
 - *Spoken (summary):* The takeaway: Full adders chain to add long numbers.
 - *Spoken (transition):* Our next topic: The Problem with Irreversible Gates.
@@ -2048,7 +2060,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Here is the reasoning. The first application gives one, one. The second gives one, zero again. We are back at the start: CNOT undoes itself.
 - *Answer shown:* First: (1, 0) → (1, 1) · Second: (1, 1) → (1, 0) · Back to the start: CNOT undoes itself
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If you chose a different answer, let's trace that step together.
 - *Summary on screen:* Keep the inputs: (x, y) → (x, y ⊕ f(x)) (spoken form still to be written)
 - *Spoken (transition):* Next up: The Toffoli Gate.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -2062,7 +2074,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's see. Both controls are one. So the target flips from one to zero. The output is one, one, zero.
 - *Answer shown:* Both controls are 1 · So the target flips: 1 → 0 · Output: (1, 1, 0)
-- *Spoken:* If you chose something else, compare your reasoning with these steps.
+- *Spoken:* If you reached this answer, well done.
 - *Spoken (summary):* So, remember: Builds any reversible logic; about 6 CNOTs on hardware.
 - *Spoken (transition):* Keep this in mind as we move on to Ancillas and Uncomputation.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -2094,7 +2106,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 15 s** (today: 0.65 s)
 - *Spoken (reveal):* Let's check. The product of the controls is one times zero, which is zero. So the target is unchanged, and the output is one, zero, one.
 - *Answer shown:* ab = 1 × 0 = 0 · Target unchanged: (1, 0, 1)
-- *Spoken:* If you reached this answer, well done.
+- *Spoken:* If you got that, nicely done.
 - *Verification:* recomputed automatically: 1 on-screen equation(s); final answer also checked by the reviewer. early-reveal check hit, reviewed and dismissed: Toffoli leaves (1, 0, 1) unchanged, so the input equals the answer
 
 3. **Application (Pause and solve, take-home):** Practise: write 25 in binary, and add 0110 + 0011 by hand  
@@ -2123,7 +2135,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 10 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's work through it together. The slope there is minus two, which is negative. That means the function falls as x increases. So we should increase x.
 - *Answer shown:* The slope is −2: negative · The function falls as x increases · So increase x to go downhill
-- *Spoken:* If you reached this answer, well done.
+- *Spoken:* If you chose something else, compare your reasoning with these steps.
 - *Spoken (summary):* The takeaway: The derivative is the slope at a point.
 - *Spoken (transition):* Our next topic: Slopes of Sine and Cosine.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. multiple choice: both options are the ones named in the question itself
@@ -2137,7 +2149,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's check. The slope of sine is cosine. Cosine of zero is one. So the slope is plus one, and sine is rising there.
 - *Answer shown:* d(sin θ)/dθ = cos θ · cos 0 = 1 · Slope +1: rising
-- *Spoken:* If your answer was different, look for the step where it changed.
+- *Spoken:* If that matches your answer, great.
 - *Spoken (summary):* Keep this in mind: The sign shows the direction of change.
 - *Spoken (transition):* Next: Partial Derivatives and the Gradient.
 - *Verification:* re-derived by hand by the reviewer from the stated data (2026-12-23).
@@ -2164,7 +2176,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's see. One step gives three minus one point one times six, which is minus three point six. It jumped past zero and landed even farther away. That learning rate is too large, and the steps diverge.
 - *Answer shown:* Step: θ = 3 − 1.1 × 6 = −3.6 · It jumped past 0 and landed farther away · Too large: it diverges
-- *Spoken:* If you chose something else, compare your reasoning with these steps.
+- *Spoken:* If you reached this answer, well done.
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that a bigger learning rate always trains faster. That idea is not correct. ✱
 - *Spoken (summary):* So, remember: η too large overshoots; too small is slow.
 - *Spoken (transition):* Keep this in mind as we move on to The Parameter-Shift Rule.
@@ -2176,7 +2188,8 @@ Placement: after seg_01_s1 (title), before the class objectives.
 
 - *Spoken:* Explain this to yourself first. Why not just nudge the angle by a tiny amount and compare?
 - *Card:* Why not just nudge θ by a tiny amount?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Take your time, and pause the video if you need to.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Let's work through it together. A tiny nudge changes the result very little. On real hardware, shot noise is larger than that change. The big shifts of pi over two give an exact slope that stands out above the noise.
 - *Answer shown:* A tiny nudge changes the result very little · Shot noise is larger than that change · The big π/2 shifts give an exact, noise-robust slope
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that small finite-difference steps work well on noisy hardware. That idea is not correct. ✱
@@ -2206,7 +2219,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Here is the reasoning. Downhill from there leads into the valley at one. At its bottom the slope is zero, so descent stops. We are stuck at a cost of zero point three, not the best value.
 - *Answer shown:* Downhill from 0.5 leads into the valley at θ = 1 · There the slope is zero, so descent stops · Stuck at cost 0.3, not the best 0.0
-- *Spoken:* If your answer was different, look for the step where it changed.
+- *Spoken:* If you chose something else, compare your reasoning with these steps.
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that the first valley found is the best one. That idea is not correct. ✱
 - *Spoken (summary):* The key point: Local minimum vs global minimum.
 - *Spoken (transition):* Next up: Choosing an Optimiser.
@@ -2239,7 +2252,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 20 s** (today: 0.65 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Let's work through it together. The slope at two is four. So the next value is two minus a quarter times four, which is one.
 - *Answer shown:* f'(2) = 2 × 2 = 4 · θ = 2 − 0.25 × 4 = 1
-- *Spoken:* If you chose something else, compare your reasoning with these steps.
+- *Spoken:* If you chose a different answer, let's trace that step together.
 - *Verification:* recomputed automatically: 2 on-screen equation(s); final answer also checked by the reviewer.
 
 3. **Application (Pause and solve, take-home):** Practise: use the parameter-shift rule for sin θ at θ = 0  
@@ -2282,7 +2295,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's work through it together. These problems are all linked to each other. A fast method for one gives a fast method for all of N P. So it would prove that P equals N P.
 - *Answer shown:* NP-complete problems are linked · A fast method for one gives all of NP · So it would prove P = NP
-- *Spoken:* If that matches your answer, great.
+- *Spoken:* If your answer was different, look for the step where it changed.
 - *Spoken (summary):* The takeaway: P: solvable efficiently; NP: checkable efficiently.
 - *Spoken (transition):* Our next topic: BQP and Kinds of Speedup.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -2310,7 +2323,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Here is the reasoning. It runs once for each item in the list. It prints one times one, then two times two, then three times three. So the output is one, four, nine.
 - *Answer shown:* The loop runs once per list item · It prints 1 × 1, then 2 × 2, then 3 × 3 · Output: 1, 4, 9
-- *Spoken:* If your answer was different, look for the step where it changed.
+- *Spoken:* If you chose something else, compare your reasoning with these steps.
 - *Spoken (summary):* The key point: Variables, lists and loops.
 - *Spoken (transition):* Next up: Dictionaries and Functions.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -2324,7 +2337,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's see. The total is one thousand. Zero gets three hundred over a thousand, zero point three. And one gets zero point seven.
 - *Answer shown:* total = 300 + 700 = 1000 · '0': 300 / 1000 = 0.3 · '1': 700 / 1000 = 0.7
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If that matches your answer, great.
 - *Spoken (summary):* So, remember: Counts arrive as dictionaries.
 - *Spoken (transition):* Keep this in mind as we move on to NumPy Arrays.
 - *Verification:* recomputed automatically: 1 on-screen equation(s); final answer also checked by the reviewer.
@@ -2351,7 +2364,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's check. X is two by two, and so is I. The tensor product multiplies the sizes. So the result is a four by four matrix, acting on two qubits.
 - *Answer shown:* X is 2 × 2 and I is 2 × 2 · The tensor product multiplies sizes · Result: a 4 × 4 matrix
-- *Spoken:* If that matches your answer, great.
+- *Spoken:* If you reached this answer, well done.
 - *Spoken (summary):* Keep this in mind: np.kron builds tensor products.
 - *Spoken (transition):* Next: Plotting with Matplotlib.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -2362,7 +2375,8 @@ Placement: after seg_01_s1 (title), before the class objectives.
 
 - *Spoken:* Explain this to yourself first. Why plot the ideal prediction next to the measured data?
 - *Card:* Why plot ideal and measured together?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Take your time, and pause the video if you need to.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Here is the reasoning. The gap between them shows the effect of noise. Mistakes, like a reversed bit order, stand out at once. And readers can judge the result at a glance.
 - *Answer shown:* The gap shows the effect of noise · Problems like reversed bit order stand out · Readers can judge the result at a glance
 - *Spoken (summary):* The key point: Bar charts for counts; line plots for training.
@@ -2378,7 +2392,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's see. It probably depended on cells run out of order. Or on a variable that was defined and later deleted. Fix it until a clean run from top to bottom works.
 - *Answer shown:* It depended on cells run out of order · Or on a variable defined and later deleted · Fix it until a clean top-to-bottom run works
-- *Spoken:* If your answer was different, look for the step where it changed.
+- *Spoken:* If you got that, nicely done.
 - *Spoken (summary):* So, remember: Notebooks mix code, output and explanation; Colab needs no install.
 - *Spoken (transition):* Now let's pull the whole class together.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -2397,7 +2411,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 20 s** (today: 0.65 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Let's work through it together. The total is one thousand. So it is seven hundred fifty over a thousand, zero point seven five.
 - *Answer shown:* total = 250 + 750 = 1000 · P(1) = 750 / 1000 = 0.75
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If you chose something else, compare your reasoning with these steps.
 - *Verification:* recomputed automatically: 2 on-screen equation(s); final answer also checked by the reviewer.
 
 3. **Application (Pause and solve, take-home):** Practise: simulate X|0⟩ and H|1⟩ in NumPy and print the probabilities  
@@ -2455,7 +2469,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's see. Z changes no magnitudes. So the Z counts look identical. Only a measurement in the X basis reveals it, which is why quantum codes must also guard against Z errors.
 - *Answer shown:* Z does not change any magnitude · So Z counts look identical · Only an X-basis measurement reveals it
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If that matches your answer, great.
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that z does nothing because Z-basis counts do not change. That idea is not correct. ✱
 - *Spoken (summary):* So, remember: Unwanted Z is a phase-flip error.
 - *Spoken (transition):* Keep this in mind as we move on to Y: Both Flips at Once.
@@ -2467,7 +2481,8 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 
 - *Spoken:* Say it in your own words before the reveal. Why are error-correcting codes designed around X and Z only?
 - *Card:* Why do codes ignore Y errors?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Take your time, and pause the video if you need to.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Let's work through it together. Y is just i times X times Z. So a code that fixes both X and Z errors fixes Y too. Two error types are enough.
 - *Answer shown:* Y = iXZ: a product of X and Z · Fixing X errors and Z errors covers it · So codes are built around X and Z only
 - *Spoken (summary):* The takeaway: Fixing X and Z errors also fixes Y.
@@ -2483,7 +2498,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's check. We know X times Y is i Z. The Paulis anticommute, so Y X is minus X Y. Therefore Y times X is minus i Z.
 - *Answer shown:* XY = iZ · Paulis anticommute: YX = −XY · So YX = −iZ
-- *Spoken:* If that matches your answer, great.
+- *Spoken:* If you reached this answer, well done.
 - *Spoken (transition):* Next: The Hadamard Gate.
 - *Verification:* re-derived by hand by the reviewer from the stated data (2026-12-23).
 
@@ -2493,7 +2508,8 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 
 - *Spoken:* Explain this to yourself first. Why does H carry the factor one over root two?
 - *Card:* Why the factor 1/√2?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Take your time, and pause the video if you need to.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Here is the reasoning. Without it, H on ket zero would be ket zero plus ket one. Its probabilities would add to two. The factor makes them one half plus one half, which is one.
 - *Answer shown:* Without it: H|0⟩ = |0⟩ + |1⟩ · Probabilities would sum to 2 · 1/√2 restores 1/2 + 1/2 = 1
 - *Spoken (summary):* The key point: Unitary and Hermitian.
@@ -2521,7 +2537,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's work through it together. H turns ket plus into ket zero. So every run gives zero. That means the X-basis reading is plus.
 - *Answer shown:* H|+⟩ = |0⟩ · Every run gives 0 · So the X-basis reading is +
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If you chose something else, compare your reasoning with these steps.
 - *Spoken (summary):* The takeaway: H swaps the Z and X bases.
 - *Spoken (transition):* Our next topic: Hadamards on Many Qubits.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -2535,7 +2551,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's check. With ten qubits there are two to the ten bit-strings. That is ten twenty-four. All of them get equal amplitudes, from only ten gates.
 - *Answer shown:* n = 10 qubits · 2¹⁰ = 1024 bit-strings · All 1024 equal, from only 10 gates
-- *Spoken:* If you chose something else, compare your reasoning with these steps.
+- *Spoken:* If that matches your answer, great.
 - *Summary on screen:* n Hadamards give 2ⁿ equal amplitudes (spoken form still to be written)
 - *Spoken (transition):* Next: Superposition Is Not a Speedup.
 - *Verification:* re-derived by hand by the reviewer from the stated data (2026-12-23).
@@ -2623,7 +2639,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's see. S is ninety degrees and Z is one hundred eighty. Together that is two hundred seventy degrees. Dividing by forty-five gives six T gates.
 - *Answer shown:* S is 90°, Z is 180° · Total: 270° · 270° ÷ 45° = 6 T gates
-- *Spoken:* If your answer was different, look for the step where it changed.
+- *Spoken:* If you got that, nicely done.
 - *Summary on screen:* T = diag(1, e^(iπ/4)): a 45° turn (spoken form still to be written)
 - *Spoken (transition):* Keep this in mind as we move on to Undoing Phase Gates.
 - *Verification:* re-derived by hand by the reviewer from the stated data (2026-12-23).
@@ -2660,7 +2676,8 @@ Placement: after seg_01_s1 (title), before the class objectives.
 
 - *Spoken:* Say it in your own words before the reveal. Why do algorithms like V Q E and Q A O A rely on rotation gates?
 - *Card:* Why do VQE and QAOA need rotation gates?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Take your time, and pause the video if you need to.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Here is the reasoning. Their angles can be tuned. A classical computer optimises those angles. So a fixed circuit becomes a trainable model.
 - *Answer shown:* Their angles can be tuned · A classical computer optimises them · The circuit becomes a trainable model
 - *Spoken (summary):* The key point: The angle is a continuous parameter.
@@ -2715,7 +2732,8 @@ Placement: after seg_01_s1 (title), before the class objectives.
 
 - *Spoken:* Try to put this in your own words. Why bind new values instead of building a new circuit each time?
 - *Card:* Why bind values instead of rebuilding?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Take your time, and pause the video if you need to.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Here is the reasoning. The circuit is compiled only once. Each new angle simply plugs in. So optimisation loops with thousands of runs go much faster.
 - *Answer shown:* The circuit is compiled only once · Each new angle just plugs in · Optimisation loops run much faster
 - *Spoken (summary):* The key point: Angles become parameters tuned by a classical optimiser.
@@ -2790,7 +2808,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Here is the reasoning. H is not a native gate. Each H is rewritten in native gates. So the gate count, and the depth, change after compilation.
 - *Answer shown:* H is not native · Each H becomes native gates · Gate count and depth change
-- *Spoken:* If that matches your answer, great.
+- *Spoken:* If you chose a different answer, let's trace that step together.
 - *Spoken (summary):* The key point: Native sets differ by vendor.
 - *Spoken (transition):* Next up: Virtual Rz Gates.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -2892,7 +2910,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 0.65 s)
 - *Spoken (reveal):* Let's check. The probabilities are zero point six and zero point four. So the X average is zero point two.
 - *Answer shown:* P(0) = 0.6, P(1) = 0.4 · ⟨X⟩ = 0.2
-- *Spoken:* If your answer was different, look for the step where it changed.
+- *Spoken:* If you reached this answer, well done.
 - *Verification:* re-derived by hand by the reviewer from the stated data (2026-12-23).
 
 3. **Application (Pause and solve, take-home):** Practise: transpile a circuit with H and T, and count the √X pulses  
@@ -3007,7 +3025,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's work through it together. Each gate acts on one qubit by itself. So the state stays a product of two single-qubit states. The answer is no.
 - *Answer shown:* Each gate acts on one qubit alone · The state stays |a⟩ ⊗ |b⟩ · Always a product state
-- *Spoken:* If you reached this answer, well done.
+- *Spoken:* If you chose a different answer, let's trace that step together.
 - *Spoken (summary):* The takeaway: Only about 2n numbers needed.
 - *Spoken (transition):* Our next topic: Entangled States.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -3034,7 +3052,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 10 s** (today: 4.6 s)
 - *Spoken (reveal):* Here is the reasoning. Here a d is minus one quarter. And b c is plus one quarter. They differ, so one sign change made it entangled.
 - *Answer shown:* ad = 1/2 × (−1/2) = −1/4 · bc = 1/2 × 1/2 = 1/4 · −1/4 ≠ 1/4: entangled
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If your answer was different, look for the step where it changed.
 - *Summary on screen:* Product exactly when ad = bc (spoken form still to be written)
 - *Spoken (transition):* Next up: Creating Entanglement.
 - *Verification:* recomputed automatically: 2 on-screen equation(s); final answer also checked by the reviewer. multiple choice: both options are the ones named in the question itself
@@ -3045,7 +3063,8 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 
 - *Spoken:* Say it in your own words before the reveal. Why is entanglement needed for a quantum speedup?
 - *Card:* Why does entanglement matter for speedups?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Pause the video if you need more time.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Let's see. With little entanglement, the state needs few numbers to describe. Then a classical computer can simulate it efficiently. So entanglement is a necessary ingredient for any speedup.
 - *Answer shown:* Little entanglement: about 2n numbers · Easy to simulate classically · Entanglement is a necessary ingredient
 - *Spoken (summary):* So, remember: Only multi-qubit gates create entanglement.
@@ -3065,7 +3084,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 10 s** (today: 0.65 s)
 - *Spoken (reveal):* Let's work through it together. Here a d is zero, while b c is minus one half. They differ, so the state is entangled.
 - *Answer shown:* ad = 0, bc = −1/2 · ad ≠ bc: entangled
-- *Spoken:* If that matches your answer, great.
+- *Spoken:* If you chose something else, compare your reasoning with these steps.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. multiple choice: both options are the ones named in the question itself
 
 3. **Application (Pause and solve, take-home):** Practise: build the Bell state in NumPy, as in Module B5, and print its probabilities  
@@ -3105,7 +3124,8 @@ Placement: after seg_01_s1 (title), before the class objectives.
 
 - *Spoken:* Explain this to yourself first. Why does starting from ket zero one give a psi state?
 - *Card:* Why does |01⟩ give a Ψ state?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Pause the video if you need more time.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Let's see. Qubit one starts as one. CNOT flips it exactly when qubit zero is one. So the two bits always end up opposite, which is the psi pattern.
 - *Answer shown:* Qubit 1 starts as 1 · CNOT flips it whenever qubit 0 is 1 · So the two bits always end up opposite
 - *Summary on screen:* H on q0, then CNOT q0→q1 (spoken form still to be written)
@@ -3134,7 +3154,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's check. Their agreement was fixed only for one question. A complementary one gets independent random answers. So agreement drops to chance, unlike the Bell pair.
 - *Answer shown:* Agreement was fixed only for one question · A complementary question gets random answers · Agreement drops to chance
-- *Spoken:* If your answer was different, look for the step where it changed.
+- *Spoken:* If you reached this answer, well done.
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that bell-state correlations are just like two coins prepared the same way. That idea is not correct. ✱
 - *Spoken (summary):* Keep this in mind: Classical coins cannot agree in complementary bases.
 - *Spoken (transition):* Next: The Bell Measurement.
@@ -3175,7 +3195,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's work through it together. If results are always equal, E is plus one. If always opposite, E is minus one. So every E lies between minus one and plus one.
 - *Answer shown:* Always equal: E = +1 · Always opposite: E = −1 · So each E lies between −1 and +1
-- *Spoken:* If that matches your answer, great.
+- *Spoken:* If you chose something else, compare your reasoning with these steps.
 - *Summary on screen:* E = P(same) − P(different) (spoken form still to be written)
 - *Spoken (transition):* Our next topic: Classical Limit versus Quantum Value.
 - *Verification:* re-derived by hand by the reviewer from the stated data (2026-12-23).
@@ -3200,7 +3220,8 @@ Placement: after seg_01_s1 (title), before the class objectives.
 
 - *Spoken:* Say it in your own words before the reveal. Why must we report S with error bars?
 - *Card:* Why report S with error bars?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Take your time, and pause the video if you need to.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Here is the reasoning. Each correlation is estimated from a finite number of shots. So S carries statistical uncertainty. To claim entanglement, S must sit clearly above two, beyond its error bar.
 - *Answer shown:* Each E comes from finite shots · So S has statistical uncertainty · The claim needs S clearly above 2
 - *Summary on screen:* Alice: Z or X; Bob: rotate with Ry(±π/4) then measure (spoken form still to be written)
@@ -3220,7 +3241,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 8 s** (today: 0.65 s)
 - *Spoken (reveal):* Let's see. It is not above two. So a classical model could still explain it, and the test is inconclusive.
 - *Answer shown:* 1.9 is not above 2 · A classical model could explain it
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If you reached this answer, well done.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. yes/no verdict added in front of the last step by the reviewer (taken from the lesson's answer sentences)
 
 3. **Application (Pause and solve, take-home):** Practise: build all four Bell states and decode them with a Bell measurement  
@@ -3249,7 +3270,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's check. These two states are not orthogonal. Their overlap is one over root two. So no single device can copy both of them.
 - *Answer shown:* |0⟩ and |+⟩ are not orthogonal · Overlap ⟨0|+⟩ = 1/√2 · No single device copies both
-- *Spoken:* If your answer was different, look for the step where it changed.
+- *Spoken:* If you reached this answer, well done.
 - *Spoken (summary):* Keep this in mind: Orthogonal sets can be copied.
 - *Spoken (transition):* Next: CNOT as a Would-Be Copier.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -3260,7 +3281,8 @@ Placement: after seg_01_s1 (title), before the class objectives.
 
 - *Spoken:* Explain this to yourself first. Why does ket plus fail when zero and one work?
 - *Card:* Why does |+⟩ fail?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Take your time, and pause the video if you need to.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Here is the reasoning. CNOT acts on the zero part and the one part separately. Those results stay together in one joint superposition. So we get entanglement, not two independent copies.
 - *Answer shown:* CNOT acts on |0⟩ and |1⟩ separately · The results stay in one joint superposition · We get entanglement, not two copies
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that cNOT copies any qubit onto a blank one. That idea is not correct. ✱
@@ -3277,7 +3299,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's see. The attempt creates entanglement or disturbance instead of a copy. That disturbance can be detected. This is the root of security in quantum key distribution.
 - *Answer shown:* The attempt creates entanglement or disturbance · That disturbance can be detected · This is the root of QKD security
-- *Spoken:* If you chose something else, compare your reasoning with these steps.
+- *Spoken:* If you got that, nicely done.
 - *Spoken (summary):* So, remember: Copy attempts cause detectable disturbance.
 - *Spoken (transition):* Keep this in mind as we move on to Known versus Unknown States.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -3301,7 +3323,8 @@ Placement: after seg_01_s1 (title), before the class objectives.
 
 - *Spoken:* Explain this to yourself first. Why not protect a qubit by simply storing three copies of it?
 - *Card:* Why not protect a qubit by storing three copies?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Pause the video if you need more time.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Let's check. Copying an unknown state is impossible. Instead, codes spread the information across several qubits. Errors are then found through parity checks.
 - *Answer shown:* Copies of an unknown state are impossible · Codes spread information across qubits instead · Errors are found by parity checks
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that running many shots means copying a quantum state. That idea is not correct. ✱
@@ -3319,7 +3342,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 20 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Here is the reasoning. The second qubit is one in zero one and in one one. So it reads one with probability two thirds. And it reads zero with probability one third.
 - *Answer shown:* Second = 1 in |01⟩ and |11⟩ · P(second = 1) = 2/3 · P(second = 0) = 1/3
-- *Spoken:* If your answer was different, look for the step where it changed.
+- *Spoken:* If you chose a different answer, let's trace that step together.
 - *Summary on screen:* Sum |amplitude|² over matching terms (spoken form still to be written)
 - *Spoken (transition):* Next up: The State Left Behind.
 - *Verification:* re-derived by hand by the reviewer from the stated data (2026-12-23).
@@ -3346,7 +3369,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's work through it together. Only the term zero one matches. So the second qubit is ket one. Psi states always give opposite results.
 - *Answer shown:* Keep the matching term: |01⟩ · Second qubit: |1⟩ · Ψ states give opposite results
-- *Spoken:* If you chose something else, compare your reasoning with these steps.
+- *Spoken:* If your answer was different, look for the step where it changed.
 - *Spoken (summary):* The takeaway: Used as a resource in protocols.
 - *Spoken (transition):* Our next topic: No Faster-than-Light Signalling.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -3378,7 +3401,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 0.65 s)
 - *Spoken (reveal):* Here is the reasoning. Two terms match, so the chance is two thirds. The second qubit is left in ket plus.
 - *Answer shown:* P(first = 1) = 2/3 · Second qubit: (|0⟩ + |1⟩)/√2
-- *Spoken:* If you reached this answer, well done.
+- *Spoken:* If you chose something else, compare your reasoning with these steps.
 - *Verification:* re-derived by hand by the reviewer from the stated data (2026-12-23).
 
 3. **Application (Pause and solve, take-home):** Practise: measure the second qubit of (|00⟩ + |01⟩ + |11⟩)/√3  
@@ -3450,7 +3473,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Here is the reasoning. Only two strings appear, zero zero zero and one one one. Each has probability one half. So all three bits always agree.
 - *Answer shown:* Only two terms: 000 and 111 · Each with probability 1/2 · All three bits always agree
-- *Spoken:* If your answer was different, look for the step where it changed.
+- *Spoken:* If you chose a different answer, let's trace that step together.
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that cNOT copies the control onto the target in every case. That idea is not correct. ✱
 - *Spoken (summary):* The key point: Superposed control: branches differ, giving entanglement.
 - *Spoken (transition):* Next up: The Cost of Two-Qubit Gates.
@@ -3465,7 +3488,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's see. Each succeeds with probability zero point nine nine. All twenty succeed about eighty-two percent of the time. So about eighteen percent of runs contain an error.
 - *Answer shown:* Each succeeds with probability 0.99 · All 20 succeed: 0.99²⁰ ≈ 0.82 · About 18% of runs see an error
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If you reached this answer, well done.
 - *Spoken (summary):* So, remember: CNOT built from native ECR or CZ.
 - *Spoken (transition):* Keep this in mind as we move on to Controlled-Z.
 - *Verification:* re-derived by hand by the reviewer from the stated data (2026-12-23).
@@ -3479,7 +3502,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's work through it together. The terms are zero one and one one. CZ flips the sign of one one. So the first qubit becomes ket minus, while the second stays one.
 - *Answer shown:* Terms: |01⟩ and |11⟩ · CZ flips the sign of |11⟩ · Result: (|01⟩ − |11⟩)/√2 = |−⟩|1⟩
-- *Spoken:* If you chose something else, compare your reasoning with these steps.
+- *Spoken:* If your answer was different, look for the step where it changed.
 - *Summary on screen:* CZ = diag(1, 1, 1, −1), symmetric (spoken form still to be written)
 - *Spoken (transition):* Our next topic: SWAP.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -3490,7 +3513,8 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 
 - *Spoken:* Say it in your own words before the reveal. Why does qubit layout on a chip matter so much?
 - *Card:* Why does qubit layout matter so much?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Pause the video if you need more time.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Let's check. Distant qubits cannot interact directly. Routing inserts SWAPs to bring them together. And each SWAP adds three noisy CNOTs; all-to-all devices avoid this.
 - *Answer shown:* Distant qubits cannot interact directly · Routing inserts SWAPs to bring them together · Each SWAP adds three noisy CNOTs
 - *Spoken (transition):* Next: Controlled-U.
@@ -3517,7 +3541,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's see. They barely change the result. So the approximate version simply drops them, saving gates.
 - *Answer shown:* The angles halve each time · Tiny angles barely change the result · The approximate QFT drops them to save gates
-- *Spoken:* If your answer was different, look for the step where it changed.
+- *Spoken:* If that matches your answer, great.
 - *Summary on screen:* CP(φ) multiplies |11⟩ by e^(iφ); CP(π) = CZ (spoken form still to be written)
 - *Spoken (transition):* Keep this in mind as we move on to Counting the Cost.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -3549,7 +3573,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 15 s** (today: 0.65 s)
 - *Spoken (reveal):* Let's check. Zero one stays zero one, and one one becomes one zero. The result is the Bell state psi plus.
 - *Answer shown:* |01⟩ → |01⟩, |11⟩ → |10⟩ · Result: (|01⟩ + |10⟩)/√2 = |Ψ⁺⟩
-- *Spoken:* If you chose something else, compare your reasoning with these steps.
+- *Spoken:* If you reached this answer, well done.
 - *Verification:* re-derived by hand by the reviewer from the stated data (2026-12-23).
 
 3. **Application (Pause and solve, take-home):** Practise: build SWAP from three CNOTs and test it on |01⟩  
@@ -3591,7 +3615,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's work through it together. The error is about the square root of one minus Z squared, over the shots. That gives about zero point zero three. So we report zero point four, plus or minus zero point zero three.
 - *Answer shown:* Error ≈ √((1 − ⟨Z⟩²)/shots) · √((1 − 0.16)/1000) ≈ 0.03 · Report ⟨Z⟩ = 0.40 ± 0.03
-- *Spoken:* If you chose something else, compare your reasoning with these steps.
+- *Spoken:* If your answer was different, look for the step where it changed.
 - *Spoken (transition):* Our next topic: Expectation from the State.
 - *Verification:* recomputed automatically: 1 on-screen equation(s); final answer also checked by the reviewer.
 
@@ -3631,7 +3655,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's see. Only zero one and one zero appear. Every shot has odd parity, worth minus one. So the expectation is exactly minus one.
 - *Answer shown:* Only 01 and 10 appear · Every shot has odd parity: −1 · ⟨Z⊗Z⟩ = −1
-- *Spoken:* If your answer was different, look for the step where it changed.
+- *Spoken:* If that matches your answer, great.
 - *Spoken (transition):* Keep this in mind as we move on to Hamiltonians as Pauli Sums.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
 
@@ -3644,7 +3668,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's work through it together. Zero point five times zero point eight is zero point four. Zero point three times zero point two is zero point zero six. So the energy is zero point four six.
 - *Answer shown:* 0.5 × 0.8 = 0.40 · 0.3 × 0.2 = 0.06 · ⟨H⟩ = 0.46
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If you chose a different answer, let's trace that step together.
 - *Spoken (summary):* The takeaway: Different terms need different bases; Estimator automates this.
 - *Spoken (transition):* Our next topic: The GHZ State.
 - *Verification:* recomputed automatically: 2 on-screen equation(s); final answer also checked by the reviewer.
@@ -3655,7 +3679,8 @@ Placement: after seg_01_s1 (title), before the class objectives.
 
 - *Spoken:* Try to put this in your own words. Why do labs report GHZ fidelity as a benchmark?
 - *Card:* Why is GHZ fidelity a benchmark?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Pause the video if you need more time.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Let's check. Each extra qubit needs another CNOT. Each CNOT adds error. So the fidelity shows how many qubits a device can reliably entangle.
 - *Answer shown:* Each extra qubit needs another CNOT · Each CNOT adds error · Fidelity shows how many qubits a device can entangle
 - *Spoken (summary):* Keep this in mind: All qubits agree; fidelity falls with n.
@@ -3671,7 +3696,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Here is the reasoning. A chain needs about sixteen layers. A tree needs log base two of sixteen, which is four. Both use fifteen CNOTs, but the tree is far shallower.
 - *Answer shown:* Chain: about 16 layers · Tree: log₂ 16 = 4 layers · Same 15 CNOTs, far shallower
-- *Spoken:* If that matches your answer, great.
+- *Spoken:* If your answer was different, look for the step where it changed.
 - *Spoken (summary):* The key point: H plus n − 1 CNOTs.
 - *Spoken (transition):* Next up: The W State.
 - *Verification:* re-derived by hand by the reviewer from the stated data (2026-12-23).
@@ -3685,7 +3710,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's see. Every term contains exactly one one. So every shot shows exactly one. You never see all zeros or all ones.
 - *Answer shown:* Every term has exactly one 1 · So every shot shows exactly one 1 · Never 000 and never 111
-- *Spoken:* If you reached this answer, well done.
+- *Spoken:* If you got that, nicely done.
 - *Spoken (summary):* So, remember: Needs controlled rotations.
 - *Spoken (transition):* Keep this in mind as we move on to Fragile versus Robust.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -3699,7 +3724,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 10 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's work through it together. Losing a GHZ qubit destroys all the entanglement. Losing a W qubit still leaves an entangled pair. So choose W.
 - *Answer shown:* Losing a GHZ qubit destroys the entanglement · Losing a W qubit leaves pairs entangled · Choose W
-- *Spoken:* If your answer was different, look for the step where it changed.
+- *Spoken:* If you chose something else, compare your reasoning with these steps.
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that all three-qubit entangled states are alike. That idea is not correct. ✱
 - *Spoken (summary):* The takeaway: Measuring a GHZ qubit leaves a product state; W stays entangled.
 - *Spoken (transition):* Time to review what we covered.
@@ -3718,7 +3743,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 0.65 s)
 - *Spoken (reveal):* Let's check. Even parity gives eight hundred, odd gives two hundred. So Z Z is six hundred over a thousand, zero point six.
 - *Answer shown:* Even: 800, odd: 200 · (800 − 200)/1000 = 0.6
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If that matches your answer, great.
 - *Verification:* recomputed automatically: 1 on-screen equation(s); final answer also checked by the reviewer.
 
 3. **Application (Pause and solve, take-home):** Practise: compute ⟨X⊗X⟩ for |Φ⁻⟩  
@@ -3772,7 +3797,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's work through it together. Ten times six gives sixty CNOTs. Ten times seven gives a T-count of seventy. That is far more than the tidy circuit diagram suggests.
 - *Answer shown:* CNOTs: 10 × 6 = 60 · T-count: 10 × 7 = 70 · Far more than the circuit diagram suggests
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If you chose a different answer, let's trace that step together.
 - *Spoken (transition):* Our next topic: Multi-Controlled Gates.
 - *Verification:* re-derived by hand by the reviewer from the stated data (2026-12-23).
 
@@ -3799,7 +3824,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Here is the reasoning. X turns ket zero into ket one. Ket one is not just ket zero times a phase. So no, X changes the state itself, and no kickback happens.
 - *Answer shown:* X|0⟩ = |1⟩ · |1⟩ is not a multiple of |0⟩ · No: X changes the state itself
-- *Spoken:* If that matches your answer, great.
+- *Spoken:* If your answer was different, look for the step where it changed.
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that phase kickback changes the target state. That idea is not correct. ✱
 - *Summary on screen:* Target must be an eigenstate: U|u⟩ = e^(iφ)|u⟩ (spoken form still to be written)
 - *Spoken (transition):* Next up: The Phase Moves to the Control.
@@ -3814,7 +3839,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's see. T multiplies ket one by e to the i pi over four. So the control picks up that relative phase. The target stays ket one.
 - *Answer shown:* T|1⟩ = e^(iπ/4)|1⟩ · Control becomes (|0⟩ + e^(iπ/4)|1⟩)/√2 · Target stays |1⟩
-- *Spoken:* If you reached this answer, well done.
+- *Spoken:* If you got that, nicely done.
 - *Spoken (summary):* So, remember: The target is unchanged.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
 
@@ -3824,7 +3849,8 @@ Placement: after seg_01_s1 (title), before the class objectives.
 
 - *Spoken:* Try to put this in your own words. Which qubit did the CNOT actually change?
 - *Card:* Which qubit did the CNOT change?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Take your time, and pause the video if you need to.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Let's work through it together. The target stayed ket minus. The control changed from ket plus to ket minus. In the X basis, control and target swap their roles.
 - *Answer shown:* The target stayed |−⟩ · The control changed from |+⟩ to |−⟩ · In the X basis, control and target swap roles
 - *Spoken (transition):* Our next topic: Reading Out the Phase.
@@ -3852,7 +3878,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Here is the reasoning. Ket minus is an eigenstate of X. So an X-based oracle produces plus or minus one phases. Kickback then writes the answer onto the input qubits.
 - *Answer shown:* |−⟩ is an eigenstate of X · An X-based oracle then gives ±1 phases · Kickback writes the answer on the input qubits
-- *Spoken:* If you chose something else, compare your reasoning with these steps.
+- *Spoken:* If you chose a different answer, let's trace that step together.
 - *Spoken (summary):* The key point: Behind Deutsch–Jozsa, Bernstein–Vazirani, phase estimation and Shor.
 - *Spoken (transition):* Now let's pull the whole class together.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -3870,7 +3896,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 10 s** (today: 0.65 s)
 - *Spoken (reveal):* Let's see. X leaves ket plus unchanged, with eigenvalue plus one. So no sign is kicked back, and the control reads zero.
 - *Answer shown:* Eigenvalue +1: no sign kicked back · Control stays |+⟩, so H gives 0
-- *Spoken:* If that matches your answer, great.
+- *Spoken:* If you reached this answer, well done.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
 
 3. **Application (Pause and solve, take-home):** Practise: trace the kickback example by hand with target |−⟩ and with target |+⟩  
@@ -3915,7 +3941,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's check. The first column holds H and X together. The second holds the CNOT. So the depth is two, and parallel gates kept it short, which matters on noisy hardware.
 - *Answer shown:* Column 1: H and X together · Column 2: CNOT · Depth 2, before measurement
-- *Spoken:* If you chose something else, compare your reasoning with these steps.
+- *Spoken:* If you reached this answer, well done.
 - *Spoken (summary):* Keep this in mind: One wire per qubit; time left to right.
 - *Spoken (transition):* Next: Control Dots and ⊕.
 - *Verification:* re-derived by hand by the reviewer from the stated data (2026-12-23).
@@ -3929,7 +3955,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Here is the reasoning. Two controls are joined to one target. X is applied only if both controls are one. So it is a Toffoli gate.
 - *Answer shown:* Two controls joined to one target · X applied only if both are 1 · A Toffoli gate
-- *Spoken:* If that matches your answer, great.
+- *Spoken:* If your answer was different, look for the step where it changed.
 - *Summary on screen:* Dot = control, ⊕ = X on the target; CZ has two dots (spoken form still to be written)
 - *Spoken (transition):* Next up: Measurement and Classical Bits.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -3970,7 +3996,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's check. The state has ten twenty-four amplitudes. So the unitary is ten twenty-four by ten twenty-four. That is about a million entries, already unwieldy by hand.
 - *Answer shown:* State has 2¹⁰ = 1024 amplitudes · Unitary is 1024 × 1024 · About a million entries
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If that matches your answer, great.
 - *Spoken (summary):* Keep this in mind: Diagrams, code and matrices describe the same circuit.
 - *Spoken (transition):* Next: What Universality Means.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -3981,7 +4007,8 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 
 - *Spoken:* Say it in your own words before the reveal. Why do hardware builders care about universality?
 - *Card:* Why does universality matter for hardware?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Take your time, and pause the video if you need to.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Here is the reasoning. A device offers only a few native gates. If those gates are universal, any algorithm can run on it. And compilers can translate every circuit into them.
 - *Answer shown:* Hardware offers only a few native gates · If they are universal, any algorithm can run · Compilers translate everything into them
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that a universal gate set must build every gate exactly. That idea is not correct. ✱
@@ -4024,7 +4051,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's check. About one hundred each. Fifty times one hundred gives five thousand T gates, just for rotations.
 - *Answer shown:* About 100 T gates each · 50 × 100 = 5000 · About 5000 T gates just for rotations
-- *Spoken:* If your answer was different, look for the step where it changed.
+- *Spoken:* If you got that, nicely done.
 - *Spoken (summary):* Keep this in mind: Cost grows polylogarithmically.
 - *Spoken (transition):* Let's bring everything from this class together.
 - *Verification:* recomputed automatically: 1 on-screen equation(s); final answer also checked by the reviewer.
@@ -4042,7 +4069,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 15 s** (today: 0.65 s)
 - *Spoken (reveal):* Here is the reasoning. In time, the order is H tensor I, CNOT, then I tensor Z. Reversed, U is I tensor Z, times CNOT, times H tensor I.
 - *Answer shown:* Time: (H ⊗ I), CNOT, (I ⊗ Z) · U = (I ⊗ Z) · CNOT · (H ⊗ I)
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If you chose something else, compare your reasoning with these steps.
 - *Verification:* re-derived by hand by the reviewer from the stated data (2026-12-23).
 
 3. **Application (Pause and solve, take-home):** Practise: compute CNOT·(H ⊗ I) in NumPy and check its first column  
@@ -4082,7 +4109,8 @@ Placement: after seg_01_s1 (title), before the class objectives.
 
 - *Spoken:* Explain this to yourself first. Why is depth often a better predictor of success than gate count?
 - *Card:* Why is depth often a better predictor than gate count?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Pause the video if you need more time.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Let's check. Every layer takes time. Idle qubits decohere while they wait for other gates to finish. So shallower circuits suffer less noise.
 - *Answer shown:* Every layer takes time · Idle qubits decohere while waiting · Shallower circuits suffer less noise
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that gate count alone predicts whether a circuit works. That idea is not correct. ✱
@@ -4124,7 +4152,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's work through it together. It must measure without ending the circuit. It must make classical decisions fast. And it must apply conditional gates in real time.
 - *Answer shown:* Measure without ending the circuit · Fast classical decisions · Conditional gates in real time
-- *Spoken:* If you reached this answer, well done.
+- *Spoken:* If your answer was different, look for the step where it changed.
 - *Spoken (summary):* The takeaway: Measure mid-way and decide the next gates.
 - *Spoken (transition):* Our next topic: Mid-Circuit Measurement.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -4138,7 +4166,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's check. Before measuring, the pair was the Bell state. Reading one keeps only the term one one. So qubit one is ket one.
 - *Answer shown:* Before measuring: (|00⟩ + |11⟩)/√2 · q0 = 1 keeps only |11⟩ · q1 is |1⟩
-- *Spoken:* If your answer was different, look for the step where it changed.
+- *Spoken:* If you got that, nicely done.
 - *Spoken (summary):* Keep this in mind: Measured qubit collapses; others continue.
 - *Spoken (transition):* Next: Classical Feed-Forward.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -4152,7 +4180,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Here is the reasoning. The waiting qubits keep decohering. The correction arrives too late to help. That is why hardware vendors report their feed-forward latency.
 - *Answer shown:* Waiting qubits keep decohering · The correction arrives too late · Vendors report feed-forward latency for this reason
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If you chose something else, compare your reasoning with these steps.
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that feed-forward speed does not matter. That idea is not correct. ✱
 - *Spoken (summary):* The key point: Latency must be short compared with coherence.
 - *Spoken (transition):* Next up: Reset and Qubit Reuse.
@@ -4226,7 +4254,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 10 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's see. The energy of each state equals that route's cost. The lowest energy is the lowest cost. So the ground state is the cheapest route.
 - *Answer shown:* Energy = route cost · Lowest energy = lowest cost · Ground state = cheapest route
-- *Spoken:* If that matches your answer, great.
+- *Spoken:* If you reached this answer, well done.
 - *Spoken (summary):* So, remember: Build H with energies C(x).
 - *Spoken (transition):* Keep this in mind as we move on to The Ising Model.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. early reveal: the card 'Cheapest route: what is the ground state?' shows the answer ('the cheapest route') during the thinking hold; new card text proposed
@@ -4253,7 +4281,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's check. The coupling is negative, so spins prefer to align. Aligned spins have energy minus one. So the ground states are zero zero and one one.
 - *Answer shown:* Now J = −1 < 0 · Aligned spins have energy −1 · Ground states: |00⟩ and |11⟩
-- *Spoken:* If your answer was different, look for the step where it changed.
+- *Spoken:* If you got that, nicely done.
 - *Spoken (summary):* Keep this in mind: Encodes 'put two items in different groups'.
 - *Spoken (transition):* Next: Adiabatic Evolution.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -4267,7 +4295,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Here is the reasoning. The system may jump into a higher-energy state. Then the final state is not the ground state. And the measured answer is wrong, or merely suboptimal.
 - *Answer shown:* The system may jump to a higher-energy state · The final state is not the ground state · We get a wrong or suboptimal answer
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If you chose something else, compare your reasoning with these steps.
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that adiabatic machines solve every NP-hard problem quickly. That idea is not correct. ✱
 - *Summary on screen:* H(s) = (1 − s)H₀ + s·H_problem, s slowly 0 → 1 (spoken form still to be written)
 - *Spoken (transition):* Next up: The Energy Gap.
@@ -4282,7 +4310,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's see. It scales like one over delta squared. Halving delta multiplies that by four. So the run takes four times longer, which is why annealing is no magic NP-hard solver.
 - *Answer shown:* Run time ~ 1/Δ² · Halving Δ multiplies 1/Δ² by 4 · Four times longer: no magic NP-hard solver
-- *Spoken:* If you chose something else, compare your reasoning with these steps.
+- *Spoken:* If that matches your answer, great.
 - *Spoken (summary):* So, remember: Tiny gaps make hard instances; not a general NP-hard solver.
 - *Spoken (transition):* Keep this in mind as we move on to Quantum Parallelism.
 - *Verification:* re-derived by hand by the reviewer from the stated data (2026-12-23).
@@ -4296,7 +4324,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's work through it together. In a sense yes, f was evaluated on every input. But the values are hidden inside amplitudes. Getting them out is the hard part.
 - *Answer shown:* Yes, f was evaluated on every input · But the values are hidden in amplitudes · Reading them is the hard part
-- *Spoken:* If that matches your answer, great.
+- *Spoken:* If you chose a different answer, let's trace that step together.
 - *Spoken (summary):* The takeaway: Results sit in amplitudes.
 - *Spoken (transition):* Our next topic: Measurement Reveals One Pair.
 - *Verification:* re-derived by hand by the reviewer from the stated data (2026-12-23).
@@ -4400,7 +4428,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 20 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Here is the reasoning. Both labs shared a single environment. The upgrade changed the old lab's packages too. The fix is one environment per project.
 - *Answer shown:* Both labs shared one environment · The upgrade changed the old lab's packages · Fix: one environment per project
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If you chose something else, compare your reasoning with these steps.
 - *Spoken (summary):* The key point: Activate before working.
 - *Spoken (transition):* Next up: Installing the Quantum Stack.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -4411,7 +4439,8 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 
 - *Spoken:* Explain this to yourself first. Why check the version immediately after installing?
 - *Card:* Why check the version straight away?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Pause the video if you need more time.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Let's see. Quantum SDKs change quickly between major versions. Example code must match the version you have. So follow the documentation for that version, avoiding many beginner errors.
 - *Answer shown:* SDKs change quickly between major versions · Examples must match your version · Follow the matching documentation
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that any Qiskit example online will run on any installed version. That idea is not correct. ✱
@@ -4428,7 +4457,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's work through it together. Without pinned versions, newer packages may break your code. With a requirements file, they install the same versions. So the notebook runs exactly as you left it.
 - *Answer shown:* Without pinned versions: newer packages, errors likely · With requirements.txt: same versions · The notebook runs as you left it
-- *Spoken:* If that matches your answer, great.
+- *Spoken:* If you chose a different answer, let's trace that step together.
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that a circuit that runs without errors is correct. That idea is not correct. ✱
 - *Spoken (summary):* The takeaway: pip freeze > requirements.txt; pip install -r.
 - *Spoken (transition):* Our next topic: Version Control with Git.
@@ -4497,7 +4526,8 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 
 - *Spoken:* Explain this to yourself first. Why not inspect a fifty-qubit circuit this way?
 - *Card:* Why not use Statevector for a 50-qubit circuit?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Pause the video if you need more time.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Let's check. Statevector stores all two to the n amplitudes. Typical machines manage about thirty qubits at most. So use it to verify small circuits exactly.
 - *Answer shown:* It stores all 2ⁿ amplitudes · About 30 qubits is the limit on typical machines · Use it to verify small circuits
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that statevector can inspect circuits that contain measurements. That idea is not correct. ✱
@@ -4515,7 +4545,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 20 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Here is the reasoning. Remove the measurements. Inspect the statevector. Then compare it with the amplitudes you expected, to find the faulty gate.
 - *Answer shown:* Remove the measurements · Inspect the statevector · Compare with the expected amplitudes
-- *Spoken:* If you reached this answer, well done.
+- *Spoken:* If you chose a different answer, let's trace that step together.
 - *Spoken (summary):* The key point: Verify with Statevector, then add measurements and run for counts.
 - *Spoken (transition):* Let's bring everything from this class together.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -4533,7 +4563,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 15 s** (today: 0.65 s)
 - *Spoken (reveal):* Let's see. The amplitudes are both one over root two. So the table shows one half for zero, and one half for one.
 - *Answer shown:* Amplitudes 1/√2 and 1/√2 · {'0': 0.5, '1': 0.5}
-- *Spoken:* If your answer was different, look for the step where it changed.
+- *Spoken:* If you reached this answer, well done.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
 
 3. **Application (Pause and solve, take-home):** Practise: build a GHZ circuit and inspect its statevector  
@@ -4574,7 +4604,8 @@ Placement: after seg_01_s1 (title), before the class objectives.
 
 - *Spoken:* Explain this to yourself first. Why test your analysis code on a shot-based simulator first?
 - *Card:* Why test analysis code on a sampler first?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Take your time, and pause the video if you need to.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Here is the reasoning. Its output looks exactly like hardware output. So bugs in plotting or statistics show up for free. And precious cloud time is saved for the real run.
 - *Answer shown:* Its output looks exactly like hardware · Bugs in plotting or statistics show up free · Cloud time is saved for the real run
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that hardware results should match the simulator exactly. That idea is not correct. ✱
@@ -4644,7 +4675,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's see. No, the job still runs on the provider's side. Use the saved job ID to retrieve it. Without that ID, finding it is much harder.
 - *Answer shown:* The job still runs on the provider · Use the saved job ID to retrieve it · Without the ID, finding it is much harder
-- *Spoken:* If your answer was different, look for the step where it changed.
+- *Spoken:* If you reached this answer, well done.
 - *Spoken (summary):* So, remember: Transpile for the device, submit via Sampler.
 - *Spoken (transition):* Keep this in mind as we move on to Queues, Limits and Costs.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -4658,7 +4689,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's work through it together. The total is eighty thousand shots. Batch all twenty circuits into one job. And develop everything on a simulator first.
 - *Answer shown:* Total: 80,000 shots · Batch all 20 circuits into one job · Develop on a simulator first
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If your answer was different, look for the step where it changed.
 - *Spoken (summary):* The takeaway: Shared devices mean queues; free tiers limited; paid by task, shot or time.
 - *Spoken (transition):* Our next topic: Hardware versus Simulation.
 - *Verification:* re-derived by hand by the reviewer from the stated data (2026-12-23).
@@ -4669,7 +4700,8 @@ Placement: after seg_01_s1 (title), before the class objectives.
 
 - *Spoken:* Say it in your own words before the reveal. Why bother with the simulator if the hardware is the real thing?
 - *Card:* Why run the simulator if hardware is the real thing?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Pause the video if you need more time.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Let's check. The ideal result is the reference. Without it, we cannot measure the noise. And readers need both numbers to judge the experiment.
 - *Answer shown:* The ideal result is the reference · Without it, noise cannot be measured · Readers need both to judge the experiment
 - *Spoken (summary):* Keep this in mind: About 6.6% of shots land on wrong outcomes.
@@ -4689,7 +4721,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 10 s** (today: 0.65 s)
 - *Spoken (reveal):* Here is the reasoning. Ideally those never appear. So four point five percent of the shots are wrong outcomes.
 - *Answer shown:* 2.5% + 2.0% = 4.5% · 4.5% of shots are wrong outcomes
-- *Spoken:* If that matches your answer, great.
+- *Spoken:* If you chose something else, compare your reasoning with these steps.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
 
 3. **Application (Pause and solve, take-home):** Practise: run a Bell circuit on AerSimulator with and without a noise model  
@@ -4746,7 +4778,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Here is the reasoning. In error correction, the corrections depend on measured syndromes. That is feed-forward. So error-correction circuits need version three's classical control.
 - *Answer shown:* Corrections depend on measured syndromes · That is feed-forward · Error-correction circuits need version 3
-- *Spoken:* If you reached this answer, well done.
+- *Spoken:* If you chose a different answer, let's trace that step together.
 - *Spoken (summary):* The key point: if statements, loops and subroutines.
 - *Spoken (transition):* Next up: Import and Export.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -4760,7 +4792,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's see. Export it with dumps. Read the gate list. Every native gate appears there, line by line.
 - *Answer shown:* Export it with qasm3.dumps · Read the gate list · See the native gates, line by line
-- *Spoken:* If your answer was different, look for the step where it changed.
+- *Spoken:* If you reached this answer, well done.
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that openQASM is tied to a single vendor. That idea is not correct. ✱
 - *Spoken (summary):* So, remember: qasm3.dumps and qasm3.loads.
 - *Spoken (transition):* Keep this in mind as we move on to Histograms of Counts.
@@ -4775,7 +4807,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 8 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's work through it together. The ideal counts contain no such outcomes. So those bars are errors, and the side-by-side view shows the gap at a glance.
 - *Answer shown:* Ideal Bell counts have no 01 or 10 · Those bars are errors · The side-by-side view shows the gap at a glance
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If your answer was different, look for the step where it changed.
 - *Spoken (summary):* The takeaway: Histograms are the standard view.
 - *Spoken (transition):* Our next topic: State Visualisations.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -4786,7 +4818,8 @@ Placement: after seg_01_s1 (title), before the class objectives.
 
 - *Spoken:* Say it in your own words before the reveal. Why can't we draw a Bloch sphere straight from a hardware run?
 - *Card:* Why not plot a Bloch sphere from a hardware run?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Pause the video if you need more time.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Let's check. Counts give only Z-basis statistics. The full state would need tomography. So these plots are debugging tools for the design stage.
 - *Answer shown:* Counts give only Z-basis statistics · The full state needs tomography · So these plots are design-stage tools
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that bloch-sphere plots can be produced from hardware counts directly. That idea is not correct. ✱
@@ -4803,7 +4836,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Here is the reasoning. Reading from the right, qubit zero is one, qubit one is one, and qubit two is zero. So in textbook order, it is ket one one zero.
 - *Answer shown:* Read right to left: q0 = 1, q1 = 1, q2 = 0 · Textbook order: q0 q1 q2 · So the textbook ket is |110⟩
-- *Spoken:* If that matches your answer, great.
+- *Spoken:* If you chose something else, compare your reasoning with these steps.
 - *Spoken (summary):* The key point: Qubit 0 is the rightmost character.
 - *Spoken (transition):* Next up: Honest Reporting.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -4848,7 +4881,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 0.65 s)
 - *Spoken (reveal):* Let's check. Reading from the right, qubit zero is zero, and qubits one and two are one. So the textbook ket is zero one one.
 - *Answer shown:* q0 = 0, q1 = 1, q2 = 1 · Textbook ket: |011⟩
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If you reached this answer, well done.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
 
 3. **Application (Pause and solve, take-home):** Practise: export your Bell circuit with qasm3.dumps and read every line  
@@ -4890,7 +4923,8 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 
 - *Spoken:* Try to put this in your own words. Why share the Bell pair before the state even exists?
 - *Card:* Why distribute entanglement in advance?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Pause the video if you need more time.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Let's see. Distributing entanglement is the slow part. Done early, teleportation is quick when it is finally needed. That is exactly the service quantum networks aim to provide.
 - *Answer shown:* Sharing entanglement is the slow part · Done early, teleportation is quick when needed · Quantum networks aim to provide this as a service
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that teleportation sends the qubit itself, or sends matter. That idea is not correct. ✱
@@ -4907,7 +4941,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's work through it together. That would leave two copies of an unknown state. No-cloning forbids that. Teleportation moves the state, and never duplicates it.
 - *Answer shown:* That would mean two copies of an unknown state · No-cloning forbids it · Teleportation moves the state; it never duplicates it
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If your answer was different, look for the step where it changed.
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that teleportation copies the state. That idea is not correct. ✱
 - *Spoken (summary):* The takeaway: Alice's measurement collapses her qubits; the Bell pair is consumed.
 - *Spoken (transition):* Our next topic: No Faster than Light.
@@ -4948,7 +4982,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's see. Teleportation still works. Only Bob's correction table changes. Any Bell pair is a valid resource.
 - *Answer shown:* Teleportation still works · Only Bob's correction table changes · Any Bell pair is a valid resource
-- *Spoken:* If you reached this answer, well done.
+- *Spoken:* If that matches your answer, great.
 - *Spoken (summary):* So, remember: Can be prepared in advance.
 - *Spoken (transition):* Keep this in mind as we move on to Step 2: Alice's Rotation.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -4962,7 +4996,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 8 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's work through it together. In these two gates. They combine psi with Alice's half of the pair. Everything after them is just measurement and correction.
 - *Answer shown:* In these two gates · They combine |ψ⟩ with the shared entanglement · Everything after is measurement and correction
-- *Spoken:* If your answer was different, look for the step where it changed.
+- *Spoken:* If you chose a different answer, let's trace that step together.
 - *Spoken (summary):* The takeaway: Reverse of Bell creation, so it acts as a Bell measurement.
 - *Spoken (transition):* Our next topic: Step 3: Measure and Send.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -5002,7 +5036,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's see. Teleport many random input states. Compare Bob's final state with each input. The fidelity should be one on a simulator, and somewhat lower on hardware.
 - *Answer shown:* Teleport many random input states · Compare Bob's state with the input · Fidelity: 1 on a simulator, lower on hardware
-- *Spoken:* If that matches your answer, great.
+- *Spoken:* If you got that, nicely done.
 - *Summary on screen:* Before correction Bob holds |ψ⟩ altered by X and/or Z; the correction undoes it (spoken form still to be written)
 - *Spoken (transition):* Keep this in mind as we move on to Teleportation in the Real World.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -5033,7 +5067,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 10 s** (today: 0.65 s)
 - *Spoken (reveal):* Let's check. Since m one is one, he applies X. And since m zero is one, he then applies Z.
 - *Answer shown:* m1 = 1 → X · m0 = 1 → then Z
-- *Spoken:* If your answer was different, look for the step where it changed.
+- *Spoken:* If that matches your answer, great.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
 
 3. **Application (Pause and solve, take-home):** Practise: teleport |1⟩ in Qiskit and check all four outcomes  
@@ -5101,7 +5135,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's check. A is qubit zero and B is qubit one. Qiskit prints qubit zero on the right. So the printed string is one zero, so read carefully.
 - *Answer shown:* A is qubit 0, B is qubit 1 · Qiskit prints qubit 0 on the right · Printed string: '10'
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If you reached this answer, well done.
 - *Spoken (summary):* Keep this in mind: Encode, send, decode, measure.
 - *Spoken (transition):* Next: Why Entanglement Is Essential.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -5126,7 +5160,8 @@ Placement: after seg_01_s1 (title), before the class objectives.
 
 - *Spoken:* Say it in your own words before the reveal. Why not simply send a photon all the way from A to C?
 - *Card:* Why not just send a photon from A to C?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Pause the video if you need more time.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Let's see. Photons are lost in long fibres. And quantum signals cannot be amplified like classical ones. Swapping builds a long link from short ones instead.
 - *Answer shown:* Photons are lost in long fibres · Quantum signals cannot be amplified · Swapping builds long links from short ones
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that quantum signals can be amplified like classical ones. That idea is not correct. ✱
@@ -5143,7 +5178,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's work through it together. Its qubits must wait without decohering. That requires storing entanglement. That is why quantum memories are needed.
 - *Answer shown:* One pair may be ready before the other · Its qubits must wait without decohering · That is why quantum memories are needed
-- *Spoken:* If you reached this answer, well done.
+- *Spoken:* If you chose something else, compare your reasoning with these steps.
 - *Spoken (summary):* The takeaway: Two independent sources; one qubit of each to the middle.
 - *Spoken (transition):* Our next topic: The Middle Station.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -5170,7 +5205,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Here is the reasoning. A and C are still entangled. But they hold an unknown one of the four Bell states. So any protocol expecting phi plus would fail.
 - *Answer shown:* A and C are still entangled · But in an unknown one of four Bell states · Protocols needing Φ⁺ would fail
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If you chose a different answer, let's trace that step together.
 - *Spoken (summary):* The key point: A and C in one of four Bell states; a Pauli fix makes Φ⁺.
 - *Spoken (transition):* Next up: Chaining for Long Distances.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -5184,7 +5219,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's see. Four segments meet at three internal nodes. Each node performs one swap. So three swaps produce the end-to-end pair.
 - *Answer shown:* 4 segments have 3 internal nodes · One swap at each internal node · 3 swaps join the end-to-end pair
-- *Spoken:* If you chose something else, compare your reasoning with these steps.
+- *Spoken:* If you reached this answer, well done.
 - *Spoken (summary):* So, remember: Needs quantum memories and purification.
 - *Spoken (transition):* Time to review what we covered.
 - *Verification:* re-derived by hand by the reviewer from the stated data (2026-12-23).
@@ -5202,7 +5237,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 10 s** (today: 0.65 s)
 - *Spoken (reveal):* Let's work through it together. She applies Z. That gives phi minus, zero zero minus one one, over root two.
 - *Answer shown:* Gate: Z · (|00⟩ − |11⟩)/√2 = |Φ⁻⟩
-- *Spoken:* If that matches your answer, great.
+- *Spoken:* If your answer was different, look for the step where it changed.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
 
 3. **Application (Pause and solve, take-home):** Practise: send all four messages with superdense coding in Qiskit  
@@ -5242,7 +5277,8 @@ Placement: after seg_01_s1 (title), before the class objectives.
 
 - *Spoken:* Explain this to yourself first. Why not just test ket zero and ket one?
 - *Card:* Why not just test |0⟩ and |1⟩?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Take your time, and pause the video if you need to.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Here is the reasoning. They are convenient special cases. A wrong Z correction, for example, would pass them both unnoticed. Random states prove the protocol works for every input.
 - *Answer shown:* They are special cases · A buggy phase correction can pass them · Random states test every input
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that testing teleportation with |0⟩ and |1⟩ is enough. That idea is not correct. ✱
@@ -5259,7 +5295,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's see. The fraction of zeros is zero point eight seven. Average this over many random states for a fair result.
 - *Answer shown:* Fraction of zeros: 870 / 1000 · Fidelity ≈ 0.87 · Average over many random states
-- *Spoken:* If that matches your answer, great.
+- *Spoken:* If you got that, nicely done.
 - *Spoken (summary):* So, remember: Simulator: always 0, fidelity 1.
 - *Spoken (transition):* Keep this in mind as we move on to The Deferred-Measurement Version.
 - *Verification:* re-derived by hand by the reviewer from the stated data (2026-12-23).
@@ -5273,7 +5309,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's work through it together. Ideally, both give identical results. But the deferred version adds extra two-qubit gates. So it may score slightly lower.
 - *Answer shown:* Ideal results are identical · Deferred adds two-qubit gates · So it may score slightly lower
-- *Spoken:* If you reached this answer, well done.
+- *Spoken:* If you chose something else, compare your reasoning with these steps.
 - *Spoken (summary):* The takeaway: Same ideal results, more two-qubit gates.
 - *Spoken (transition):* Our next topic: Testing Superdense Coding.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -5287,7 +5323,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's check. The errors are systematic, not random. One one differs from one zero only in the B bit. So suspect a readout or gate error on that qubit.
 - *Answer shown:* Not random: a systematic pattern · 11 differs from 10 in Bob's B bit · Suspect readout or gate error on that qubit
-- *Spoken:* If your answer was different, look for the step where it changed.
+- *Spoken:* If that matches your answer, great.
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that an overall success rate tells the whole story. That idea is not correct. ✱
 - *Spoken (summary):* Keep this in mind: Send all four messages many times.
 - *Spoken (transition):* Next: Analysing Hardware Results.
@@ -5302,7 +5338,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Here is the reasoning. Teleportation uses three qubits and more two-qubit gates. Superdense coding uses only two qubits and fewer gates. So expect teleportation to lose more.
 - *Answer shown:* Teleportation: three qubits, more gates · Superdense: two qubits, fewer gates · Expect teleportation to lose more
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If you chose a different answer, let's trace that step together.
 - *Spoken (summary):* The key point: Relate differences to CNOT and readout errors.
 - *Spoken (transition):* Now let's pull the whole class together.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -5320,7 +5356,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 10 s** (today: 0.0 s)
 - *Spoken (reveal):* Let's see. Average them. That gives about ninety-five point seven five percent.
 - *Answer shown:* (97 + 96 + 95 + 95) / 4 · ≈ 95.75%
-- *Spoken:* If you chose something else, compare your reasoning with these steps.
+- *Spoken:* If you reached this answer, well done.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. no spoken question in the video (question and hint were voiced as one cue ('...success rate? Average them.'): same splitSentences merge); question rewritten from the lesson's own sentence
 
 3. **Application (Pause and solve, take-home):** Practise: run the random-state teleportation test for 10 states  
@@ -5362,7 +5398,8 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 
 - *Spoken:* Try to put this in your own words. Why are we not allowed to peek inside the oracle?
 - *Card:* Why forbid peeking inside the oracle?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Take your time, and pause the video if you need to.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Let's work through it together. Peeking could reveal the answer directly. Then no algorithm would be needed at all. The strict rules keep the comparison fair.
 - *Answer shown:* Peeking could reveal the answer directly · Then no algorithm would be needed · Strict rules keep the comparison fair
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that an oracle reveals its internal formula. That idea is not correct. ✱
@@ -5392,7 +5429,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Here is the reasoning. Every amplitude still has size one half. So every outcome still has probability one quarter. Without interference, the mark is invisible.
 - *Answer shown:* Every amplitude still has size 1/2 · Each outcome still has probability 1/4 · The mark is invisible without interference
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If you chose a different answer, let's trace that step together.
 - *Summary on screen:* CZ marks x = 11 (spoken form still to be written)
 - *Spoken (transition):* Next up: From Bit Oracle to Phase Oracle.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -5403,7 +5440,8 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 
 - *Spoken:* Try to put this in your own words. Why is this conversion so useful?
 - *Card:* Why is this trick so useful?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Pause the video if you need more time.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Let's see. Oracles are naturally built from reversible logic, as bit oracles. But most algorithms want phase oracles. A single output qubit in ket minus converts one into the other, with no redesign.
 - *Answer shown:* Oracles are usually built as bit oracles · Algorithms usually want phase oracles · One |−⟩ converts with no redesign
 - *Spoken (transition):* Keep this in mind as we move on to Deutsch's Problem.
@@ -5418,7 +5456,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's work through it together. Suppose we learn f of zero equals zero. Then f could be the constant f one, or the balanced f three. So we must also query f of one, two queries in total.
 - *Answer shown:* Suppose f(0) = 0 · f could be f₁ (constant) or f₃ (balanced) · We must also query f(1): two queries
-- *Spoken:* If that matches your answer, great.
+- *Spoken:* If your answer was different, look for the step where it changed.
 - *Spoken (summary):* The takeaway: Four one-bit functions: two constant, two balanced.
 - *Spoken (transition):* Our next topic: Preparing the Input.
 - *Verification:* re-derived by hand by the reviewer from the stated data (2026-12-23).
@@ -5432,7 +5470,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's check. The Hadamard would give ket plus, not ket minus. Flipping ket plus changes nothing, so no sign appears. Without kickback, there is no answer.
 - *Answer shown:* H|0⟩ = |+⟩, not |−⟩ · X|+⟩ = |+⟩: no sign appears · No kickback, so no answer
-- *Spoken:* If you reached this answer, well done.
+- *Spoken:* If you got that, nicely done.
 - *Spoken (transition):* Next: One Oracle Call.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
 
@@ -5458,7 +5496,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's see. F is constant, so the first qubit ends in ket plus. The final Hadamard gives zero, every time.
 - *Answer shown:* f is constant · First qubit ends in ±|+⟩ · Final H gives 0 every time
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If that matches your answer, great.
 - *Spoken (summary):* So, remember: Deterministic, one query.
 - *Spoken (transition):* Keep this in mind as we move on to Why This Tiny Algorithm Matters.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -5490,7 +5528,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - **Hold 15 s** (today: 0.65 s)
 - *Spoken (reveal):* Let's check. The two values are equal, so f is constant. The output is zero.
 - *Answer shown:* f(0) = f(1): constant · Output 0
-- *Spoken:* If that matches your answer, great.
+- *Spoken:* If you reached this answer, well done.
 - *Verification:* re-derived by hand by the reviewer from the stated data (2026-12-23).
 
 3. **Application (Pause and solve, take-home):** Practise: run Deutsch's algorithm for all four oracles in Qiskit  
@@ -5519,7 +5557,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's see. It outputs one only for one one. That is one input out of four, not half. So it is neither constant nor balanced, and breaks the promise.
 - *Answer shown:* f = 1 only for x = 11 · That is 1 of 4 inputs, not half · Neither constant nor balanced: breaks the promise
-- *Spoken:* If you chose something else, compare your reasoning with these steps.
+- *Spoken:* If you reached this answer, well done.
 - *Summary on screen:* n = 2 examples: f = 0 and f = x₀ (spoken form still to be written)
 - *Spoken (transition):* Keep this in mind as we move on to The Deutsch–Jozsa Circuit.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -5533,7 +5571,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's work through it together. Because f is balanced, zero zero zero cannot appear. In fact we measure qubit zero as one and the others as zero, every time.
 - *Answer shown:* f = x₀ is balanced · So 000 cannot appear · We measure 100 (q0 = 1) every time
-- *Spoken:* If that matches your answer, great.
+- *Spoken:* If your answer was different, look for the step where it changed.
 - *Summary on screen:* H on n inputs and ancilla |1⟩, one oracle call, H again, measure (spoken form still to be written)
 - *Spoken (transition):* Our next topic: Why All Zeros Means Constant.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -5574,7 +5612,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's see. Each query returns a single bit. And s has n unknown bits. So any classical method needs at least n queries.
 - *Answer shown:* Each answer is a single bit · s has n unknown bits · So at least n classical queries
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If that matches your answer, great.
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that bernstein–Vazirani needs one query per bit of s. That idea is not correct. ✱
 - *Summary on screen:* f(x) = s·x mod 2 (spoken form still to be written)
 - *Spoken (transition):* Keep this in mind as we move on to Building the Oracle.
@@ -5602,7 +5640,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's check. The register holds the Hadamard transform of ket s. Hadamards are their own inverse. So the register turns back into ket s itself.
 - *Answer shown:* The register holds H⊗ⁿ|s⟩ · H⊗ⁿ is its own inverse · So the register becomes |s⟩
-- *Spoken:* If that matches your answer, great.
+- *Spoken:* If you reached this answer, well done.
 - *Summary on screen:* After the oracle: Σₓ (−1)^(s·x)|x⟩ / √2ⁿ = H⊗ⁿ|s⟩ (spoken form still to be written)
 - *Spoken (transition):* Next: Reading s in One Shot.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -5647,7 +5685,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 10 s** (today: 0.65 s)
 - *Spoken (reveal):* Let's work through it together. A constant function would give all zeros with certainty. So f must be balanced.
 - *Answer shown:* 010 is not all zeros · So f is balanced
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If you chose something else, compare your reasoning with these steps.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. multiple choice: both options are the ones named in the question itself
 
 3. **Application (Pause and solve, take-home):** Practise: run Bernstein–Vazirani for s = 110101  
@@ -5702,7 +5740,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's work through it together. Compute y dot s: zero times one, plus one times one, plus zero times zero. That is one, not zero. So zero one zero never appears.
 - *Answer shown:* y·s = 0·1 ⊕ 1·1 ⊕ 0·0 · = 1, not 0 · So 010 never appears
-- *Spoken:* If you chose something else, compare your reasoning with these steps.
+- *Spoken:* If you chose a different answer, let's trace that step together.
 - *Summary on screen:* Each run gives a random y with y·s = 0 (spoken form still to be written)
 - *Spoken (transition):* Our next topic: Classical Post-Processing.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -5730,7 +5768,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Here is the reasoning. Two to the sixty over two is two to the thirty. That is about a billion. The quantum algorithm needs only about sixty runs.
 - *Answer shown:* ~2^(n/2) = 2³⁰ · ≈ 1,000,000,000 · Quantum: about 60 runs
-- *Spoken:* If you reached this answer, well done.
+- *Spoken:* If your answer was different, look for the step where it changed.
 - *Summary on screen:* Quantum ~n runs; classical ~2^(n/2) queries (spoken form still to be written)
 - *Spoken (transition):* Next up: The Universal Recipe.
 - *Verification:* re-derived by hand by the reviewer from the stated data (2026-12-23).
@@ -5843,7 +5881,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 10 s** (today: 4.6 s)
 - *Spoken (reveal):* Here is the reasoning. Noise spoils long computations. Low error rates let us trust the results. So the smaller, precise device can be the more useful one.
 - *Answer shown:* Noise spoils long computations · Low error rates let results be trusted · The smaller, precise device can be more useful
-- *Spoken:* If you reached this answer, well done.
+- *Spoken:* If your answer was different, look for the step where it changed.
 - *Spoken (summary):* The key point: Several competing platforms, accessed through the cloud.
 - *Spoken (transition):* Next up: Quantum Communication.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. multiple choice: both options are the ones named in the question itself
@@ -5871,7 +5909,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - **Hold 12 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's work through it together. Sensing does not need large error-corrected machines. Atomic clocks are already commercial products. So sensing is expected to pay off earlier than large-scale computing.
 - *Answer shown:* Sensing works without large error-corrected machines · Atomic clocks are already commercial products · So sensing is expected to pay off earlier
-- *Spoken:* If you got that, nicely done.
+- *Spoken:* If you chose something else, compare your reasoning with these steps.
 - *Spoken (summary):* The takeaway: Sensitivity that harms qubits helps sensors.
 - *Spoken (transition):* Our next topic: The NISQ Era.
 - *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
@@ -5896,7 +5934,8 @@ Placement: after seg_01_s1 (title), before the class objectives.
 
 - *Spoken:* Say it in your own words before the reveal. Why would an employer care whether you know this boundary?
 - *Card:* Why do employers value this boundary?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Take your time, and pause the video if you need to.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Here is the reasoning. Clients hear many bold claims. People who separate genuine opportunities from hype are valuable. That is why every project compares quantum results with strong classical baselines.
 - *Answer shown:* Clients hear many bold claims · Experts separate real opportunities from hype · Always compare with a strong classical baseline
 - *Spoken (summary):* The key point: Ground-state energies and factoring fit; portfolio optimisation uncertain; email does not.
@@ -5909,7 +5948,8 @@ Placement: after seg_01_s1 (title), before the class objectives.
 
 - *Spoken:* Try to put this in your own words. What do these two strong cases share?
 - *Card:* What do the strong cases have in common?
-- **Hold 12 s** (today: 4.6 s)
+- *Spoken:* Pause the video if you need more time.
+- **Hold 12 s** (today: 4.6 s); show 'Pause the video if you need more time'
 - *Spoken (reveal):* Let's see. In both, the problem's structure matches quantum mechanics. For factoring, that structure is periodicity. For chemistry, it is the quantum physics of electrons themselves.
 - *Answer shown:* Problem structure matches quantum mechanics · Factoring: periodicity · Chemistry: the physics of electrons
 - *Spoken (summary):* So, remember: Chemistry simulation and Shor's factoring have exponential-type speedups.

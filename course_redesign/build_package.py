@@ -93,8 +93,18 @@ TAGS = {
     "S9": {"issue": "B4_04 s2: data says shots 100, narration and caption say 1024", "v24": "open", "change": "set shots to 1024 in the scene data (no narration change)"},
     "S10": {"issue": "B5_01 s7/s19: truth tables without column headers", "v24": "open", "change": "header row from the column names already in `explanation`"},
 }
+
+LAYOUT_BA = {  # before (18-12-2026 renders, visual-plan.md) / after (proposal) / source locations affected
+    "G1": ("gold machine artwork visible through a 0.50-0.84 opacity board behind cards and formulas", "solid #081524 surround, opaque #11283D board; artwork only on scene 0 (v24)", ["src/remotion/masterclass/MasterClass.tsx (isChapterOpening, board div)", "src/remotion/brand/quantumBg.ts"]),
+    "G3": ("code in the top 35-55% of a fixed-height card", "card height = lines x lineStep + 70, centred; active line tinted; output panel below only when verified", ["src/remotion/masterclass/stages.tsx CodeCardStage"]),
+    "G4": ("22 px names under matrices, 19 px gate labels, Bloch labels on the equator", "names left of the matrix at equation size, labels >= 32 px, Bloch labels outside with leaders", ["src/remotion/masterclass/stages.tsx (75 literal sizes 18-25 px)", "src/remotion/masterclass/kit.tsx matrix label"]),
+    "G5": ("white page 60-70% blank at 95%, pen over the last note", "page fitted to content (strip for <= 4 lines), pen parked off the ink", ["src/remotion/masterclass/MasterClass.tsx geoOf", "src/remotion/compositions/Notepad.tsx Pen"]),
+    "G6": ("2-4 bars grow once to Born-rule values; subtitle says '100 shots'", "ideal bars + seeded tally filling per sentence, labelled 'simulated shots' (approval D4)", ["src/remotion/masterclass/stages.tsx MeasurementStage", "scene data `shots`"]),
+    "R1": ("all text at once, > 15 characters/s", "lines revealed one per narration sentence", ["the stage component of each listed scene"]),
+}
 STRESS_TXT = {"T1": "longest text (301-character code block)", "T2": "densest layout (438 characters, 23/s)",
-              "T3": "most complex sequence (38 s, 5 cards, rotating axes)", "T4": "densest diagram (12 gates on 4-6 wires)"}
+              "T3": "most complex sequence (38 s, 5 cards, rotating axes)", "T4": "densest diagram (12 gates on 4-6 wires)",
+              "T5": "densest equation scene (most on-screen characters of all mathFormula scenes; computed)"}
 NEEDS_DESIGN = {"open", "partly_addressed", "open_regression_risk"}
 
 
@@ -206,8 +216,83 @@ def contrast_table():
             "source": "src/remotion/masterclass/kit.tsx MC + prompt palette", "rows": rows}
 
 
+V24_FRAMES = [  # observed on v24 stills of B1_04 rendered 2026-12-23 (output/masterclass_review/B1_04_scene*.png), renderer + rollout WIP
+    {"still": "B1_04_scene27_36.png", "finding": "recap Quick check shows the answer [0.6, 0, 0.8, 0] RESULT during the 15 s hold (early reveal)", "severity": "high"},
+    {"still": "B1_04_scene02_52.png", "finding": "warm-up scene gets the hardware background: treated as a chapter opening", "severity": "medium"},
+    {"still": "B1_04_scene10_33.png", "finding": "topic check card hint 'Topic: <section>' repeats the header title", "severity": "low"},
+    {"still": "B1_04_scene08_89.png", "finding": "cards stage about 60% empty (captions only, no glyphs)", "severity": "medium"},
+    {"still": "B1_04_scene10_91.png", "finding": "answer notebook page about 60% blank (G5)", "severity": "medium"},
+    {"still": "B1_04_scene01_51.png", "finding": "bookend presenter is the PRESENTER_CARD_FRAMES woman, not the approved face E1", "severity": "high"},
+    {"still": "B1_04_scene28_38.png / scene29_53.png", "finding": "module revision card and thinking bar '(Ns)' render as designed", "severity": "ok"}]
+
+V23 = {"B2_02", "B3_02", "B4_03", "B4_04", "B6_01", "B6_02", "B6_03", "B8_02", "B9_03", "B12_01", "B12_02", "B12_03"}
+REVEALS = ("Let's work through it together.", "Let's check.", "Here is the reasoning.", "Let's see.")
+
+
+def media_probe():
+    """qa/media-probe.txt: ffprobe of the 38 published MP4s (codec, width, height, fps, audio codec, sample rate, duration)."""
+    out = {}
+    p = os.path.join(OUT, "qa", "media-probe.txt")
+    if os.path.exists(p):
+        for line in open(p, encoding="utf-8"):
+            f = line.split()
+            if len(f) >= 4:
+                v, a = f[1].split(","), f[2].split(",")
+                out[f[0].split("_masterclass")[0]] = {"videoCodec": v[0], "width": int(v[1]), "height": int(v[2]), "fps": v[3],
+                                                     "audioCodec": a[0], "sampleRate": int(a[1]), "durationSeconds": round(float(f[3]), 2)}
+    return out
+
+
+def base_conflicts(cid, rendered):
+    """Scenes where the rollout base (lectures_workspace/notepad_orig) differs from the rendered scene file."""
+    p = f"lectures_workspace/notepad_orig/{cid}_scenes.json"
+    if not os.path.exists(p):
+        return None
+    base = {x["id"]: x for x in scenes_of(p)}
+    out = []
+    for x in rendered:
+        b = base.get(x["id"])
+        if b is None:
+            out.append({"sceneId": x["id"], "fields": ["missing in base"]})
+        elif b != x:
+            out.append({"sceneId": x["id"], "fields": sorted(k for k in set(b) | set(x) if b.get(k) != x.get(k))})
+    return out
+
+
+def revoiced_holds(cid):
+    """Measured thinking holds (s) in the re-voiced audio, per scene id, when scenes, sentence list and cues agree."""
+    sp, cp, tp = f"lectures_workspace/notepad/{cid}_scenes.json", f"tools/voice/ceo/{cid}_sentences.json", f"tools/voice/woman/{cid}_woman.cues.json"
+    op = f"tools/voice/woman_orig/{cid}_woman.cues.json"
+    if not all(os.path.exists(x) for x in (sp, cp, tp, op)):
+        return {}
+    cues, sents, orig = load(tp), load(cp), load(op)
+    if len(cues) == len(orig) and abs(cues[-1]["end"] - orig[-1]["end"]) < 0.5:
+        return {}  # not re-voiced
+    if len(cues) != len(sents) or any(c["text"].strip() != t["text"].strip() for c, t in zip(cues, sents)):
+        return {}
+    sc = scenes_of(sp)
+    out = {}
+    for k, (c, t) in enumerate(zip(cues, sents)):
+        if (t.get("pause") or 0) > 2 and k + 1 < len(cues):
+            sid = sc[c["scene"]]["id"] if c["scene"] < len(sc) else None
+            out.setdefault(sid, round(cues[k + 1]["start"] - c["end"], 2))
+    return out
+
+
+def split_reveal(text):
+    for r in REVEALS:
+        if text and text.startswith(r):
+            return r, text[len(r):].strip()
+    return None, text
+
+
 def main():
     stats = Counter()
+    probe = media_probe()
+    # T5: densest equation scene (most on-screen characters among mathFormula layouts)
+    dense = max(((cid, sc["n"], sc["onscreen_chars"]) for cid, L in VIS.items() for sc in L["scenes"] if "mathFormula" in (sc["layout"] or "")), key=lambda x: x[2])
+    STRESS[(dense[0], dense[1])] = "T5"
+    STRESS_TXT["T5"] = f"densest equation scene: {dense[0]} s{dense[1]}, {dense[2]} on-screen characters (max of all mathFormula scenes)"
     qa_by_scene = defaultdict(list)
     if QA:
         for f in QA["findings"]:
@@ -226,12 +311,28 @@ def main():
                               "voice": "Edge TTS en-US-JennyNeural (scripts/edge_voice.ts) -> tools/voice/woman/<class>_woman.wav + .cues.json",
                               "presenter": "MuseTalk 1.5 lip-sync, face E1 (tools/lipsync/), composed by ffmpeg overlay in scripts/render_masterclass.ts",
                               "composition": "MasterClass (src/remotion/masterclass/MasterClass.tsx, stages.tsx, kit.tsx); render: scripts/render_masterclass.ts"},
-                "counts": {}, "modules": [], "outOfScope": ["course_content/I1/I1_01 (Intermediate)", "assets/: stray voice files B2_03, A2_01, P1_*, P2_02, B1_0x_ceo (no B2_03 lesson in curriculum.json)"]}
-    topics_out, scenes_out, inter_out, csv_rows = [], [], [], []
+                "counts": {}, "modules": [], "outOfScope": ["course_content/I1/I1_01 (Intermediate)", "assets/: stray voice files B2_03, A2_01, P1_*, P2_02, B1_0x_ceo (no B2_03 lesson in curriculum.json)"],
+                "versionIssues": {
+                    "missing": [],
+                    "duplicates": ["output/Quantum_Beginner_38_Videos_18-12-2026/ and archive/…/PENDRIVE_38_QUANTUM/ (same 38 MP4s; the archive also holds the only SRT/VTT captions) [log, visual-plan.md 2.3]",
+                                   "…_output_logs/before_v23/: 8 superseded pre-correction renders",
+                                   "_render_v22/ and _render_v23/ render trees (v23 = v22 + fixes); _render_v16/v20/v21/v24 older or snapshot trees",
+                                   "course data in three layers: course_content/ (+ .zip), lectures_workspace/notepad/, _render_v2x/lectures_workspace/notepad/"],
+                    "extra": ["course_content/I1/I1_01", "assets/ voice files for B2_03 (no such lesson), A2_01, P1_*, P2_02"],
+                    "conflicting": []},
+                "inaccessible": ["Course-redesign.md: not found in the repository, Downloads, Desktop or Documents",
+                                 "Lesson-checklist.csv: not found in the same places",
+                                 "the uploaded representative first-of-module videos: not in this workspace (all 38 rendered videos were used instead)",
+                                 "Qiskit and NumPy: not installed, so 21 code cards could not be executed",
+                                 "rendered v24 videos: none exist (8 v24 stills of B1_04 were rendered for this audit)"]}
+    lesson_bounds = []
+    topics_out, scenes_out, inter_out, csv_rows, cue_sheets, class_rows = [], [], [], [], [], []
     narration_md = ["# Narration scripts: interactions for B1-B12", "",
                     f"_{GEN}._ Only the interaction parts are scripted here; all other narration is the rendered lesson's own. "
                     "`[CARD]` = question card appears, `[HOLD n s]` = silent thinking time after the question, `[REVEAL]` = answer layout. "
-                    "Lines marked ✱ need editorial approval; lines marked ✎ need a writer before recording.", ""]
+                    "Lines marked ✱ need editorial approval; lines marked ✎ need a writer before recording. "
+                    "[P] = proposed new wording; [O] = original lesson sentence as rendered (only a 'Pause:' opener removed). "
+                    "Hold values are planned intervals; measured audio lengths are in 06 (`timing`) and 09 (`interactionCueSheets`).", ""]
 
     for m in INV["modules"]:
         mod = {"moduleId": m["moduleId"], "title": m["title"], "classes": []}
@@ -243,6 +344,8 @@ def main():
             scene_topic = {sid: sg["segmentId"] for sg in c["segments"] for sid in sg["sceneIds"]}
             seg_by_id = {sg["segmentId"]: sg for sg in c["segments"]}
             qa_cls = (QA or {}).get("classes", {}).get(cid, {})
+            conflicts = base_conflicts(cid, ren)
+            rv_holds = revoiced_holds(cid)
             topics = [sg for sg in c["segments"] if sg["role"] == "instructional_topic"]
             mod["classes"].append({
                 "classId": cid, "title": c["title"], "renderVersion": c["renderVersion"], "video": c["video"], "videoSeconds": c["durationSeconds"],
@@ -250,7 +353,14 @@ def main():
                 "segments": len(c["segments"]), "instructionalTopics": len(topics),
                 "handWrittenScenePlan": os.path.exists(f"scripts/masterclass/{cid}.ts"),
                 "rollout": {k: qa_cls.get(k) for k in ("applied", "scenesNow", "warmupInserted", "revisionInserted", "revoiced", "voiceSecondsOriginal", "voiceSecondsNow")},
-                "estimatedSecondsAfterInteractions": round(rt[cid]["currentSeconds"] + rt[cid]["addedSeconds"], 1)})
+                "estimatedSecondsAfterInteractions": round(rt[cid]["currentSeconds"] + rt[cid]["addedSeconds"], 1),
+                "media": probe.get(cid, "unknown: not probed"),
+                "versions": {"renderedFrom": c["sceneFile"],
+                             "conflictsWithRolloutBase": conflicts if conflicts is not None else "unknown: no rollout base"}})
+            if conflicts:
+                manifest["versionIssues"]["conflicting"].append({"classId": cid, "scenes": conflicts})
+            lesson_bounds.append({"classId": cid, "segments": [{"segmentId": sg["segmentId"], "role": sg["role"], "title": sg["title"],
+                                                               "videoWindow": sg.get("videoWindow"), "sceneIds": sg.get("sceneIds")} for sg in c["segments"]]})
             stats["classes"] += 1
 
             # scenes
@@ -282,6 +392,7 @@ def main():
                     "issues": [{"tag": t, "issue": TAGS[t]["issue"], "v24Status": TAGS[t]["v24"]} for t in fl],
                     "stressTest": {"tag": stress, "what": STRESS_TXT[stress]} if stress else None,
                     "proposedChanges": [TAGS[t]["change"] for t in open_tags],
+                    "beforeAfter": [{"tag": t, "before": LAYOUT_BA[t][0], "after": LAYOUT_BA[t][1], "sourceLocations": LAYOUT_BA[t][2]} for t in fl if t in LAYOUT_BA],
                     "renderChecks": [TAGS[t]["change"] for t in verify_tags],
                     "instructorLayout": il, "instructorLayoutNote": il_note, "animationTemplate": ak,
                     "codeVerification": {k: code.get(k) for k in ("status", "missing", "undefined", "stdout")} if code else None,
@@ -299,7 +410,11 @@ def main():
                 narration_md += [f"**Opening recall** (after the title; reuses {rec['reusesQuestion']})", "",
                                  f"> {rec['instructorNarration']}", f"> `[CARD]` {rec['onScreenQuestion']}  `[HOLD {rec['thinkingSeconds']} s]`",
                                  f"> `[REVEAL]` {rec['explanationNarration']}", f"> {rec['transitionNarration']}", ""]
-                inter_out.append({"kind": "opening_recall", "classId": cid, **rec})
+                inter_out.append({"kind": "opening_recall", "interactionId": rec["id"], "classId": cid, **rec,
+                                  "wordingProvenance": "all proposed (reuses the question of " + str(rec["reusesQuestion"]) + ")",
+                                  "timing": {"plannedHoldSeconds": rec["thinkingSeconds"], "measuredHoldOriginalSeconds": None, "measuredHoldRevoicedSeconds": "unknown"},
+                                  "implementationStatus": {"state": "applied_to_scene_files" if qa_cls.get("warmupInserted") else "planned"},
+                                  "renderStatus": "not rendered (no v24 video exists)"})
                 csv_rows.append({"module": m["moduleId"], "class": cid, "item_id": rec["id"], "topic_title": "(opening recall)", "role": "opening_recall",
                                  "existing_interaction": "none", "interaction_status": "new_proposed", "question_type": rec["type"],
                                  "thinking_seconds": rec["thinkingSeconds"], "review_status": rec["reviewStatus"],
@@ -321,8 +436,10 @@ def main():
                     "writer: misconception line" if q.get("misconceptionFeedback") else None,
                     *[f"writer: {x.split(':')[0]}" for x in q["verification"]["stillNeeds"]],
                     "keep referenced figure visible during the hold" if q.get("refersToVisual") else None] if x]
+                rv_phrase, rv_rest = split_reveal(q["explanationNarration"])
+                unresolved = [f["detail"] for f in qa_f if f["severity"] == "high"] + needs
                 entry = {
-                    "moduleId": m["moduleId"], "classId": cid, "topicId": q["topicId"], "topicTitle": q["topicTitle"], "role": q["role"],
+                    "interactionId": q["id"], "moduleId": m["moduleId"], "classId": cid, "topicId": q["topicId"], "topicTitle": q["topicTitle"], "role": q["role"],
                     "sourceReference": {**q["source"], "segmentFile": sg.get("sourceSegmentFile"), "videoWindow": sg.get("videoWindow")},
                     "learningObjective": q["learningObjective"], "keyPoints": sg.get("keyPoints"),
                     "existingVisualProblems": [{"tag": t, "issue": TAGS[t]["issue"], "v24Status": TAGS[t]["v24"]} for t in fl],
@@ -331,7 +448,20 @@ def main():
                     "instructorPresentation": {"explanation": "presenter inset 136 px (v24); board carries the content",
                                                "question": "question_primary_presenter_inset", "answer": "presenter inset; answer layout on the board",
                                                "summary": "summary line on the answer layout"},
+                    "insertionPoint": q.get("insertionPoint"),
+                    "instructorPosition": {"invitationAndQuestion": "inset 136 px bottom-left; question card is the primary element", "thinkingTime": "inset; card + thinking bar",
+                                           "reveal": "inset; answer layout on the board", "takeawayAndTransition": "inset"},
                     "existingInteractionStatus": q["existingInteraction"]["status"], "existingInteraction": q["existingInteraction"],
+                    "spokenInvitation": q.get("spokenInvitation"), "spokenQuestion": q.get("spokenQuestion"),
+                    "wordingProvenance": {"spokenInvitation": "proposed", "spokenQuestion": "proposed (needs approval)" if q["reviewStatus"] == "answer_verified__new_wording_needs_approval" else "original lesson sentence ('Pause:' opener removed)",
+                                          "thinkingPrompt": "proposed" if q["thinkingPrompt"] else None, "revealPhrase": "proposed" if rv_phrase else None,
+                                          "explanation": "original lesson sentences", "conditionalFeedback": "proposed" if q["conditionalFeedback"] else None,
+                                          "misconceptionFeedback": "proposed from plan.json misconceptions (writer review)" if q["misconceptionFeedback"] else None,
+                                          "summary": "proposed from plan.json keyPoints" if q["summaryNarration"] else None, "transition": "proposed" if q["transitionNarration"] else None},
+                    "modelAnswer": q.get("modelAnswer"), "soundAnswerCriteria": q.get("soundAnswerCriteria"),
+                    "takeaway": q["summaryOnScreen"],
+                    "timing": {"plannedHoldSeconds": q["thinkingSeconds"], "measuredHoldOriginalSeconds": q["existingInteraction"]["measuredThinkingSeconds"],
+                               "measuredHoldRevoicedSeconds": rv_holds.get(q["source"]["sceneId"], "unknown: class not re-voiced or files disagree")},
                     "questionType": q["interactionType"], "instructorQuestionNarration": q["instructorQuestionNarration"],
                     "thinkingPrompt": q["thinkingPrompt"], "onScreenQuestion": q["onScreenQuestion"], "answerOptions": q["options"],
                     "correctOption": q.get("correctOption"), "thinkingSeconds": q["thinkingSeconds"], "invitePause": q["invitePause"],
@@ -340,8 +470,23 @@ def main():
                     "answerVisualization": q["visualInstructions"], "summaryNarration": q["summaryNarration"], "summaryOnScreen": q["summaryOnScreen"],
                     "transitionNarration": q["transitionNarration"], "refersToVisual": q.get("refersToVisual"),
                     "validationEvidence": q["verification"], "reviewStatus": q["reviewStatus"], "stillNeeds": needs,
-                    "implementationStatus": {"state": impl, "rendered": False, "rolloutFindings": [{k: f[k] for k in ("kind", "severity", "detail")} for f in qa_f]},
+                    "unresolvedIssues": unresolved,
+                    "validationStatus": "answer verified; wording pending approval" if q["reviewStatus"] == "answer_verified__new_wording_needs_approval" else "answer verified",
+                    "implementationStatus": {"state": impl, "rolloutFindings": [{k: f[k] for k in ("kind", "severity", "detail")} for f in qa_f]},
+                    "renderStatus": "not rendered (no v24 video exists)",
                 }
+                cue_sheets.append({"interactionId": q["id"], "classId": cid, "sceneId": q["source"]["sceneId"], "cues": [
+                    {"step": "invitation", "text": q.get("spokenInvitation"), "wording": "proposed"},
+                    {"step": "question", "text": q.get("spokenQuestion"), "card": q["onScreenQuestion"], "options": q["options"]},
+                    *([{"step": "thinking prompt", "text": q["thinkingPrompt"], "wording": "proposed"}] if q["thinkingPrompt"] else []),
+                    {"step": "hold", "plannedSeconds": q["thinkingSeconds"], "measuredOriginalSeconds": q["existingInteraction"]["measuredThinkingSeconds"],
+                     "measuredRevoicedSeconds": rv_holds.get(q["source"]["sceneId"]), "visual": "card + thinking bar; answer hidden"},
+                    {"step": "reveal", "text": rv_phrase, "wording": "proposed", "visual": "answer layout replaces the card"},
+                    {"step": "explanation", "sentences": len([x for x in re.split(r"(?<=[.!?])\s+", rv_rest or "") if x]), "visual": "one answer step per sentence", "wording": "original"},
+                    *([{"step": "feedback", "text": q["conditionalFeedback"], "wording": "proposed"}] if q["conditionalFeedback"] else []),
+                    *([{"step": "misconception", "text": q["misconceptionFeedback"]["narration"], "wording": "proposed (writer review)"}] if q["misconceptionFeedback"] else []),
+                    *([{"step": "takeaway", "text": q["summaryNarration"], "card": q["summaryOnScreen"], "wording": "proposed"}] if q["summaryNarration"] else []),
+                    *([{"step": "transition", "text": q["transitionNarration"], "wording": "proposed"}] if q["transitionNarration"] else [])]})
                 inter_out.append({"kind": "topic_interaction" if kind == "topic" else "end_of_class_challenge", **entry})
                 if kind == "topic":
                     topics_out.append({k: entry[k] for k in ("moduleId", "classId", "topicId", "topicTitle", "sourceReference", "learningObjective", "keyPoints")}
@@ -363,22 +508,26 @@ def main():
                 # narration script
                 star = "✱ " if q["reviewStatus"] == "answer_verified__new_wording_needs_approval" else ""
                 title = "End-of-class challenge" if kind == "end" else f"{seg_id} · {q['topicTitle']}"
-                lines = [f"**{title}** — {q['interactionType']}, hold {q['thinkingSeconds']} s", "",
-                         f"> {star}{q['instructorQuestionNarration'] or '(no spoken question in the video: ✎ writer)'}",
+                lines = [f"**{title}** — {q['interactionType']}, hold {q['thinkingSeconds']} s · id `{q['id']}`", "",
+                         f"> [P] {q.get('spokenInvitation')}",
+                         f"> {'✱[P]' if star else '[O]'} {q.get('spokenQuestion') or '(no spoken question in the video: ✎ writer)'}",
                          f"> `[CARD]` {q['onScreenQuestion']}" + (f"  · options: {' / '.join(q['options'])}" if q["options"] else "") + f"  `[HOLD {q['thinkingSeconds']} s]`"]
                 if q["thinkingPrompt"]:
-                    lines.append(f"> {q['thinkingPrompt']}")
-                lines.append(f"> `[REVEAL]` {q['explanationNarration']}")
+                    lines.append(f"> [P] {q['thinkingPrompt']}")
+                rp, rr = split_reveal(q["explanationNarration"])
+                lines.append(f"> `[REVEAL]` [P] {rp or ''} [O] {rr}")
+                if q["modelAnswer"]:
+                    lines.append(f"> _model answer: the lesson's own sentences above; a sound answer {'; '.join(q['soundAnswerCriteria'] or [])}_")
                 if q["conditionalFeedback"]:
-                    lines.append(f"> {q['conditionalFeedback']}")
+                    lines.append(f"> [P] {q['conditionalFeedback']}")
                 if q["misconceptionFeedback"]:
-                    lines.append(f"> ✎ {q['misconceptionFeedback']['narration']}")
+                    lines.append(f"> ✎[P] {q['misconceptionFeedback']['narration']}")
                 if q["summaryNarration"]:
-                    lines.append(f"> {q['summaryNarration']}")
+                    lines.append(f"> [P] {q['summaryNarration']}")
                 elif q["summaryOnScreen"] and kind == "topic":
                     lines.append(f"> ✎ (summary needs a spoken form; on screen: {q['summaryOnScreen']})")
                 if q["transitionNarration"]:
-                    lines.append(f"> {q['transitionNarration']}")
+                    lines.append(f"> [P] {q['transitionNarration']}")
                 elif kind == "topic" and any("transition" in x for x in q["verification"]["stillNeeds"]):
                     lines.append("> ✎ (transition needs a spoken form of the next title)")
                 narration_md += lines + [""]
@@ -387,7 +536,7 @@ def main():
                 narration_md += [f"**Module revision {rv['moduleId']}** — hold {rv['thinkingSeconds']} s, pause invited", "", f"> {rv['instructorNarration']}"]
                 narration_md += [f"> `[CARD]` {i + 1}. {it['onScreenQuestion']}" for i, it in enumerate(rv["items"])]
                 narration_md += [f"> `[REVEAL]` Question {i + 1}. {it['spokenAnswer']}  _(on screen: {it['correctAnswer']})_" for i, it in enumerate(rv["items"])] + [""]
-                inter_out.append({"kind": "module_revision", "classId": cid, **rv})
+                inter_out.append({"kind": "module_revision", "interactionId": rv["id"], "classId": cid, **rv, "wordingProvenance": "question proposed; spokenAnswer = the source item's original explanation", "timing": {"plannedHoldSeconds": rv["thinkingSeconds"], "measuredHoldOriginalSeconds": None, "measuredHoldRevoicedSeconds": "unknown"}, "renderStatus": "not rendered (no v24 video exists)"})
                 csv_rows.append({"module": m["moduleId"], "class": cid, "item_id": rv["id"], "topic_title": "(module revision)", "role": "module_revision",
                                  "existing_interaction": "none", "interaction_status": "new_proposed", "question_type": rv["type"],
                                  "thinking_seconds": rv["thinkingSeconds"], "review_status": "reuses verified items",
@@ -401,8 +550,10 @@ def main():
                           "missingClasses": [], "renderedScenes": stats["scenes"], "verifiedInstructionalTopics": stats["topics"]}
     dump("02-course-manifest.json", manifest)
     dump("03-topic-inventory.json", {"generated": GEN, "definition": "a topic = one teaching segment of plan.json (seg_02 .. seg_N-1), cross-checked against the rendered scene file; openers and recaps are not topics",
-                                     "count": len(topics_out), "topics": topics_out})
-    dump("05-scene-redesign-plan.json", {"generated": GEN, "tags": TAGS, "stressTests": STRESS_TXT,
+                                     "count": len(topics_out), "lessonBoundaries": lesson_bounds,
+                                     "inaccessible": manifest["inaccessible"], "topics": topics_out})
+    dump("05-scene-redesign-plan.json", {"generated": GEN, "tags": TAGS, "stressTests": STRESS_TXT, "layoutBeforeAfter": {k: {"before": v[0], "after": v[1], "sourceLocations": v[2]} for k, v in LAYOUT_BA.items()},
+                                         "v24FrameFindings": V24_FRAMES,
                                          "statusMeaning": {"needs_design_work": "at least one issue the v24 code does not solve",
                                                            "render_check_only": "issues the v24 code addresses; confirm on a render",
                                                            "no_change": "no issue recorded"},
@@ -442,13 +593,47 @@ def main():
                                                      "no camera moves or zoom loops", "results stay on screen ≥ 3 s", "animate only between values in the scene data",
                                                      "nothing of the answer is visible during a thinking hold"],
                                            "templates": {k: {"name": v[0], "beats": v[1]} for k, v in ANIM.items()},
+                                           "timingNote": "plannedSeconds come from the design; measured* come from voice cue files (original = as rendered; revoiced = 2026-12-23 rollout audio)",
+                                           "interactionCueSheets": cue_sheets,
                                            "moduleSceneMix": {k: dict(v.most_common()) for k, v in sorted(mix.items(), key=lambda x: int(x[0][1:]))},
                                            "scenes": [{"classId": s["classId"], "scene": s["scene"], "sceneId": s["sceneId"], "template": s["animationTemplate"],
                                                        "window": s["window"]} for s in scenes_out]})
+    # 12: one row per item, one per class, one total. Each interaction is counted once: an improved existing check is
+    # not also counted as an addition; additions are only the new opening recalls and module revisions.
+    CLS_KEYS = ["expected", "located", "inspected", "topics", "existing_checks_found", "existing_checks_revised", "additions",
+                "topics_without_interaction", "scene_count", "scenes_needing_design", "scenes_render_check_only", "review_items",
+                "current_seconds", "added_seconds"]
+    for r in csv_rows:
+        r["row_type"] = "item"
+    cls_ids = [c["classId"] for m in INV["modules"] for c in m["classes"]]
+    totals = Counter()
+    for cid in cls_ids:
+        rows = [r for r in csv_rows if r["class"] == cid]
+        sc = [x for x in scenes_out if x["classId"] == cid]
+        topic_rows = [r for r in rows if r["role"] in ("topic_interaction", "end_of_class_challenge")]
+        segs = {r["item_id"].split(".")[1] for r in topic_rows}
+        v = {"expected": 1, "located": int(bool(sc)), "inspected": int(cid in probe and bool(sc)),
+             "topics": sum(1 for r in rows if r["role"] == "topic_interaction"),
+             "existing_checks_found": len(topic_rows), "existing_checks_revised": sum(r["interaction_status"] == "existing_improved" for r in topic_rows),
+             "additions": sum(r["interaction_status"] == "new_proposed" for r in rows),
+             "topics_without_interaction": 0 if segs else "unknown",
+             "scene_count": len(sc), "scenes_needing_design": sum(x["redesignStatus"] == "needs_design_work" for x in sc),
+             "scenes_render_check_only": sum(x["redesignStatus"] == "render_check_only" for x in sc),
+             "review_items": sum(not r["needs_review"].startswith(("no", "keep referenced")) and r["needs_review"] != "" for r in rows),
+             "current_seconds": round(rt[cid]["currentSeconds"], 1), "added_seconds": round(rt[cid]["addedSeconds"], 1)}
+        for k in CLS_KEYS:
+            if isinstance(v[k], (int, float)):
+                totals[k] += v[k]
+        class_rows.append({"row_type": "class", "module": cid.split("_")[0], "class": cid, **v})
+    tot = {"row_type": "total", "module": "ALL", "class": f"{len(cls_ids)} classes", **{k: round(totals[k], 1) for k in CLS_KEYS}}
+    fields = ["row_type"] + [k for k in csv_rows[0] if k != "row_type"] + CLS_KEYS
     with open(os.path.join(OUT, "12-coverage-report.csv"), "w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=list(csv_rows[0].keys()))
+        w = csv.DictWriter(f, fieldnames=fields, restval="")
         w.writeheader()
         w.writerows(csv_rows)
+        w.writerows(class_rows)
+        w.writerow(tot)
+    stats["csv_item_rows"], stats["csv_class_rows"] = len(csv_rows), len(class_rows)
     dump("qa/contrast.json", contrast_table())
     stats["runtime_current_min"] = RUNTIME["totals"]["currentMinutes"]
     stats["runtime_added_min"] = RUNTIME["totals"]["addedMinutes"]

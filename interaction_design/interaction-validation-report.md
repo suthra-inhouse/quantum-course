@@ -19,7 +19,7 @@ Prepared 2026-12-23. Every figure below is measured from the project files by `b
 | Topics missing interactions | 0 |
 | Items needing expert or editorial review | 6 rewordings ✱; 101 misconception lines; 87 summaries needing a spoken form; 5 transitions into titles with notation (details in section 5) |
 | Missing source files | none for the 38 classes (section 6) |
-| Estimated additional runtime | **+193.6 min (+46.3%)**: 418.2 → 611.8 min (section 7) |
+| Estimated additional runtime | **+197.8 min (+47.3%)**: 418.2 → 616.0 min (section 7) |
 
 ## 2. Inventory by module
 
@@ -150,31 +150,42 @@ The early-reveal check also flagged four items that turned out to be false posit
 - Plus 0.65 s for each added sentence (the course pace).
 - Plus (new hold − measured hold).
 
-These are estimates until the voice is generated. One measured check exists: B1_01 was re-voiced by the 2026-12-23 rollout and grew by 271.2 s, against an estimate of +290.7 s. The rollout version leaves out the misconception lines.
+These are estimates until the voice is generated. Measured check (snapshot 2026-12-23 17:40): the rollout has re-voiced 8 classes. Their audio grew by 2,150.5 s in total, against an estimate of 2,381.7 s for the same classes (90%). The rollout leaves out the misconception lines, so the measured figure is expected to be lower.
+
+| Class | Measured growth (s) | Estimate (s) |
+|---|---|---|
+| B1_01 | 271.2 | 294.0 |
+| B1_02 | 269.5 | 303.7 |
+| B1_03 | 223.2 | 247.0 |
+| B1_04 | 284.7 | 333.3 |
+| B2_01 | 297.4 | 306.0 |
+| B2_02 | 301.4 | 344.5 |
+| B3_01 | 225.3 | 258.7 |
+| B3_02 | 277.8 | 294.5 |
 
 | Module | Classes | Now (min) | Added (min) | New (min) | Change |
 |---|---|---|---|---|---|
-| B1 | 4 | 44.0 | +19.2 | 63.2 | +44% |
-| B2 | 2 | 25.5 | +10.7 | 36.2 | +42% |
-| B3 | 3 | 34.1 | +14.6 | 48.8 | +43% |
-| B4 | 4 | 39.8 | +18.8 | 58.6 | +47% |
-| B5 | 3 | 33.3 | +16.0 | 49.2 | +48% |
-| B6 | 3 | 34.1 | +15.1 | 49.2 | +44% |
-| B7 | 3 | 32.7 | +15.7 | 48.3 | +48% |
-| B8 | 3 | 34.4 | +15.8 | 50.2 | +46% |
-| B9 | 3 | 33.2 | +15.5 | 48.7 | +47% |
-| B10 | 3 | 31.2 | +17.5 | 48.7 | +56% |
-| B11 | 3 | 31.1 | +15.3 | 46.4 | +49% |
-| B12 | 4 | 44.7 | +19.4 | 64.2 | +43% |
-| **All** | **38** | **418.2** | **+193.6** | **611.8** | **+46.3%** |
+| B1 | 4 | 44.0 | +19.6 | 63.6 | +45% |
+| B2 | 2 | 25.5 | +10.8 | 36.3 | +43% |
+| B3 | 3 | 34.1 | +15.1 | 49.2 | +44% |
+| B4 | 4 | 39.8 | +19.0 | 58.8 | +48% |
+| B5 | 3 | 33.3 | +16.2 | 49.4 | +49% |
+| B6 | 3 | 34.1 | +15.4 | 49.6 | +45% |
+| B7 | 3 | 32.7 | +16.1 | 48.8 | +49% |
+| B8 | 3 | 34.4 | +16.1 | 50.5 | +47% |
+| B9 | 3 | 33.2 | +15.7 | 48.9 | +47% |
+| B10 | 3 | 31.2 | +18.1 | 49.3 | +58% |
+| B11 | 3 | 31.1 | +15.6 | 46.7 | +50% |
+| B12 | 4 | 44.7 | +20.0 | 64.8 | +45% |
+| **All** | **38** | **418.2** | **+197.8** | **616.0** | **+47.3%** |
 
 **Breakdown:**
 
 - Opening recalls: 23.9 min.
 - Module revisions: 15.8 min.
-- Using the shortest thinking time in every range would save 16.1 min.
+- Using the shortest thinking time in every range would save 12.3 min (330 items with a fixed range; the other 87 items keep their length: 55 invited pauses, 20 practical-application items and 12 module revisions).
 
-Per-class figures are in `_runtime.json`. B11_03 (+63%), B4_04 (+62%) and B10_03 (+61%) grow the most: they end a module, so they carry its revision.
+Per-class figures are in `_runtime.json`. B11_03 (+64%), B4_04 (+64%) and B10_03 (+62%) grow the most: they end a module, so they carry its revision.
 
 **Question variety** (368 items):
 
@@ -204,7 +215,7 @@ Per-class figures are in `_runtime.json`. B11_03 (+63%), B4_04 (+62%) and B10_03
   |---|---|---|---|---|---|---|---|
   | Items | 2 | 41 | 108 | 115 | 87 | 14 | 1 |
 
-  15 items also invite a pause.
+  55 items also invite the learner to pause the video: every *Explain in your own words* item (40) and every hold of 20 s or more (15).
 - Statuses: 289 `answer_verified_checked`, 73 `answer_verified_rederived`, 6 `answer_verified__new_wording_needs_approval`.
 
 The status of the rollout that started on 2026-12-23 is reported in `../course_redesign/01-course-audit.md` §7.

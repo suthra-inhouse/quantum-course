@@ -164,7 +164,7 @@ Leave those parts out of the narration until they are written. Everything else c
 
 ## 8. Decisions for the course owner before production
 
-1. **Length.** The full design adds about **194 min (+46%)**: 418.2 → 611.8 min (updated 2026-12-23 after module revisions switched to spoken answers; opening recalls 23.9 min, module revisions 15.8 min). Earlier breakdown of the parts:
+1. **Length.** The full design adds about **198 min (+47%)**: 418.2 → 616.0 min (updated 2026-12-23 after module revisions switched to spoken answers and every *Explain in your own words* item invites a pause; opening recalls 23.9 min, module revisions 15.8 min). Earlier breakdown of the parts:
 
    | Part | Minutes |
    |---|---|

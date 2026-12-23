@@ -257,7 +257,7 @@ def think_time(t, lines, question):
             "practical_application": 12, "find_the_mistake": 15, "circuit_interpretation": 15, "code_prediction": 15,
             "code_debugging": 20,
         }[t]
-    return sec, sec >= 20
+    return sec, sec >= 20 or t == "explain_in_your_own_words"
 
 
 # ── phrase banks (prerecorded-safe: no claims of seeing, hearing or receiving answers) ─────────────────────────────
@@ -288,10 +288,13 @@ FEEDBACK = [
     "If you got that, nicely done.",
     "If you chose something else, compare your reasoning with these steps.",
     "If that matches your answer, great.",
+    "If you chose a different answer, let's trace that step together.",
 ]
 # Conditional feedback only where the viewer produces an answer to compare; conceptual items already end on the reasoning.
 FEEDBACK_TYPES = {"multiple_choice", "mathematical_calculation", "predict_the_outcome", "code_prediction", "code_debugging", "circuit_interpretation",
                   "find_the_mistake", "fill_in_the_blank", "visual_identification"}
+# Open questions get a model response (the lesson's own answer sentences) and criteria (the lesson's own answer steps).
+OPEN_TYPES = {"explain_in_your_own_words", "practical_application", "compare_and_contrast", "conceptual_understanding"}
 SUMMARY_LEAD = ["Keep this in mind:", "The key point:", "So, remember:", "The takeaway:"]
 TRANSITIONS = ["Next: {t}.", "Next up: {t}.", "Keep this in mind as we move on to {t}.", "Our next topic: {t}."]
 TO_RECAP = ["Now let's pull the whole class together.", "Let's bring everything from this class together.", "Time to review what we covered."]
@@ -537,7 +540,7 @@ def main():
                 lead = pick(lead_bank, k_lead, avoid=last_lead)
                 last_lead = lead
                 k_lead += 1
-                think_line = pick(THINK[invite], k_lead)
+                think_line = pick(THINK[invite], k_lead) if qtype_final in ("mathematical_calculation", "circuit_interpretation", "code_debugging") else (THINK[True][k_lead % 2] if invite else None)
                 reveal = pick(REVEAL, k_lead + 1)
                 feedback = pick(FEEDBACK, k_lead + 2) if qtype_final in FEEDBACK_TYPES or role == "recap_and_close" else None
                 kp = [strip_slide(x) for x in ps.get("keyPoints") or []]
@@ -627,6 +630,11 @@ def main():
                     "learningObjective": ps.get("objective"),
                     "interactionType": TYPE_LABEL[qtype_final],
                     "instructorQuestionNarration": " ".join([lead] + context + ([q_core] if q_core else [])) if q_sent else None,
+                    "spokenInvitation": lead,
+                    "spokenQuestion": " ".join(context + ([q_core] if q_core else [])) or None,
+                    "insertionPoint": (f"replaces the existing check scene {s['id']} of {sg['id']} "
+                                       f"({fmt(scene_window(i)[0])}-{fmt(scene_window(i)[1])} in the rendered video), "
+                                       + ("after the topic's explanation and before the next topic" if role == "instructional_topic" else "after the recap, before the outro")),
                     "thinkingPrompt": think_line,
                     "onScreenQuestion": onscreen_q,
                     "options": options,
@@ -634,6 +642,8 @@ def main():
                     "thinkingSeconds": think,
                     "invitePause": invite,
                     "correctAnswer": answer,
+                    "modelAnswer": (" ".join(answer_sents) if qtype_final in OPEN_TYPES else None),
+                    "soundAnswerCriteria": ([f"states or uses: {x}" for x in lines] if qtype_final in OPEN_TYPES else None),
                     "answerSteps": lines,
                     "explanationNarration": " ".join([reveal] + answer_sents),
                     "conditionalFeedback": feedback,

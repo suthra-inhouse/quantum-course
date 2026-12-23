@@ -8,7 +8,7 @@ Prepared 2026-12-23, with a status update for the interaction rollout that start
 - **[proposal]** means a recommendation.
 - **[unverified]** means not checked.
 
-**What has not been done:** no video, voice, scene file or render was changed, produced or validated by this package. A separate rollout that started on 2026-12-23 at 16:45 has changed scene files and re-voiced two classes. Section 7 covers it.
+**What has not been done:** no video, voice, scene file or render was changed, produced or validated by this package. A separate rollout that started on 2026-12-23 at 16:45 has changed scene files and, by 17:40, re-voiced 8 classes. Section 7 covers it. Eight v24 stills of B1_04 were rendered for this audit (section 6.1); they are previews, not course output.
 
 The data behind every table is in the JSON and CSV files of this folder. `build_package.py` rebuilds them; section 9 has the command.
 
@@ -29,6 +29,35 @@ Your class list matches `lectures_workspace/course/curriculum.json` exactly [ver
 
 - `course_content/I1/I1_01` (Intermediate).
 - Stray voice files in `assets/`: `B2_03`, `A2_01`, `P1_*`, `P2_02` and `B1_0x_ceo`. There is no B2_03 lesson.
+
+**Reference files and materials not available** [verified by search of the repository, Downloads, Desktop and Documents]:
+
+- `Course-redesign.md`: not found.
+- `Lesson-checklist.csv`: not found. Every count here therefore comes from the course's own files (`curriculum.json`, `course_content/`, the rendered scene files), not from a checklist.
+- Qiskit and NumPy: not installed (21 code cards could not be executed).
+
+**Versions** (details in `02-course-manifest.json` → `versionIssues`):
+
+| Kind | Finding |
+|---|---|
+| Missing | none: every expected class has a plan, a rendered scene file, voice timings and a video |
+| Duplicate | the 38 MP4s exist twice (`output/Quantum_Beginner_38_Videos_18-12-2026/` and the archived pendrive copy, which also holds the only SRT/VTT captions); 8 superseded pre-v23 renders in `before_v23/`; render trees `_render_v16/v20/v21/v22/v23/v24`; course data in three layers (`course_content/`, `lectures_workspace/notepad/`, `_render_v2x/…/notepad/`) |
+| Extra | `course_content/I1/I1_01` (Intermediate); voice files for B2_03 (no such lesson), A2_01, P1_*, P2_02 |
+| Conflicting | 8 classes whose rollout base (`notepad_orig/`) differs from the rendered scene file: B3_02 (2 scenes), B4_01 (3), B4_03 (1), B4_04 (1), B5_03 (3), B6_01 (1), B8_02 (1), B12_01 (1). The rendered file is the correct one in all 8 (it holds the v23 corrections; the base still has the forbidden headings "From Prerequisites…" in B4_01 and "Python Basics" in B5_03) |
+
+**Media check** [verified, ffprobe, `qa/media-probe.txt`]: all 38 published videos are H.264 1920×1080 at 30 fps with AAC 48 kHz audio; total 418.2 min. Durations per class are in `02` (`media`).
+
+**One lesson traced from source to output (B1_02):**
+
+1. Plan and script: `course_content/B1/B1_02/plan.json` + `seg_01.json`…`seg_11.json` (hand-written, `provenance: authored`).
+2. Assembled scenes: `beginner_notepad.ts build` → `lectures_workspace/notepad/B1_02_scenes.json` and `tools/voice/ceo/B1_02_sentences.json` (4.6 s pause after each check question).
+3. Rendered version: the copy in `_render_v22/lectures_workspace/notepad/B1_02_scenes.json` (named in `02` → `versions.renderedFrom`).
+4. Voice: `edge_voice.ts` → `tools/voice/woman/B1_02_woman.wav` + `.cues.json` (as rendered: backup in `tools/voice/woman_orig/`).
+5. Video: `render_masterclass.ts` + E1 lip-sync → `output/Quantum_Beginner_38_Videos_18-12-2026/B1_02_masterclass.mp4` (770 s), captions in the pendrive archive.
+6. This package: 9 topics + 1 end challenge in `03`/`06` (ids `B1_02.seg_02.Q1`…`B1_02.END.Q1`), its scenes in `05`, narration in `08`, cue sheets in `09`, rows in `12`.
+7. Rollout state: re-voiced at 17:11 (770 → 1,040 s); 3 unapproved rewordings applied (section 7). Not rendered.
+
+Historical logs were used only to locate files. Coverage, counts and statuses here come from the current files.
 
 **Representative videos.** You mention uploaded "first video of each module" examples. No uploaded files are in this workspace. This audit therefore covers all 38 rendered classes from their own files, so nothing had to be generalised from a sample.
 
@@ -123,12 +152,26 @@ The v24 status column comes from reading the committed v24 code. **v24 has not b
 - 868 scenes need only a render check of v24.
 - 155 scenes have no recorded issue.
 
+### 6.1 v24 frames [verified on stills rendered 2026-12-23: `output/masterclass_review/B1_04_scene*.png`; renderer + rollout in progress]
+
+| Still | Finding | Severity |
+|---|---|---|
+| scene 27 at 36% | the recap Quick check shows the answer `[0.6, 0, 0.8, 0]` RESULT during the 15 s hold: an early reveal | high |
+| scene 1 at 51% | the bookend presenter is the `PRESENTER_CARD_FRAMES` woman, not the approved face E1 (D3) | high |
+| scene 2 at 52% | the warm-up gets the hardware background: it is treated as a chapter opening | medium |
+| scene 8 at 89% | cards stage about 60% empty: captions only, no glyphs | medium |
+| scene 10 at 91% | the answer notebook page is about 60% blank (G5) | medium |
+| scene 10 at 33% | the check card's hint "Topic: <section>" repeats the header title | low |
+| scenes 28, 29 | the module revision card and the thinking bar "(Ns)" render as designed | ok |
+
+These are one class only. Every other v24 statement in this package is about code or data, not frames.
+
 ## 7. Status of the interaction rollout started on 2026-12-23 [verified, read-only]
 
 Since 16:45 the working tree has changed:
 - `scripts/apply_interactions.ts` (new) rewrote all 38 `lectures_workspace/notepad/<class>_scenes.json` files, with backups in `notepad_orig/`, and regenerated `tools/voice/ceo/<class>_sentences.json`, with backups in `ceo_orig/`.
 - The renderer files were edited: `MasterClass.tsx`, `stages.tsx`, `kit.tsx`, `render_masterclass.ts` and `beginner_notepad.ts`.
-- Classes are being re-voiced one by one, with backups in `tools/voice/woman_orig/`. At 17:25, B1_01–B1_04 were done; B1_01 went from 567 s to 838 s, from 89 to 130 sentences. The rollout is still running, so re-run the checker for current counts.
+- Classes are being re-voiced one by one, with backups in `tools/voice/woman_orig/`. Snapshot 17:40: 8 classes re-voiced (B1_01–B1_04, B2_01, B2_02, B3_01, B3_02); their audio grew by 2,150.5 s in total, 90% of this package's estimate for them. B1_01 went from 567 s to 838 s, from 89 to 130 sentences. The rollout is still running, so re-run the checker for current counts.
 
 This package edits none of those files. `tools/check_applied_interactions.py` compared them with the corrected plan, together with a `PLAN_ONLY=1` dry run of all 38 classes:
 
@@ -139,7 +182,7 @@ This package edits none of those files. `tools/check_applied_interactions.py` co
 | Check with no question card in the renderer | 10 | **high** | recap Quick checks of the 9 hand-planned classes keep their `mathFormula`/`cards` spec; B12_04 seg_06 is a `comparison` scene |
 | Check with no thinking hold | 1 (B12_04 seg_06) | high | type `comparison` is not recognised as a check |
 | Module-revision answers voiced with notation ("\|3 + 4i\| = √25 = 5") | 12 | **high** | narration built from on-screen answers |
-| Scene and sentence files changed but voice not regenerated | 34 classes at 17:25 | high (render blocker) | rendering now would pair new scenes with old timings; the classes already re-voiced used the defective scene files above, so they need re-voicing after the fixes |
+| Scene and sentence files changed but voice not regenerated | 31 classes at 17:36 | high (render blocker) | rendering now would pair new scenes with old timings; the classes already re-voiced used the defective scene files above, so they need re-voicing after the fixes |
 | Thinking time differs from the corrected plan | 9 | medium | plan corrected after the rollout: 2 tasks re-typed, 7 multiple-choice items now 10 s |
 | Multiple-choice options not yet in the scene | 8 | medium | the plan gained `options` after the rollout |
 | Figure hidden during the hold | 32 | medium | the plan had no `refersToVisual` field (added 2026-12-23) |
@@ -149,13 +192,12 @@ This package edits none of those files. `tools/check_applied_interactions.py` co
 ## 8. Missing dependencies
 
 - **Qiskit and NumPy** are not installed. Code outputs can't be run here, and installing them needs your OK.
-- **v24 renders:** none exist. Nothing visual in v24 has been seen on screen.
+- **v24 renders:** no v24 video exists. Only 8 v24 stills of B1_04 have been seen (section 6.1).
 - **Writer and approval inputs:**
   - 6 rewordings to approve;
   - 101 misconception lines;
   - 87 spoken summaries;
   - 5 transitions;
-  - 12 spoken revision answers;
   - worked answers for the 38 take-home practice tasks, or a decision to keep them as homework.
 - **Render inputs:** the `_render_*` trees lack their `tools/` and lip-sync inputs. The root tree is the only complete one (`visual-plan.md` §2.5).
 
@@ -168,4 +210,5 @@ python course_redesign/tools/verify_code_cards.py
 # optional: PLAN_ONLY=1 npx tsx scripts/render_masterclass.ts <class> > <dir>/<class>.tsv   (all 38 classes)
 python course_redesign/tools/check_applied_interactions.py [<dir>]
 python course_redesign/build_package.py
+python course_redesign/tools/check_package.py   # cross-file ids and counts: 23 checks, all pass on 2026-12-23
 ```

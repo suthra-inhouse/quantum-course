@@ -79,7 +79,19 @@ The v24 code already uses your palette, with three deliberate differences (marke
 
 **Conclusion:** the course cannot be legible on an upright phone at any sensible size (a 76 px heading is 15 px tall). The target is therefore **full-screen landscape on a phone**. At that scale, 32 px at 1080p gives about 14 px, the smallest comfortable reading size.
 
-**[proposal] Acceptance:** render stills, downscale them to 844 × 475, and check that every label can be read. This test has not been run, because no v24 render exists.
+**[proposal] Acceptance:** render stills, downscale them to 844 × 475, and check that every label can be read. This test has not been run on a full class: only 8 v24 stills of B1_04 exist.
+
+**Stress tests** (the hardest scene of each kind; data in `05-scene-redesign-plan.json` → `stressTests`, each scene tagged):
+
+| Tag | Scene | Why |
+|---|---|---|
+| T1 | B9_01 scene 16 | longest text: a 301-character code block |
+| T2 | B11_03 scene 7 | densest layout: 438 characters, 23 per second |
+| T3 | B1_02 scene 15 | most complex sequence: 38 s, 5 cards, rotating axes |
+| T4 | B12_02 / B12_03 scene 7 | most complex circuit: 12 gates on 4–6 wires |
+| T5 | B2_01 scene 16 | densest equation: 276 on-screen characters, the most of any `mathFormula` scene (computed) |
+
+**Observed in v24 frames** (B1_04 stills, 2026-12-23; full list in `01` §6.1): the recap Quick check shows its answer during the hold; the warm-up gets the hardware background; a cards stage and a notebook answer page are about 60% empty; the check card's "Topic:" hint repeats the header; the bookend presenter is not face E1. The question card and module-revision card render as designed.
 
 **Fonts:** UI font `FONT.ui`, maths `FONT.math`, code `FONT.code` (`src/remotion/styles/fonts.ts`). The maths font must keep fractions, exponents (²³⁴), signs (−, not -) and ket notation; `T math` already switches to it.
 

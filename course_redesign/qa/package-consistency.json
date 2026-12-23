@@ -1,0 +1,121 @@
+{
+ "passed": 23,
+ "failed": 0,
+ "checks": [
+  {
+   "check": "02: 12 modules, 38 classes, unique",
+   "ok": true,
+   "detail": "12 / 38"
+  },
+  {
+   "check": "02: every class has a media probe",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "12: one class row per manifest class",
+   "ok": true,
+   "detail": "38 class rows"
+  },
+  {
+   "check": "12: exactly one total row",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "05: scene ids unique",
+   "ok": true,
+   "detail": "1220 scenes"
+  },
+  {
+   "check": "09: same scenes as 05",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "12 total: scene_count = 05 scenes",
+   "ok": true,
+   "detail": "1220 vs 1220"
+  },
+  {
+   "check": "12 total: scenes_needing_design = 05",
+   "ok": true,
+   "detail": "197 vs 197"
+  },
+  {
+   "check": "12 total: scenes_render_check_only = 05",
+   "ok": true,
+   "detail": "868 vs 868"
+  },
+  {
+   "check": "12: total row = sum of class rows",
+   "ok": true,
+   "detail": "{'existing_checks_found': 368.0, 'additions': 49.0, 'review_items': 172.0, 'added_seconds': 11869.6, 'current_seconds': 25092.7}"
+  },
+  {
+   "check": "12: additions = new item rows (no double count)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "12: existing checks = topic + end item rows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "06: interaction ids unique and present",
+   "ok": true,
+   "detail": "417 items"
+  },
+  {
+   "check": "12 items = 06 items (same ids)",
+   "ok": true,
+   "detail": "417 vs 417"
+  },
+  {
+   "check": "07 ids ⊆ 06 ids",
+   "ok": true,
+   "detail": "368 questions; missing []"
+  },
+  {
+   "check": "08 lists every topic/end interaction",
+   "ok": true,
+   "detail": "missing []"
+  },
+  {
+   "check": "09 cue sheets = 06 topic/end interactions",
+   "ok": true,
+   "detail": "368 vs 368"
+  },
+  {
+   "check": "06 topic ids = 03 topic ids",
+   "ok": true,
+   "detail": "330 vs 330"
+  },
+  {
+   "check": "one end-of-class challenge per class",
+   "ok": true,
+   "detail": "38"
+  },
+  {
+   "check": "06 scene refs exist in 05",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no item claims rendering",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "_stats csv rows agree",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no brand name in narration fields",
+   "ok": true,
+   "detail": "0 hits"
+  }
+ ]
+}

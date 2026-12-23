@@ -62,7 +62,20 @@
       "voiceSecondsOriginal": 567.09,
       "voiceSecondsNow": 838.31
      },
-     "estimatedSecondsAfterInteractions": 859.8
+     "estimatedSecondsAfterInteractions": 863.1,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 569.1
+     },
+     "versions": {
+      "renderedFrom": "_render_v22/lectures_workspace/notepad/B1_01_scenes.json",
+      "conflictsWithRolloutBase": []
+     }
     },
     {
      "classId": "B1_02",
@@ -86,7 +99,20 @@
       "voiceSecondsOriginal": 770.25,
       "voiceSecondsNow": 1039.72
      },
-     "estimatedSecondsAfterInteractions": 1070.8
+     "estimatedSecondsAfterInteractions": 1076.0,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 772.27
+     },
+     "versions": {
+      "renderedFrom": "_render_v22/lectures_workspace/notepad/B1_02_scenes.json",
+      "conflictsWithRolloutBase": []
+     }
     },
     {
      "classId": "B1_03",
@@ -110,7 +136,20 @@
       "voiceSecondsOriginal": 674.92,
       "voiceSecondsNow": 898.12
      },
-     "estimatedSecondsAfterInteractions": 915.1
+     "estimatedSecondsAfterInteractions": 923.9,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 676.93
+     },
+     "versions": {
+      "renderedFrom": "_render_v22/lectures_workspace/notepad/B1_03_scenes.json",
+      "conflictsWithRolloutBase": []
+     }
     },
     {
      "classId": "B1_04",
@@ -134,7 +173,20 @@
       "voiceSecondsOriginal": 620.57,
       "voiceSecondsNow": 905.31
      },
-     "estimatedSecondsAfterInteractions": 948.5
+     "estimatedSecondsAfterInteractions": 955.9,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 622.57
+     },
+     "versions": {
+      "renderedFrom": "_render_v22/lectures_workspace/notepad/B1_04_scenes.json",
+      "conflictsWithRolloutBase": []
+     }
     }
    ]
   },
@@ -160,11 +212,24 @@
       "scenesNow": 34,
       "warmupInserted": true,
       "revisionInserted": false,
-      "revoiced": false,
+      "revoiced": true,
       "voiceSecondsOriginal": 796.3,
-      "voiceSecondsNow": 796.3
+      "voiceSecondsNow": 1093.75
      },
-     "estimatedSecondsAfterInteractions": 1105.2
+     "estimatedSecondsAfterInteractions": 1104.3,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 798.3
+     },
+     "versions": {
+      "renderedFrom": "_render_v22/lectures_workspace/notepad/B2_01_scenes.json",
+      "conflictsWithRolloutBase": []
+     }
     },
     {
      "classId": "B2_02",
@@ -184,11 +249,24 @@
       "scenesNow": 35,
       "warmupInserted": true,
       "revisionInserted": true,
-      "revoiced": false,
+      "revoiced": true,
       "voiceSecondsOriginal": 728.86,
-      "voiceSecondsNow": 728.86
+      "voiceSecondsNow": 1030.26
      },
-     "estimatedSecondsAfterInteractions": 1063.9
+     "estimatedSecondsAfterInteractions": 1075.4,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 730.87
+     },
+     "versions": {
+      "renderedFrom": "_render_v23/lectures_workspace/notepad/B2_02_scenes.json",
+      "conflictsWithRolloutBase": []
+     }
     }
    ]
   },
@@ -214,11 +292,24 @@
       "scenesNow": 31,
       "warmupInserted": true,
       "revisionInserted": false,
-      "revoiced": false,
+      "revoiced": true,
       "voiceSecondsOriginal": 651.42,
-      "voiceSecondsNow": 651.42
+      "voiceSecondsNow": 876.68
      },
-     "estimatedSecondsAfterInteractions": 903.8
+     "estimatedSecondsAfterInteractions": 912.1,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 653.43
+     },
+     "versions": {
+      "renderedFrom": "_render_v22/lectures_workspace/notepad/B3_01_scenes.json",
+      "conflictsWithRolloutBase": []
+     }
     },
     {
      "classId": "B3_02",
@@ -242,7 +333,33 @@
       "voiceSecondsOriginal": 726.37,
       "voiceSecondsNow": 726.37
      },
-     "estimatedSecondsAfterInteractions": 1017.7
+     "estimatedSecondsAfterInteractions": 1022.9,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 728.37
+     },
+     "versions": {
+      "renderedFrom": "_render_v23/lectures_workspace/notepad/B3_02_scenes.json",
+      "conflictsWithRolloutBase": [
+       {
+        "sceneId": "seg_07_s1",
+        "fields": [
+         "explanation"
+        ]
+       },
+       {
+        "sceneId": "seg_07_s3",
+        "fields": [
+         "steps"
+        ]
+       }
+      ]
+     }
     },
     {
      "classId": "B3_03",
@@ -266,7 +383,20 @@
       "voiceSecondsOriginal": 664.65,
       "voiceSecondsNow": 664.65
      },
-     "estimatedSecondsAfterInteractions": 1005.8
+     "estimatedSecondsAfterInteractions": 1018.2,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 666.63
+     },
+     "versions": {
+      "renderedFrom": "_render_v22/lectures_workspace/notepad/B3_03_scenes.json",
+      "conflictsWithRolloutBase": []
+     }
     }
    ]
   },
@@ -296,7 +426,40 @@
       "voiceSecondsOriginal": 514.39,
       "voiceSecondsNow": 514.39
      },
-     "estimatedSecondsAfterInteractions": 740.8
+     "estimatedSecondsAfterInteractions": 742.8,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 516.4
+     },
+     "versions": {
+      "renderedFrom": "_render_v22/lectures_workspace/notepad/B4_01_scenes.json",
+      "conflictsWithRolloutBase": [
+       {
+        "sceneId": "seg_01_s1",
+        "fields": [
+         "section",
+         "subtitle"
+        ]
+       },
+       {
+        "sceneId": "seg_01_s2",
+        "fields": [
+         "section"
+        ]
+       },
+       {
+        "sceneId": "seg_01_s3",
+        "fields": [
+         "section"
+        ]
+       }
+      ]
+     }
     },
     {
      "classId": "B4_02",
@@ -320,7 +483,20 @@
       "voiceSecondsOriginal": 677.41,
       "voiceSecondsNow": 677.41
      },
-     "estimatedSecondsAfterInteractions": 986.0
+     "estimatedSecondsAfterInteractions": 991.6,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 679.4
+     },
+     "versions": {
+      "renderedFrom": "_render_v22/lectures_workspace/notepad/B4_02_scenes.json",
+      "conflictsWithRolloutBase": []
+     }
     },
     {
      "classId": "B4_03",
@@ -344,7 +520,27 @@
       "voiceSecondsOriginal": 718.32,
       "voiceSecondsNow": 718.32
      },
-     "estimatedSecondsAfterInteractions": 1024.7
+     "estimatedSecondsAfterInteractions": 1024.3,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 720.33
+     },
+     "versions": {
+      "renderedFrom": "_render_v23/lectures_workspace/notepad/B4_03_scenes.json",
+      "conflictsWithRolloutBase": [
+       {
+        "sceneId": "seg_10_s2",
+        "fields": [
+         "turns"
+        ]
+       }
+      ]
+     }
     },
     {
      "classId": "B4_04",
@@ -368,7 +564,28 @@
       "voiceSecondsOriginal": 467.52,
       "voiceSecondsNow": 467.52
      },
-     "estimatedSecondsAfterInteractions": 762.3
+     "estimatedSecondsAfterInteractions": 769.7,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 469.53
+     },
+     "versions": {
+      "renderedFrom": "_render_v23/lectures_workspace/notepad/B4_04_scenes.json",
+      "conflictsWithRolloutBase": [
+       {
+        "sceneId": "seg_06_s2",
+        "fields": [
+         "narration",
+         "steps"
+        ]
+       }
+      ]
+     }
     }
    ]
   },
@@ -398,7 +615,20 @@
       "voiceSecondsOriginal": 635.41,
       "voiceSecondsNow": 635.41
      },
-     "estimatedSecondsAfterInteractions": 911.7
+     "estimatedSecondsAfterInteractions": 914.0,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 637.4
+     },
+     "versions": {
+      "renderedFrom": "_render_v22/lectures_workspace/notepad/B5_01_scenes.json",
+      "conflictsWithRolloutBase": []
+     }
     },
     {
      "classId": "B5_02",
@@ -422,7 +652,20 @@
       "voiceSecondsOriginal": 642.57,
       "voiceSecondsNow": 642.57
      },
-     "estimatedSecondsAfterInteractions": 941.7
+     "estimatedSecondsAfterInteractions": 944.2,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 644.57
+     },
+     "versions": {
+      "renderedFrom": "_render_v22/lectures_workspace/notepad/B5_02_scenes.json",
+      "conflictsWithRolloutBase": []
+     }
     },
     {
      "classId": "B5_03",
@@ -446,7 +689,39 @@
       "voiceSecondsOriginal": 711.21,
       "voiceSecondsNow": 711.21
      },
-     "estimatedSecondsAfterInteractions": 1100.4
+     "estimatedSecondsAfterInteractions": 1108.3,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 713.2
+     },
+     "versions": {
+      "renderedFrom": "_render_v22/lectures_workspace/notepad/B5_03_scenes.json",
+      "conflictsWithRolloutBase": [
+       {
+        "sceneId": "seg_05_s1",
+        "fields": [
+         "section"
+        ]
+       },
+       {
+        "sceneId": "seg_05_s2",
+        "fields": [
+         "section"
+        ]
+       },
+       {
+        "sceneId": "seg_05_s3",
+        "fields": [
+         "section"
+        ]
+       }
+      ]
+     }
     }
    ]
   },
@@ -476,7 +751,27 @@
       "voiceSecondsOriginal": 658.77,
       "voiceSecondsNow": 658.77
      },
-     "estimatedSecondsAfterInteractions": 932.4
+     "estimatedSecondsAfterInteractions": 944.0,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 660.77
+     },
+     "versions": {
+      "renderedFrom": "_render_v23/lectures_workspace/notepad/B6_01_scenes.json",
+      "conflictsWithRolloutBase": [
+       {
+        "sceneId": "seg_06_s2",
+        "fields": [
+         "turns"
+        ]
+       }
+      ]
+     }
     },
     {
      "classId": "B6_02",
@@ -500,7 +795,20 @@
       "voiceSecondsOriginal": 711.34,
       "voiceSecondsNow": 711.34
      },
-     "estimatedSecondsAfterInteractions": 993.1
+     "estimatedSecondsAfterInteractions": 1001.6,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 713.33
+     },
+     "versions": {
+      "renderedFrom": "_render_v23/lectures_workspace/notepad/B6_02_scenes.json",
+      "conflictsWithRolloutBase": []
+     }
     },
     {
      "classId": "B6_03",
@@ -524,7 +832,20 @@
       "voiceSecondsOriginal": 672.78,
       "voiceSecondsNow": 672.78
      },
-     "estimatedSecondsAfterInteractions": 1027.8
+     "estimatedSecondsAfterInteractions": 1027.8,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 674.8
+     },
+     "versions": {
+      "renderedFrom": "_render_v23/lectures_workspace/notepad/B6_03_scenes.json",
+      "conflictsWithRolloutBase": []
+     }
     }
    ]
   },
@@ -554,7 +875,20 @@
       "voiceSecondsOriginal": 665.6,
       "voiceSecondsNow": 665.6
      },
-     "estimatedSecondsAfterInteractions": 958.2
+     "estimatedSecondsAfterInteractions": 969.2,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 667.6
+     },
+     "versions": {
+      "renderedFrom": "_render_v22/lectures_workspace/notepad/B7_01_scenes.json",
+      "conflictsWithRolloutBase": []
+     }
     },
     {
      "classId": "B7_02",
@@ -578,7 +912,20 @@
       "voiceSecondsOriginal": 658.64,
       "voiceSecondsNow": 658.64
      },
-     "estimatedSecondsAfterInteractions": 928.5
+     "estimatedSecondsAfterInteractions": 938.8,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 660.63
+     },
+     "versions": {
+      "renderedFrom": "_render_v22/lectures_workspace/notepad/B7_02_scenes.json",
+      "conflictsWithRolloutBase": []
+     }
     },
     {
      "classId": "B7_03",
@@ -602,7 +949,20 @@
       "voiceSecondsOriginal": 629.47,
       "voiceSecondsNow": 629.47
      },
-     "estimatedSecondsAfterInteractions": 1012.7
+     "estimatedSecondsAfterInteractions": 1019.8,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 631.47
+     },
+     "versions": {
+      "renderedFrom": "_render_v22/lectures_workspace/notepad/B7_03_scenes.json",
+      "conflictsWithRolloutBase": []
+     }
     }
    ]
   },
@@ -632,7 +992,20 @@
       "voiceSecondsOriginal": 662.2,
       "voiceSecondsNow": 662.2
      },
-     "estimatedSecondsAfterInteractions": 953.0
+     "estimatedSecondsAfterInteractions": 953.2,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 664.2
+     },
+     "versions": {
+      "renderedFrom": "_render_v22/lectures_workspace/notepad/B8_01_scenes.json",
+      "conflictsWithRolloutBase": []
+     }
     },
     {
      "classId": "B8_02",
@@ -656,7 +1029,27 @@
       "voiceSecondsOriginal": 731.21,
       "voiceSecondsNow": 731.21
      },
-     "estimatedSecondsAfterInteractions": 1049.7
+     "estimatedSecondsAfterInteractions": 1055.7,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 733.2
+     },
+     "versions": {
+      "renderedFrom": "_render_v23/lectures_workspace/notepad/B8_02_scenes.json",
+      "conflictsWithRolloutBase": [
+       {
+        "sceneId": "seg_10_s2",
+        "fields": [
+         "bars"
+        ]
+       }
+      ]
+     }
     },
     {
      "classId": "B8_03",
@@ -680,7 +1073,20 @@
       "voiceSecondsOriginal": 665.49,
       "voiceSecondsNow": 665.49
      },
-     "estimatedSecondsAfterInteractions": 1010.0
+     "estimatedSecondsAfterInteractions": 1020.6,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 667.5
+     },
+     "versions": {
+      "renderedFrom": "_render_v22/lectures_workspace/notepad/B8_03_scenes.json",
+      "conflictsWithRolloutBase": []
+     }
     }
    ]
   },
@@ -710,7 +1116,20 @@
       "voiceSecondsOriginal": 668.98,
       "voiceSecondsNow": 668.98
      },
-     "estimatedSecondsAfterInteractions": 968.9
+     "estimatedSecondsAfterInteractions": 974.9,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 670.97
+     },
+     "versions": {
+      "renderedFrom": "_render_v22/lectures_workspace/notepad/B9_01_scenes.json",
+      "conflictsWithRolloutBase": []
+     }
     },
     {
      "classId": "B9_02",
@@ -734,7 +1153,20 @@
       "voiceSecondsOriginal": 643.52,
       "voiceSecondsNow": 643.52
      },
-     "estimatedSecondsAfterInteractions": 912.6
+     "estimatedSecondsAfterInteractions": 918.7,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 645.53
+     },
+     "versions": {
+      "renderedFrom": "_render_v22/lectures_workspace/notepad/B9_02_scenes.json",
+      "conflictsWithRolloutBase": []
+     }
     },
     {
      "classId": "B9_03",
@@ -758,7 +1190,20 @@
       "voiceSecondsOriginal": 674.94,
       "voiceSecondsNow": 674.94
      },
-     "estimatedSecondsAfterInteractions": 1042.3
+     "estimatedSecondsAfterInteractions": 1042.3,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 676.93
+     },
+     "versions": {
+      "renderedFrom": "_render_v23/lectures_workspace/notepad/B9_03_scenes.json",
+      "conflictsWithRolloutBase": []
+     }
     }
    ]
   },
@@ -788,7 +1233,20 @@
       "voiceSecondsOriginal": 605.97,
       "voiceSecondsNow": 605.97
      },
-     "estimatedSecondsAfterInteractions": 972.1
+     "estimatedSecondsAfterInteractions": 984.6,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 607.97
+     },
+     "versions": {
+      "renderedFrom": "_render_v22/lectures_workspace/notepad/B10_01_scenes.json",
+      "conflictsWithRolloutBase": []
+     }
     },
     {
      "classId": "B10_02",
@@ -812,7 +1270,20 @@
       "voiceSecondsOriginal": 624.8,
       "voiceSecondsNow": 624.8
      },
-     "estimatedSecondsAfterInteractions": 921.3
+     "estimatedSecondsAfterInteractions": 933.9,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 626.8
+     },
+     "versions": {
+      "renderedFrom": "_render_v22/lectures_workspace/notepad/B10_02_scenes.json",
+      "conflictsWithRolloutBase": []
+     }
     },
     {
      "classId": "B10_03",
@@ -836,7 +1307,20 @@
       "voiceSecondsOriginal": 638.17,
       "voiceSecondsNow": 638.17
      },
-     "estimatedSecondsAfterInteractions": 1030.9
+     "estimatedSecondsAfterInteractions": 1040.1,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 640.17
+     },
+     "versions": {
+      "renderedFrom": "_render_v22/lectures_workspace/notepad/B10_03_scenes.json",
+      "conflictsWithRolloutBase": []
+     }
     }
    ]
   },
@@ -866,7 +1350,20 @@
       "voiceSecondsOriginal": 701.96,
       "voiceSecondsNow": 701.96
      },
-     "estimatedSecondsAfterInteractions": 1008.8
+     "estimatedSecondsAfterInteractions": 1012.1,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 703.97
+     },
+     "versions": {
+      "renderedFrom": "_render_v22/lectures_workspace/notepad/B11_01_scenes.json",
+      "conflictsWithRolloutBase": []
+     }
     },
     {
      "classId": "B11_02",
@@ -890,7 +1387,20 @@
       "voiceSecondsOriginal": 673.04,
       "voiceSecondsNow": 673.04
      },
-     "estimatedSecondsAfterInteractions": 981.7
+     "estimatedSecondsAfterInteractions": 991.3,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 675.03
+     },
+     "versions": {
+      "renderedFrom": "_render_v22/lectures_workspace/notepad/B11_02_scenes.json",
+      "conflictsWithRolloutBase": []
+     }
     },
     {
      "classId": "B11_03",
@@ -914,7 +1424,20 @@
       "voiceSecondsOriginal": 486.0,
       "voiceSecondsNow": 486.0
      },
-     "estimatedSecondsAfterInteractions": 796.1
+     "estimatedSecondsAfterInteractions": 801.2,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 488.0
+     },
+     "versions": {
+      "renderedFrom": "_render_v22/lectures_workspace/notepad/B11_03_scenes.json",
+      "conflictsWithRolloutBase": []
+     }
     }
    ]
   },
@@ -944,7 +1467,27 @@
       "voiceSecondsOriginal": 633.55,
       "voiceSecondsNow": 633.55
      },
-     "estimatedSecondsAfterInteractions": 900.6
+     "estimatedSecondsAfterInteractions": 915.4,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 635.57
+     },
+     "versions": {
+      "renderedFrom": "_render_v23/lectures_workspace/notepad/B12_01_scenes.json",
+      "conflictsWithRolloutBase": [
+       {
+        "sceneId": "seg_08_s1",
+        "fields": [
+         "subheading"
+        ]
+       }
+      ]
+     }
     },
     {
      "classId": "B12_02",
@@ -968,7 +1511,20 @@
       "voiceSecondsOriginal": 656.38,
       "voiceSecondsNow": 656.38
      },
-     "estimatedSecondsAfterInteractions": 916.0
+     "estimatedSecondsAfterInteractions": 919.6,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 658.37
+     },
+     "versions": {
+      "renderedFrom": "_render_v23/lectures_workspace/notepad/B12_02_scenes.json",
+      "conflictsWithRolloutBase": []
+     }
     },
     {
      "classId": "B12_03",
@@ -992,7 +1548,20 @@
       "voiceSecondsOriginal": 708.96,
       "voiceSecondsNow": 708.96
      },
-     "estimatedSecondsAfterInteractions": 975.5
+     "estimatedSecondsAfterInteractions": 977.8,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 710.97
+     },
+     "versions": {
+      "renderedFrom": "_render_v23/lectures_workspace/notepad/B12_03_scenes.json",
+      "conflictsWithRolloutBase": []
+     }
     },
     {
      "classId": "B12_04",
@@ -1016,7 +1585,20 @@
       "voiceSecondsOriginal": 677.69,
       "voiceSecondsNow": 677.69
      },
-     "estimatedSecondsAfterInteractions": 1058.8
+     "estimatedSecondsAfterInteractions": 1073.1,
+     "media": {
+      "videoCodec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "durationSeconds": 679.7
+     },
+     "versions": {
+      "renderedFrom": "_render_v22/lectures_workspace/notepad/B12_04_scenes.json",
+      "conflictsWithRolloutBase": []
+     }
     }
    ]
   }
@@ -1024,5 +1606,147 @@
  "outOfScope": [
   "course_content/I1/I1_01 (Intermediate)",
   "assets/: stray voice files B2_03, A2_01, P1_*, P2_02, B1_0x_ceo (no B2_03 lesson in curriculum.json)"
+ ],
+ "versionIssues": {
+  "missing": [],
+  "duplicates": [
+   "output/Quantum_Beginner_38_Videos_18-12-2026/ and archive/…/PENDRIVE_38_QUANTUM/ (same 38 MP4s; the archive also holds the only SRT/VTT captions) [log, visual-plan.md 2.3]",
+   "…_output_logs/before_v23/: 8 superseded pre-correction renders",
+   "_render_v22/ and _render_v23/ render trees (v23 = v22 + fixes); _render_v16/v20/v21/v24 older or snapshot trees",
+   "course data in three layers: course_content/ (+ .zip), lectures_workspace/notepad/, _render_v2x/lectures_workspace/notepad/"
+  ],
+  "extra": [
+   "course_content/I1/I1_01",
+   "assets/ voice files for B2_03 (no such lesson), A2_01, P1_*, P2_02"
+  ],
+  "conflicting": [
+   {
+    "classId": "B3_02",
+    "scenes": [
+     {
+      "sceneId": "seg_07_s1",
+      "fields": [
+       "explanation"
+      ]
+     },
+     {
+      "sceneId": "seg_07_s3",
+      "fields": [
+       "steps"
+      ]
+     }
+    ]
+   },
+   {
+    "classId": "B4_01",
+    "scenes": [
+     {
+      "sceneId": "seg_01_s1",
+      "fields": [
+       "section",
+       "subtitle"
+      ]
+     },
+     {
+      "sceneId": "seg_01_s2",
+      "fields": [
+       "section"
+      ]
+     },
+     {
+      "sceneId": "seg_01_s3",
+      "fields": [
+       "section"
+      ]
+     }
+    ]
+   },
+   {
+    "classId": "B4_03",
+    "scenes": [
+     {
+      "sceneId": "seg_10_s2",
+      "fields": [
+       "turns"
+      ]
+     }
+    ]
+   },
+   {
+    "classId": "B4_04",
+    "scenes": [
+     {
+      "sceneId": "seg_06_s2",
+      "fields": [
+       "narration",
+       "steps"
+      ]
+     }
+    ]
+   },
+   {
+    "classId": "B5_03",
+    "scenes": [
+     {
+      "sceneId": "seg_05_s1",
+      "fields": [
+       "section"
+      ]
+     },
+     {
+      "sceneId": "seg_05_s2",
+      "fields": [
+       "section"
+      ]
+     },
+     {
+      "sceneId": "seg_05_s3",
+      "fields": [
+       "section"
+      ]
+     }
+    ]
+   },
+   {
+    "classId": "B6_01",
+    "scenes": [
+     {
+      "sceneId": "seg_06_s2",
+      "fields": [
+       "turns"
+      ]
+     }
+    ]
+   },
+   {
+    "classId": "B8_02",
+    "scenes": [
+     {
+      "sceneId": "seg_10_s2",
+      "fields": [
+       "bars"
+      ]
+     }
+    ]
+   },
+   {
+    "classId": "B12_01",
+    "scenes": [
+     {
+      "sceneId": "seg_08_s1",
+      "fields": [
+       "subheading"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "inaccessible": [
+  "Course-redesign.md: not found in the repository, Downloads, Desktop or Documents",
+  "Lesson-checklist.csv: not found in the same places",
+  "the uploaded representative first-of-module videos: not in this workspace (all 38 rendered videos were used instead)",
+  "Qiskit and NumPy: not installed, so 21 code cards could not be executed",
+  "rendered v24 videos: none exist (8 v24 stills of B1_04 were rendered for this audit)"
  ]
 }
