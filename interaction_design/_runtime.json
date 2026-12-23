@@ -1,0 +1,240 @@
+{
+ "method": "added words / measured speech rate + 0.65 s per added sentence + (new thinking time - measured existing hold)",
+ "wordsPerMinute": 133.3,
+ "classes": {
+  "B1_01": {
+   "currentSeconds": 569.09,
+   "addedSeconds": 290.7,
+   "newSeconds": 859.8,
+   "increasePercent": 51.1
+  },
+  "B1_02": {
+   "currentSeconds": 772.25,
+   "addedSeconds": 291.6,
+   "newSeconds": 1063.8,
+   "increasePercent": 37.8
+  },
+  "B1_03": {
+   "currentSeconds": 676.92,
+   "addedSeconds": 238.2,
+   "newSeconds": 915.2,
+   "increasePercent": 35.2
+  },
+  "B1_04": {
+   "currentSeconds": 622.57,
+   "addedSeconds": 277.7,
+   "newSeconds": 900.3,
+   "increasePercent": 44.6
+  },
+  "B2_01": {
+   "currentSeconds": 798.3,
+   "addedSeconds": 306.9,
+   "newSeconds": 1105.2,
+   "increasePercent": 38.4
+  },
+  "B2_02": {
+   "currentSeconds": 730.86,
+   "addedSeconds": 312.4,
+   "newSeconds": 1043.3,
+   "increasePercent": 42.7
+  },
+  "B3_01": {
+   "currentSeconds": 653.42,
+   "addedSeconds": 246.0,
+   "newSeconds": 899.4,
+   "increasePercent": 37.6
+  },
+  "B3_02": {
+   "currentSeconds": 728.37,
+   "addedSeconds": 289.3,
+   "newSeconds": 1017.7,
+   "increasePercent": 39.7
+  },
+  "B3_03": {
+   "currentSeconds": 666.65,
+   "addedSeconds": 320.4,
+   "newSeconds": 987.1,
+   "increasePercent": 48.1
+  },
+  "B4_01": {
+   "currentSeconds": 516.39,
+   "addedSeconds": 224.4,
+   "newSeconds": 740.8,
+   "increasePercent": 43.5
+  },
+  "B4_02": {
+   "currentSeconds": 679.41,
+   "addedSeconds": 306.6,
+   "newSeconds": 986.1,
+   "increasePercent": 45.1
+  },
+  "B4_03": {
+   "currentSeconds": 720.32,
+   "addedSeconds": 304.4,
+   "newSeconds": 1024.8,
+   "increasePercent": 42.3
+  },
+  "B4_04": {
+   "currentSeconds": 469.52,
+   "addedSeconds": 265.0,
+   "newSeconds": 734.5,
+   "increasePercent": 56.4
+  },
+  "B5_01": {
+   "currentSeconds": 637.41,
+   "addedSeconds": 274.3,
+   "newSeconds": 911.8,
+   "increasePercent": 43.0
+  },
+  "B5_02": {
+   "currentSeconds": 644.57,
+   "addedSeconds": 296.2,
+   "newSeconds": 940.8,
+   "increasePercent": 46.0
+  },
+  "B5_03": {
+   "currentSeconds": 713.21,
+   "addedSeconds": 366.8,
+   "newSeconds": 1080.0,
+   "increasePercent": 51.4
+  },
+  "B6_01": {
+   "currentSeconds": 660.77,
+   "addedSeconds": 271.6,
+   "newSeconds": 932.4,
+   "increasePercent": 41.1
+  },
+  "B6_02": {
+   "currentSeconds": 713.34,
+   "addedSeconds": 279.8,
+   "newSeconds": 993.2,
+   "increasePercent": 39.2
+  },
+  "B6_03": {
+   "currentSeconds": 674.78,
+   "addedSeconds": 329.9,
+   "newSeconds": 1004.7,
+   "increasePercent": 48.9
+  },
+  "B7_01": {
+   "currentSeconds": 667.6,
+   "addedSeconds": 290.0,
+   "newSeconds": 957.6,
+   "increasePercent": 43.4
+  },
+  "B7_02": {
+   "currentSeconds": 660.64,
+   "addedSeconds": 267.9,
+   "newSeconds": 928.6,
+   "increasePercent": 40.6
+  },
+  "B7_03": {
+   "currentSeconds": 631.47,
+   "addedSeconds": 361.7,
+   "newSeconds": 993.1,
+   "increasePercent": 57.3
+  },
+  "B8_01": {
+   "currentSeconds": 664.2,
+   "addedSeconds": 288.8,
+   "newSeconds": 953.0,
+   "increasePercent": 43.5
+  },
+  "B8_02": {
+   "currentSeconds": 733.21,
+   "addedSeconds": 312.0,
+   "newSeconds": 1045.2,
+   "increasePercent": 42.6
+  },
+  "B8_03": {
+   "currentSeconds": 667.49,
+   "addedSeconds": 321.7,
+   "newSeconds": 989.2,
+   "increasePercent": 48.2
+  },
+  "B9_01": {
+   "currentSeconds": 670.98,
+   "addedSeconds": 297.9,
+   "newSeconds": 968.9,
+   "increasePercent": 44.4
+  },
+  "B9_02": {
+   "currentSeconds": 645.52,
+   "addedSeconds": 267.1,
+   "newSeconds": 912.7,
+   "increasePercent": 41.4
+  },
+  "B9_03": {
+   "currentSeconds": 676.94,
+   "addedSeconds": 341.6,
+   "newSeconds": 1018.6,
+   "increasePercent": 50.5
+  },
+  "B10_01": {
+   "currentSeconds": 607.97,
+   "addedSeconds": 361.4,
+   "newSeconds": 969.3,
+   "increasePercent": 59.4
+  },
+  "B10_02": {
+   "currentSeconds": 626.8,
+   "addedSeconds": 294.5,
+   "newSeconds": 921.3,
+   "increasePercent": 47.0
+  },
+  "B10_03": {
+   "currentSeconds": 640.17,
+   "addedSeconds": 368.1,
+   "newSeconds": 1008.2,
+   "increasePercent": 57.5
+  },
+  "B11_01": {
+   "currentSeconds": 703.96,
+   "addedSeconds": 304.8,
+   "newSeconds": 1008.8,
+   "increasePercent": 43.3
+  },
+  "B11_02": {
+   "currentSeconds": 675.04,
+   "addedSeconds": 306.7,
+   "newSeconds": 981.7,
+   "increasePercent": 45.4
+  },
+  "B11_03": {
+   "currentSeconds": 488.0,
+   "addedSeconds": 292.6,
+   "newSeconds": 780.6,
+   "increasePercent": 60.0
+  },
+  "B12_01": {
+   "currentSeconds": 635.55,
+   "addedSeconds": 265.1,
+   "newSeconds": 900.6,
+   "increasePercent": 41.7
+  },
+  "B12_02": {
+   "currentSeconds": 658.38,
+   "addedSeconds": 255.6,
+   "newSeconds": 914.0,
+   "increasePercent": 38.8
+  },
+  "B12_03": {
+   "currentSeconds": 710.96,
+   "addedSeconds": 264.5,
+   "newSeconds": 975.5,
+   "increasePercent": 37.2
+  },
+  "B12_04": {
+   "currentSeconds": 679.69,
+   "addedSeconds": 348.4,
+   "newSeconds": 1028.1,
+   "increasePercent": 51.3
+  }
+ },
+ "totals": {
+  "currentMinutes": 418.2,
+  "addedMinutes": 188.4,
+  "newMinutes": 606.6,
+  "increasePercent": 45.0
+ }
+}

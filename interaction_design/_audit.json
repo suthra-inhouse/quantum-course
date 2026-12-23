@@ -1,0 +1,566 @@
+{
+ "classes": {
+  "B1_01": {
+   "topics": 8,
+   "types": {
+    "mathematical_calculation": 5,
+    "visual_identification": 1,
+    "conceptual_understanding": 1,
+    "explain_in_your_own_words": 1
+   },
+   "longestSameTypeRun": 2,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 3
+  },
+  "B1_02": {
+   "topics": 9,
+   "types": {
+    "mathematical_calculation": 3,
+    "conceptual_understanding": 2,
+    "true_or_false": 2,
+    "explain_in_your_own_words": 1,
+    "predict_the_outcome": 1
+   },
+   "longestSameTypeRun": 2,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 3
+  },
+  "B1_03": {
+   "topics": 8,
+   "types": {
+    "mathematical_calculation": 1,
+    "conceptual_understanding": 2,
+    "true_or_false": 4,
+    "explain_in_your_own_words": 1
+   },
+   "longestSameTypeRun": 3,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 3
+  },
+  "B1_04": {
+   "topics": 7,
+   "types": {
+    "true_or_false": 3,
+    "explain_in_your_own_words": 1,
+    "predict_the_outcome": 1,
+    "conceptual_understanding": 1,
+    "mathematical_calculation": 1
+   },
+   "longestSameTypeRun": 2,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 2
+  },
+  "B2_01": {
+   "topics": 9,
+   "types": {
+    "mathematical_calculation": 3,
+    "true_or_false": 2,
+    "conceptual_understanding": 3,
+    "predict_the_outcome": 1
+   },
+   "longestSameTypeRun": 3,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 2
+  },
+  "B2_02": {
+   "topics": 9,
+   "types": {
+    "true_or_false": 3,
+    "mathematical_calculation": 2,
+    "conceptual_understanding": 3,
+    "explain_in_your_own_words": 1
+   },
+   "longestSameTypeRun": 2,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 3
+  },
+  "B3_01": {
+   "topics": 8,
+   "types": {
+    "conceptual_understanding": 4,
+    "explain_in_your_own_words": 1,
+    "predict_the_outcome": 1,
+    "true_or_false": 2
+   },
+   "longestSameTypeRun": 2,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 3
+  },
+  "B3_02": {
+   "topics": 9,
+   "types": {
+    "true_or_false": 1,
+    "explain_in_your_own_words": 1,
+    "predict_the_outcome": 3,
+    "mathematical_calculation": 1,
+    "conceptual_understanding": 3
+   },
+   "longestSameTypeRun": 3,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 3
+  },
+  "B3_03": {
+   "topics": 8,
+   "types": {
+    "predict_the_outcome": 2,
+    "true_or_false": 1,
+    "conceptual_understanding": 2,
+    "explain_in_your_own_words": 2,
+    "practical_application": 1
+   },
+   "longestSameTypeRun": 1,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 3
+  },
+  "B4_01": {
+   "topics": 6,
+   "types": {
+    "compare_and_contrast": 1,
+    "find_the_mistake": 1,
+    "true_or_false": 2,
+    "mathematical_calculation": 1,
+    "explain_in_your_own_words": 1
+   },
+   "longestSameTypeRun": 1,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 3
+  },
+  "B4_02": {
+   "topics": 9,
+   "types": {
+    "fill_in_the_blank": 1,
+    "mathematical_calculation": 2,
+    "visual_identification": 1,
+    "predict_the_outcome": 3,
+    "explain_in_your_own_words": 1,
+    "practical_application": 1
+   },
+   "longestSameTypeRun": 2,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 2
+  },
+  "B4_03": {
+   "topics": 10,
+   "types": {
+    "compare_and_contrast": 1,
+    "true_or_false": 1,
+    "practical_application": 1,
+    "predict_the_outcome": 4,
+    "visual_identification": 1,
+    "mathematical_calculation": 1,
+    "conceptual_understanding": 1
+   },
+   "longestSameTypeRun": 2,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 3
+  },
+  "B4_04": {
+   "topics": 6,
+   "types": {
+    "true_or_false": 1,
+    "compare_and_contrast": 1,
+    "predict_the_outcome": 2,
+    "explain_in_your_own_words": 1,
+    "conceptual_understanding": 1
+   },
+   "longestSameTypeRun": 2,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 3
+  },
+  "B5_01": {
+   "topics": 8,
+   "types": {
+    "conceptual_understanding": 1,
+    "visual_identification": 1,
+    "practical_application": 1,
+    "predict_the_outcome": 1,
+    "compare_and_contrast": 2,
+    "circuit_interpretation": 2
+   },
+   "longestSameTypeRun": 2,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 3
+  },
+  "B5_02": {
+   "topics": 8,
+   "types": {
+    "practical_application": 2,
+    "mathematical_calculation": 1,
+    "conceptual_understanding": 2,
+    "predict_the_outcome": 2,
+    "explain_in_your_own_words": 1
+   },
+   "longestSameTypeRun": 1,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 3
+  },
+  "B5_03": {
+   "topics": 9,
+   "types": {
+    "true_or_false": 1,
+    "predict_the_outcome": 1,
+    "conceptual_understanding": 2,
+    "code_prediction": 2,
+    "mathematical_calculation": 1,
+    "explain_in_your_own_words": 1,
+    "find_the_mistake": 1
+   },
+   "longestSameTypeRun": 1,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 2
+  },
+  "B6_01": {
+   "topics": 9,
+   "types": {
+    "quick_recall": 1,
+    "predict_the_outcome": 2,
+    "explain_in_your_own_words": 2,
+    "mathematical_calculation": 2,
+    "conceptual_understanding": 2
+   },
+   "longestSameTypeRun": 1,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 2
+  },
+  "B6_02": {
+   "topics": 10,
+   "types": {
+    "conceptual_understanding": 2,
+    "compare_and_contrast": 2,
+    "mathematical_calculation": 2,
+    "explain_in_your_own_words": 2,
+    "predict_the_outcome": 2
+   },
+   "longestSameTypeRun": 2,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 1
+  },
+  "B6_03": {
+   "topics": 9,
+   "types": {
+    "true_or_false": 1,
+    "conceptual_understanding": 3,
+    "code_prediction": 1,
+    "compare_and_contrast": 1,
+    "predict_the_outcome": 2,
+    "find_the_mistake": 1
+   },
+   "longestSameTypeRun": 1,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 3
+  },
+  "B7_01": {
+   "topics": 9,
+   "types": {
+    "fill_in_the_blank": 1,
+    "mathematical_calculation": 2,
+    "true_or_false": 1,
+    "find_the_mistake": 1,
+    "predict_the_outcome": 2,
+    "conceptual_understanding": 1,
+    "explain_in_your_own_words": 1
+   },
+   "longestSameTypeRun": 2,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 3
+  },
+  "B7_02": {
+   "topics": 9,
+   "types": {
+    "predict_the_outcome": 2,
+    "explain_in_your_own_words": 2,
+    "compare_and_contrast": 1,
+    "true_or_false": 2,
+    "conceptual_understanding": 1,
+    "mathematical_calculation": 1
+   },
+   "longestSameTypeRun": 1,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 2
+  },
+  "B7_03": {
+   "topics": 9,
+   "types": {
+    "predict_the_outcome": 3,
+    "explain_in_your_own_words": 2,
+    "practical_application": 1,
+    "mathematical_calculation": 1,
+    "conceptual_understanding": 1,
+    "true_or_false": 1
+   },
+   "longestSameTypeRun": 1,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 3
+  },
+  "B8_01": {
+   "topics": 9,
+   "types": {
+    "practical_application": 2,
+    "predict_the_outcome": 2,
+    "mathematical_calculation": 1,
+    "circuit_interpretation": 1,
+    "explain_in_your_own_words": 1,
+    "conceptual_understanding": 2
+   },
+   "longestSameTypeRun": 2,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 3
+  },
+  "B8_02": {
+   "topics": 10,
+   "types": {
+    "conceptual_understanding": 2,
+    "mathematical_calculation": 3,
+    "true_or_false": 1,
+    "predict_the_outcome": 2,
+    "explain_in_your_own_words": 1,
+    "practical_application": 1
+   },
+   "longestSameTypeRun": 1,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 2
+  },
+  "B8_03": {
+   "topics": 9,
+   "types": {
+    "practical_application": 2,
+    "mathematical_calculation": 1,
+    "conceptual_understanding": 2,
+    "predict_the_outcome": 2,
+    "explain_in_your_own_words": 1,
+    "circuit_interpretation": 1
+   },
+   "longestSameTypeRun": 2,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 2
+  },
+  "B9_01": {
+   "topics": 9,
+   "types": {
+    "mathematical_calculation": 2,
+    "circuit_interpretation": 1,
+    "conceptual_understanding": 2,
+    "compare_and_contrast": 2,
+    "predict_the_outcome": 1,
+    "explain_in_your_own_words": 1
+   },
+   "longestSameTypeRun": 1,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 3
+  },
+  "B9_02": {
+   "topics": 9,
+   "types": {
+    "conceptual_understanding": 3,
+    "explain_in_your_own_words": 1,
+    "practical_application": 1,
+    "circuit_interpretation": 1,
+    "predict_the_outcome": 2,
+    "compare_and_contrast": 1
+   },
+   "longestSameTypeRun": 2,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 3
+  },
+  "B9_03": {
+   "topics": 9,
+   "types": {
+    "fill_in_the_blank": 1,
+    "conceptual_understanding": 3,
+    "predict_the_outcome": 2,
+    "mathematical_calculation": 2,
+    "practical_application": 1
+   },
+   "longestSameTypeRun": 2,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 3
+  },
+  "B10_01": {
+   "topics": 9,
+   "types": {
+    "code_debugging": 3,
+    "explain_in_your_own_words": 2,
+    "code_prediction": 2,
+    "practical_application": 1,
+    "predict_the_outcome": 1
+   },
+   "longestSameTypeRun": 1,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 3
+  },
+  "B10_02": {
+   "topics": 9,
+   "types": {
+    "mathematical_calculation": 2,
+    "explain_in_your_own_words": 2,
+    "practical_application": 2,
+    "compare_and_contrast": 1,
+    "conceptual_understanding": 1,
+    "predict_the_outcome": 1
+   },
+   "longestSameTypeRun": 2,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 3
+  },
+  "B10_03": {
+   "topics": 9,
+   "types": {
+    "code_prediction": 4,
+    "fill_in_the_blank": 1,
+    "visual_identification": 1,
+    "explain_in_your_own_words": 1,
+    "conceptual_understanding": 1,
+    "practical_application": 1
+   },
+   "longestSameTypeRun": 2,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 3
+  },
+  "B11_01": {
+   "topics": 10,
+   "types": {
+    "explain_in_your_own_words": 1,
+    "circuit_interpretation": 3,
+    "true_or_false": 1,
+    "conceptual_understanding": 2,
+    "visual_identification": 1,
+    "practical_application": 2
+   },
+   "longestSameTypeRun": 1,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 2
+  },
+  "B11_02": {
+   "topics": 10,
+   "types": {
+    "conceptual_understanding": 4,
+    "code_prediction": 1,
+    "explain_in_your_own_words": 1,
+    "predict_the_outcome": 2,
+    "true_or_false": 1,
+    "mathematical_calculation": 1
+   },
+   "longestSameTypeRun": 3,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 2
+  },
+  "B11_03": {
+   "topics": 6,
+   "types": {
+    "compare_and_contrast": 1,
+    "explain_in_your_own_words": 1,
+    "mathematical_calculation": 1,
+    "predict_the_outcome": 1,
+    "find_the_mistake": 1,
+    "circuit_interpretation": 1
+   },
+   "longestSameTypeRun": 1,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 3
+  },
+  "B12_01": {
+   "topics": 9,
+   "types": {
+    "explain_in_your_own_words": 2,
+    "practical_application": 1,
+    "circuit_interpretation": 2,
+    "mathematical_calculation": 1,
+    "predict_the_outcome": 1,
+    "conceptual_understanding": 2
+   },
+   "longestSameTypeRun": 1,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 2
+  },
+  "B12_02": {
+   "topics": 9,
+   "types": {
+    "predict_the_outcome": 2,
+    "circuit_interpretation": 1,
+    "quick_recall": 1,
+    "true_or_false": 1,
+    "mathematical_calculation": 1,
+    "practical_application": 1,
+    "compare_and_contrast": 1,
+    "conceptual_understanding": 1
+   },
+   "longestSameTypeRun": 1,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 3
+  },
+  "B12_03": {
+   "topics": 9,
+   "types": {
+    "conceptual_understanding": 4,
+    "true_or_false": 1,
+    "predict_the_outcome": 1,
+    "mathematical_calculation": 1,
+    "compare_and_contrast": 1,
+    "practical_application": 1
+   },
+   "longestSameTypeRun": 1,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 3
+  },
+  "B12_04": {
+   "topics": 9,
+   "types": {
+    "conceptual_understanding": 4,
+    "practical_application": 1,
+    "true_or_false": 1,
+    "predict_the_outcome": 1,
+    "explain_in_your_own_words": 2
+   },
+   "longestSameTypeRun": 2,
+   "videoPresent": true,
+   "misconceptionsListed": 3,
+   "misconceptionsPlaced": 3
+  }
+ },
+ "totals": {},
+ "flags": [],
+ "equationFailures": [],
+ "sourceDrift": {},
+ "speech": {
+  "wordsPerMinute": 133.3,
+  "from": "all 38 cue files (speech time only, pauses excluded)"
+ },
+ "bank": 368
+}
