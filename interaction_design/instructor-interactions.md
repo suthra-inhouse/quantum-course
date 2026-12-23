@@ -204,7 +204,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that superposition is something mysterious rather than adding vectors. That idea is not correct. ✱
 - *Spoken (summary):* So, remember: A linear combination of basis states is a superposition.
 - *Spoken (transition):* Keep this in mind as we move on to Basis and Independence.
-- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
+- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. yes/no verdict added in front of the last step by the reviewer (taken from the lesson's answer sentences)
 
 ### Topic: Basis and Independence
 
@@ -294,15 +294,15 @@ Placement: after seg_01_s1 (title), before the class objectives.
 
 #### 2. Cumulative challenge
 
-`B1_02.END.Q1` · True or false · video 12:14.21-12:33.33 (question at 12:14.21) · scene `seg_11_s2` · Slide 33, Slide 34
+`B1_02.END.Q1` · Mathematical calculation · video 12:14.21-12:33.33 (question at 12:14.21) · scene `seg_11_s2` · Slide 33, Slide 34
 
 - *Spoken:* ✱ Here is your end-of-class challenge. Can you normalise the vector one, i?
 - *Card:* Normalise [1, i]
-- **Hold 8 s** (today: 0.0 s)
+- **Hold 15 s** (today: 0.0 s)
 - *Spoken (reveal):* Here is the reasoning. With conjugation, its inner product with itself is one plus minus i times i, which is one plus one, two. So the normalised vector is one, i, over root two.
 - *Answer shown:* ⟨v|v⟩ = 1·1 + (−i)·i = 1 + 1 = 2 · Normalised: [1, i]/√2
 - *Spoken:* If you reached this answer, well done.
-- *Verification:* recomputed automatically: 2 on-screen equation(s); final answer also checked by the reviewer. no spoken question in the video (spoken as an instruction ('Quick check: normalise...'), so no thinking hold was given); question rewritten from the lesson's own sentence
+- *Verification:* recomputed automatically: 2 on-screen equation(s); final answer also checked by the reviewer. no spoken question in the video (spoken as an instruction ('Quick check: normalise...'), so no thinking hold was given); question rewritten from the lesson's own sentence type corrected by the reviewer to 'Mathematical calculation' (a task, not a yes/no question)
 
 3. **Application (Pause and solve, take-home):** Practise: is [1, i]/√2 orthogonal to [1, −i]/√2?  
    The video sets this as practice and gives no answer. Revealing an answer would need a worked solution that is not in the source: author it and have it reviewed, or keep it as take-home work.
@@ -389,7 +389,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that any matrix can act on a quantum state. That idea is not correct. ✱
 - *Summary on screen:* X passes; [[1,1],[0,1]] fails (spoken form still to be written)
 - *Spoken (transition):* Our next topic: Unitaries Keep Length.
-- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
+- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. yes/no verdict added in front of the last step by the reviewer (taken from the lesson's answer sentences)
 
 ### Topic: Unitaries Keep Length
 
@@ -415,7 +415,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - *Answer shown:* S = [[1, 0], [0, i]] · S† = [[1, 0], [0, −i]] · S† ≠ S: unitary, but not Hermitian
 - *Spoken (summary):* The key point: Hermitian matrices represent measurable quantities: observables.
 - *Spoken (transition):* Next up: The Pauli Matrices Do Both.
-- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
+- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. yes/no verdict added in front of the last step by the reviewer (taken from the lesson's answer sentences)
 
 ### Topic: The Pauli Matrices Do Both
 
@@ -477,16 +477,17 @@ Placement: after seg_01_s1 (title), before the class objectives.
 
 ### Topic: Finding Eigenvalues
 
-`B1_04.seg_03.Q1` · True or false · video 2:48.00-3:16.72 (question at 2:48.00) · scene `seg_03_s3` · Slide 58, Slide 59
+`B1_04.seg_03.Q1` · Mathematical calculation · video 2:48.00-3:16.72 (question at 2:48.00) · scene `seg_03_s3` · Slide 58, Slide 59
 
-- *Spoken:* Here is a yes-or-no question. Can you find the eigenvalues of Pauli Z using the exact same characteristic determinant method?
+- *Spoken:* Work this one out yourself first. Can you find the eigenvalues of Pauli Z using the exact same characteristic determinant method?
 - *Card:* Eigenvalues of Z?
-- **Hold 8 s** (today: 4.6 s)
+- **Hold 15 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's work through it together. Subtracting lambda gives one minus lambda, and minus one minus lambda, on the diagonal. The determinant is their product. It is zero when lambda is one or minus one, matching what we found directly.
 - *Answer shown:* Z − λI = [[1 − λ, 0], [0, −1 − λ]] · det = (1 − λ)(−1 − λ) − 0 · Zero when λ = 1 or λ = −1
+- *Spoken:* If you chose something else, compare your reasoning with these steps.
 - *Summary on screen:* det(A − λI) = 0 (spoken form still to be written)
 - *Spoken (transition):* Our next topic: Finding Eigenvectors.
-- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
+- *Verification:* re-derived by hand by the reviewer from the stated data (2026-12-23). type corrected by the reviewer to 'Mathematical calculation' (a task, not a yes/no question)
 
 ### Topic: Finding Eigenvectors
 
@@ -586,10 +587,10 @@ Placement: B1_04: after the end-of-class challenge, before the outro.
 - **Hold:** invite the viewer to pause; keep the list on screen for 30 s.
 - *Spoken (reveal):* Let's check them one at a time.
 
-1. |3 + 4i| = ? → **|3 + 4i| = √25 = 5** (from `B1_01.END.Q1`)
-2. Normalise [1, i] → **Normalised: [1, i]/√2** (from `B1_02.END.Q1`)
-3. Z then X on |0⟩:  product?  result? → **Z|0⟩ = |0⟩, then X|0⟩ = |1⟩** (from `B1_03.END.Q1`)
-4. [0.6, 0.8] ⊗ [1, 0] = ? → **0.8 × [1, 0] = 0.8, 0 → [0.6, 0, 0.8, 0]** (from `B1_04.END.Q1`)
+1. |3 + 4i| = ? → **|3 + 4i| = √25 = 5** (from `B1_01.END.Q1`). *Spoken answer:* Square three and four to get nine and sixteen, summing to twenty-five. The square root is five.
+2. Normalise [1, i] → **Normalised: [1, i]/√2** (from `B1_02.END.Q1`). *Spoken answer:* With conjugation, its inner product with itself is one plus minus i times i, which is one plus one, two. So the normalised vector is one, i, over root two.
+3. Z then X on |0⟩:  product?  result? → **Z|0⟩ = |0⟩, then X|0⟩ = |1⟩** (from `B1_03.END.Q1`). *Spoken answer:* The product is X times Z. Z leaves ket zero unchanged, and then X turns it into ket one.
+4. [0.6, 0.8] ⊗ [1, 0] = ? → **0.8 × [1, 0] = 0.8, 0 → [0.6, 0, 0.8, 0]** (from `B1_04.END.Q1`). *Spoken answer:* Zero point six times the second vector gives zero point six, zero. Zero point eight times it gives zero point eight, zero. So the answer is zero point six, zero, zero point eight, zero.
 
 *Note:* items reuse each class's end-of-class question; the last class's own question is asked minutes earlier, so it is listed but may be dropped.
 
@@ -647,7 +648,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - *Answer shown:* Squared amplitudes: 0.36 + 0.36 + 0.16 + 0.04 · Total sum = 0.92, which is not 1 · Invalid state: normalisation failed
 - *Spoken (summary):* The takeaway: All outcomes add to 1.
 - *Spoken (transition):* Our next topic: Independence.
-- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
+- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. yes/no verdict added in front of the last step by the reviewer (taken from the lesson's answer sentences)
 
 ### Topic: Independence
 
@@ -730,7 +731,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - *Answer shown:* No: Z and X do not commute, requiring different bases · Measure each term in its own dedicated batch of runs · Linearity safely recombines the sampled averages
 - *Spoken (summary):* The key point: Different terms may need different measurements.
 - *Spoken (transition):* Let's bring everything from this class together.
-- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
+- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. yes/no verdict added in front of the last step by the reviewer (taken from the lesson's answer sentences)
 
 ### End of class
 
@@ -777,7 +778,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - *Answer shown:* Strong evidence moves the posterior far from the prior · Weak evidence moves it only a little · Both prior and data always contribute
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that a measured 1 means the qubit really was 1. That idea is not correct. ✱
 - *Spoken (transition):* Next: Computing the Evidence.
-- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. no spoken question in the video (question and answer were voiced as one cue ('...same amount? No.'): ttsTool.ts splitSentences merges fragments under 3 words into the previous sentence); question rewritten from the lesson's own sentence
+- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. no spoken question in the video (question and answer were voiced as one cue ('...same amount? No.'): ttsTool.ts splitSentences merges fragments under 3 words into the previous sentence); question rewritten from the lesson's own sentence yes/no verdict added in front of the last step by the reviewer (taken from the lesson's answer sentences)
 
 ### Topic: Computing the Evidence
 
@@ -830,7 +831,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - *Answer shown:* Ten shots are very few · Chance alone easily gives 7 of 10 · Run more shots before deciding
 - *Summary on screen:* One run = one shot (spoken form still to be written)
 - *Spoken (transition):* Next: Two Kinds of Error.
-- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
+- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. yes/no verdict added in front of the last step by the reviewer (taken from the lesson's answer sentences)
 
 ### Topic: Two Kinds of Error
 
@@ -856,7 +857,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - *Spoken (reveal):* Let's see. The interval runs from zero point four seven five to zero point five three nine. Zero point five five lies outside it, so it is unlikely. That is why we always report results with their error bar.
 - *Answer shown:* The interval is [0.475, 0.539] · 0.55 lies outside it · So 0.55 is unlikely: report '0.507 ± 0.016'
 - *Spoken (transition):* Keep this in mind as we move on to The Square-Root Law.
-- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
+- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. yes/no verdict added in front of the last step by the reviewer (taken from the lesson's answer sentences)
 
 ### Topic: The Square-Root Law
 
@@ -914,8 +915,8 @@ Placement: B2_02: after the end-of-class challenge, before the outro.
 - **Hold:** invite the viewer to pause; keep the list on screen for 30 s.
 - *Spoken (reveal):* Let's check them one at a time.
 
-1. P(0) = 0.3:  ⟨Z⟩ = ?   Var = ? → **Var = 1 − (−0.4)² = 1 − 0.16 = 0.84** (from `B2_01.END.Q1`)
-2. p = 0.5, N = 2,500:  SE = ? → **√0.0001 = 0.01** (from `B2_02.END.Q1`)
+1. P(0) = 0.3:  ⟨Z⟩ = ?   Var = ? → **Var = 1 − (−0.4)² = 1 − 0.16 = 0.84** (from `B2_01.END.Q1`). *Spoken answer:* The probability of one is zero point seven, giving an expectation of minus zero point four. The variance is one minus minus zero point four squared, which gives zero point eight four.
+2. p = 0.5, N = 2,500:  SE = ? → **√0.0001 = 0.01** (from `B2_02.END.Q1`). *Spoken answer:* Zero point two five divided by two thousand five hundred is zero point zero zero zero one. Its square root is zero point zero one.
 
 *Note:* items reuse each class's end-of-class question; the last class's own question is asked minutes earlier, so it is listed but may be dropped.
 
@@ -948,17 +949,18 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 
 ### Topic: The Photoelectric Effect
 
-`B3_01.seg_03.Q1` · Conceptual understanding · video 2:51.20-3:16.86 (question at 2:57.68) · scene `seg_03_s3` · Slide 126
+`B3_01.seg_03.Q1` · Multiple choice · video 2:51.20-3:16.86 (question at 2:57.68) · scene `seg_03_s3` · Slide 126
 
-- *Spoken:* Let's check that this idea is clear. Suppose blue light is above a metal's threshold frequency and red light is below it. Which one ejects electrons: dim blue or intense red?
+- *Spoken:* Which of the two is right? Decide first. Suppose blue light is above a metal's threshold frequency and red light is below it. Which one ejects electrons: dim blue or intense red?
 - *Card:* Dim blue light or very bright red light?
 - **Hold 10 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's check. Each red photon is too weak, however many arrive. So only the dim blue light ejects electrons.
 - *Answer shown:* Suppose blue is above the metal's threshold, red below · Each red photon is too weak, however many arrive · Only the dim blue light ejects electrons
+- *Spoken:* If you got that, nicely done.
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that brighter light gives each photon more energy. That idea is not correct. ✱
 - *Spoken (summary):* Keep this in mind: Electrons are ejected only above a threshold frequency.
 - *Spoken (transition):* Next: Discrete Energy Levels.
-- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
+- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. multiple choice: both options are the ones named in the question itself
 
 ### Topic: Discrete Energy Levels
 
@@ -1039,7 +1041,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that adding another path can only make an outcome more likely. That idea is not correct. ✱
 - *Spoken (summary):* So, remember: Afterwards the superposition is gone.
 - *Spoken (transition):* Now let's pull the whole class together.
-- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
+- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. yes/no verdict added in front of the last step by the reviewer (taken from the lesson's answer sentences)
 
 ### End of class
 
@@ -1369,9 +1371,9 @@ Placement: B3_03: after the end-of-class challenge, before the outro.
 - **Hold:** invite the viewer to pause; keep the list on screen for 30 s.
 - *Spoken (reveal):* Let's check them one at a time.
 
-1. Paths with amplitudes 0.5 and 0.5:  P = ? → **P = 1² = 1** (from `B3_01.END.Q1`)
-2. 0.8|0⟩ + 0.6|1⟩ gives 1.  Next measurement? → **Result 1, with certainty** (from `B3_02.END.Q1`)
-3. ⟨Z⟩ = 0.8, ⟨Y⟩ = 0:  largest ⟨X⟩? → **⟨X⟩ ≤ 0.6** (from `B3_03.END.Q1`)
+1. Paths with amplitudes 0.5 and 0.5:  P = ? → **P = 1² = 1** (from `B3_01.END.Q1`). *Spoken answer:* Add first, to get one. Then square: the probability is one.
+2. 0.8|0⟩ + 0.6|1⟩ gives 1.  Next measurement? → **Result 1, with certainty** (from `B3_02.END.Q1`). *Spoken answer:* The state has collapsed to ket one. So the next result is one, with certainty.
+3. ⟨Z⟩ = 0.8, ⟨Y⟩ = 0:  largest ⟨X⟩? → **⟨X⟩ ≤ 0.6** (from `B3_03.END.Q1`). *Spoken answer:* Its square is at most one minus zero point six four, zero point three six. So it is at most zero point six.
 
 *Note:* items reuse each class's end-of-class question; the last class's own question is asked minutes earlier, so it is listed but may be dropped.
 
@@ -1428,7 +1430,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that any pair of amplitudes is a valid state. That idea is not correct. ✱
 - *Spoken (summary):* So, remember: A continuum of possible states.
 - *Spoken (transition):* Keep this in mind as we move on to Exponential Description Size.
-- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
+- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. yes/no verdict added in front of the last step by the reviewer (taken from the lesson's answer sentences)
 
 ### Topic: Exponential Description Size
 
@@ -1689,7 +1691,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - *Answer shown:* Check if they differ by one overall phase · Software often defines operations up to such a factor · Then they behave identically in every computation
 - *Summary on screen:* i·[0.6, 0.8] keeps 0.36 and 0.64 (spoken form still to be written)
 - *Spoken (transition):* Our next topic: Relative Phase Is Physical.
-- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
+- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. yes/no verdict added in front of the last step by the reviewer (taken from the lesson's answer sentences)
 
 ### Topic: Relative Phase Is Physical
 
@@ -1847,7 +1849,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - *Answer shown:* Only the magnitude counts · |0.8i| = |0.8| = 0.8 · Same odds as 0.8: the i is a phase
 - *Summary on screen:* P(outcome) = |amplitude|² (spoken form still to be written)
 - *Spoken (transition):* Next up: Counts Are Estimates.
-- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
+- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. yes/no verdict added in front of the last step by the reviewer (taken from the lesson's answer sentences)
 
 ### Topic: Counts Are Estimates
 
@@ -1948,10 +1950,10 @@ Placement: B4_04: after the end-of-class challenge, before the outro.
 - **Hold:** invite the viewer to pause; keep the list on screen for 30 s.
 - *Spoken (reveal):* Let's check them one at a time.
 
-1. α = 0.6:  |β| = ? → **|β| = 0.8** (from `B4_01.END.Q1`)
-2. ⟨1|+⟩ = ?   P(1) = ? → **P(1) = (1/√2)² = 0.5** (from `B4_02.END.Q1`)
-3. θ = 120°:  P(0) = ? → **cos²(60°) = 0.25** (from `B4_03.END.Q1`)
-4. 0.8|0⟩ − 0.6i|1⟩:  ones in 1000 shots? → **Expected ones ≈ 360** (from `B4_04.END.Q1`)
+1. α = 0.6:  |β| = ? → **|β| = 0.8** (from `B4_01.END.Q1`). *Spoken answer:* Its square must be one minus zero point three six, which is zero point six four. So the size of beta is zero point eight.
+2. ⟨1|+⟩ = ?   P(1) = ? → **P(1) = (1/√2)² = 0.5** (from `B4_02.END.Q1`). *Spoken answer:* The overlap is one over root two. Squared, that gives a probability of one half.
+3. θ = 120°:  P(0) = ? → **cos²(60°) = 0.25** (from `B4_03.END.Q1`). *Spoken answer:* Half the angle is sixty degrees. Cos squared of sixty degrees is zero point two five.
+4. 0.8|0⟩ − 0.6i|1⟩:  ones in 1000 shots? → **Expected ones ≈ 360** (from `B4_04.END.Q1`). *Spoken answer:* The magnitude squared is zero point three six. So expect about three hundred sixty ones.
 
 *Note:* items reuse each class's end-of-class question; the last class's own question is asked minutes earlier, so it is listed but may be dropped.
 
@@ -2114,16 +2116,17 @@ Placement: after seg_01_s1 (title), before the class objectives.
 
 ### Topic: Derivatives as Slopes
 
-`B5_02.seg_02.Q1` · Practical application · video 1:33.90-1:57.50 (question at 1:33.90) · scene `seg_02_s3` · Slide 105
+`B5_02.seg_02.Q1` · Multiple choice · video 1:33.90-1:57.50 (question at 1:33.90) · scene `seg_02_s3` · Slide 105
 
-- *Spoken:* Before we move on, let me ask you something. At x equal to minus one, should we increase or decrease x to go downhill?
+- *Spoken:* Two options: choose one before the reveal. At x equal to minus one, should we increase or decrease x to go downhill?
 - *Card:* At x = −1, which way is downhill?
-- **Hold 12 s** (today: 4.6 s)
+- **Hold 10 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's work through it together. The slope there is minus two, which is negative. That means the function falls as x increases. So we should increase x.
 - *Answer shown:* The slope is −2: negative · The function falls as x increases · So increase x to go downhill
+- *Spoken:* If you reached this answer, well done.
 - *Spoken (summary):* The takeaway: The derivative is the slope at a point.
 - *Spoken (transition):* Our next topic: Slopes of Sine and Cosine.
-- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
+- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. multiple choice: both options are the ones named in the question itself
 
 ### Topic: Slopes of Sine and Cosine
 
@@ -2268,7 +2271,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that better Big-O always means faster in practice. That idea is not correct. ✱
 - *Spoken (summary):* So, remember: Constants matter in practice.
 - *Spoken (transition):* Keep this in mind as we move on to P and NP.
-- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
+- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. yes/no verdict added in front of the last step by the reviewer (taken from the lesson's answer sentences)
 
 ### Topic: P and NP
 
@@ -2410,9 +2413,9 @@ Placement: B5_03: after the end-of-class challenge, before the outro.
 - **Hold:** invite the viewer to pause; keep the list on screen for 30 s.
 - *Spoken (reveal):* Let's check them one at a time.
 
-1. Toffoli on (1, 0, 1) = ? → **Target unchanged: (1, 0, 1)** (from `B5_01.END.Q1`)
-2. f = θ², θ = 2, η = 0.25:  next θ? → **θ = 2 − 0.25 × 4 = 1** (from `B5_02.END.Q1`)
-3. counts = {'0': 250, '1': 750}:  P(1) = ? → **P(1) = 750 / 1000 = 0.75** (from `B5_03.END.Q1`)
+1. Toffoli on (1, 0, 1) = ? → **Target unchanged: (1, 0, 1)** (from `B5_01.END.Q1`). *Spoken answer:* The product of the controls is one times zero, which is zero. So the target is unchanged, and the output is one, zero, one.
+2. f = θ², θ = 2, η = 0.25:  next θ? → **θ = 2 − 0.25 × 4 = 1** (from `B5_02.END.Q1`). *Spoken answer:* The slope at two is four. So the next value is two minus a quarter times four, which is one.
+3. counts = {'0': 250, '1': 750}:  P(1) = ? → **P(1) = 750 / 1000 = 0.75** (from `B5_03.END.Q1`). *Spoken answer:* The total is one thousand. So it is seven hundred fifty over a thousand, zero point seven five.
 
 *Note:* items reuse each class's end-of-class question; the last class's own question is asked minutes earlier, so it is listed but may be dropped.
 
@@ -2763,7 +2766,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - *Answer shown:* cos(π/2) = 0 on the diagonal · sin(π/2) = 1 off the diagonal · Phases: −e^(iπ) = 1 and e^(0) = 1, giving [[0,1],[1,0]]
 - *Summary on screen:* U(θ, φ, λ) is universal for one qubit (spoken form still to be written)
 - *Spoken (transition):* Our next topic: ZYZ Euler Decomposition.
-- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
+- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. yes/no verdict added in front of the last step by the reviewer (taken from the lesson's answer sentences)
 
 ### Topic: ZYZ Euler Decomposition
 
@@ -2905,9 +2908,9 @@ Placement: B6_03: after the end-of-class challenge, before the outro.
 - **Hold:** invite the viewer to pause; keep the list on screen for 30 s.
 - *Spoken (reveal):* Let's check them one at a time.
 
-1. H·X·H |+⟩ = ? → **Z|+⟩ = |−⟩** (from `B6_01.END.Q1`)
-2. Ry(θ)|0⟩ with P(1) = 0.5:  θ = ? → **θ = π/2** (from `B6_02.END.Q1`)
-3. After H: 600 zeros, 400 ones.  ⟨X⟩ = ? → **⟨X⟩ = 0.2** (from `B6_03.END.Q1`)
+1. H·X·H |+⟩ = ? → **Z|+⟩ = |−⟩** (from `B6_01.END.Q1`). *Spoken answer:* First, H X H equals Z. And Z turns ket plus into ket minus.
+2. Ry(θ)|0⟩ with P(1) = 0.5:  θ = ? → **θ = π/2** (from `B6_02.END.Q1`). *Spoken answer:* We need sin squared of half theta to be one half, so half theta is pi over four. Therefore theta is pi over two.
+3. After H: 600 zeros, 400 ones.  ⟨X⟩ = ? → **⟨X⟩ = 0.2** (from `B6_03.END.Q1`). *Spoken answer:* The probabilities are zero point six and zero point four. So the X average is zero point two.
 
 *Note:* items reuse each class's end-of-class question; the last class's own question is asked minutes earlier, so it is listed but may be dropped.
 
@@ -2978,7 +2981,7 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 - *Answer shown:* That matrix is 2ⁿ × 2ⁿ: enormous · Simulators update only the affected amplitudes · Far cheaper, same result
 - *Spoken (summary):* The key point: A gate on one qubit is U with identities elsewhere.
 - *Spoken (transition):* Next up: Bit-Ordering Conventions.
-- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
+- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. yes/no verdict added in front of the last step by the reviewer (taken from the lesson's answer sentences)
 
 ### Topic: Bit-Ordering Conventions
 
@@ -3024,17 +3027,17 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 
 ### Topic: The ad = bc Test
 
-`B7_01.seg_09.Q1` · Predict the outcome · video 8:42.28-9:05.43 (question at 8:42.28) · scene `seg_09_s3` · Slide 366, Slide 367
+`B7_01.seg_09.Q1` · Multiple choice · video 8:42.28-9:05.43 (question at 8:42.28) · scene `seg_09_s3` · Slide 366, Slide 367
 
-- *Spoken:* Here is a prediction for you to make. Is this state, with a minus sign on one one, a product or entangled?
+- *Spoken:* Which of the two is right? Decide first. Is this state, with a minus sign on one one, a product or entangled?
 - *Card:* (|00⟩ + |01⟩ + |10⟩ − |11⟩)/2
-- **Hold 12 s** (today: 4.6 s)
+- **Hold 10 s** (today: 4.6 s)
 - *Spoken (reveal):* Here is the reasoning. Here a d is minus one quarter. And b c is plus one quarter. They differ, so one sign change made it entangled.
 - *Answer shown:* ad = 1/2 × (−1/2) = −1/4 · bc = 1/2 × 1/2 = 1/4 · −1/4 ≠ 1/4: entangled
 - *Spoken:* If you got that, nicely done.
 - *Summary on screen:* Product exactly when ad = bc (spoken form still to be written)
 - *Spoken (transition):* Next up: Creating Entanglement.
-- *Verification:* recomputed automatically: 2 on-screen equation(s); final answer also checked by the reviewer.
+- *Verification:* recomputed automatically: 2 on-screen equation(s); final answer also checked by the reviewer. multiple choice: both options are the ones named in the question itself
 
 ### Topic: Creating Entanglement
 
@@ -3055,15 +3058,15 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 
 #### 2. Cumulative challenge
 
-`B7_01.END.Q1` · True or false · video 10:34.62-10:51.87 (question at 10:34.62) · scene `seg_11_s2` · Slide 366, Slide 367
+`B7_01.END.Q1` · Multiple choice · video 10:34.62-10:51.87 (question at 10:34.62) · scene `seg_11_s2` · Slide 366, Slide 367
 
 - *Spoken:* Here is your end-of-class challenge. Quick check: is ket zero one minus ket one zero, over root two, a product or entangled?
 - *Card:* (|01⟩ − |10⟩)/√2:  product or entangled?
-- **Hold 8 s** (today: 0.65 s)
+- **Hold 10 s** (today: 0.65 s)
 - *Spoken (reveal):* Let's work through it together. Here a d is zero, while b c is minus one half. They differ, so the state is entangled.
 - *Answer shown:* ad = 0, bc = −1/2 · ad ≠ bc: entangled
 - *Spoken:* If that matches your answer, great.
-- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
+- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. multiple choice: both options are the ones named in the question itself
 
 3. **Application (Pause and solve, take-home):** Practise: build the Bell state in NumPy, as in Module B5, and print its probabilities  
    The video sets this as practice and gives no answer. Revealing an answer would need a worked solution that is not in the source: author it and have it reviewed, or keep it as take-home work.
@@ -3148,7 +3151,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - *Answer shown:* Sending a qubit state (Module B11) · Sending two bits in one qubit (Module B11) · Linking distant pairs (Module B11)
 - *Spoken (summary):* The key point: CNOT then H maps each Bell state to a bit pair.
 - *Spoken (transition):* Next up: Local Hidden Variables.
-- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
+- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. correct answer restated by the reviewer: the last step answers a different sub-question
 
 ### Topic: Local Hidden Variables
 
@@ -3189,7 +3192,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that each qubit of a Bell pair has its own hidden answer. That idea is not correct. ✱
 - *Spoken (summary):* Keep this in mind: Loophole-free tests in 2015.
 - *Spoken (transition):* Next: Running the CHSH Experiment.
-- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
+- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. yes/no verdict added in front of the last step by the reviewer (taken from the lesson's answer sentences)
 
 ### Topic: Running the CHSH Experiment
 
@@ -3218,7 +3221,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - *Spoken (reveal):* Let's see. It is not above two. So a classical model could still explain it, and the test is inconclusive.
 - *Answer shown:* 1.9 is not above 2 · A classical model could explain it
 - *Spoken:* If you got that, nicely done.
-- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
+- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. yes/no verdict added in front of the last step by the reviewer (taken from the lesson's answer sentences)
 
 3. **Application (Pause and solve, take-home):** Practise: build all four Bell states and decode them with a Bell measurement  
    The video sets this as practice and gives no answer. Revealing an answer would need a worked solution that is not in the source: author it and have it reviewed, or keep it as take-home work.
@@ -3360,7 +3363,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that measuring Alice's qubit changes what Bob sees on his own. That idea is not correct. ✱
 - *Spoken (summary):* Keep this in mind: Correlations appear only after classical comparison.
 - *Spoken (transition):* Now let's pull the whole class together.
-- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
+- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. yes/no verdict added in front of the last step by the reviewer (taken from the lesson's answer sentences)
 
 ### End of class
 
@@ -3391,9 +3394,9 @@ Placement: B7_03: after the end-of-class challenge, before the outro.
 - **Hold:** invite the viewer to pause; keep the list on screen for 30 s.
 - *Spoken (reveal):* Let's check them one at a time.
 
-1. (|01⟩ − |10⟩)/√2:  product or entangled? → **ad ≠ bc: entangled** (from `B7_01.END.Q1`)
-2. Measured S = 1.9 ± 0.05.  Entangled? → **A classical model could explain it** (from `B7_02.END.Q1`)
-3. (|00⟩ + |10⟩ + |11⟩)/√3:  first = 1? → **Second qubit: (|0⟩ + |1⟩)/√2** (from `B7_03.END.Q1`)
+1. (|01⟩ − |10⟩)/√2:  product or entangled? → **ad ≠ bc: entangled** (from `B7_01.END.Q1`). *Spoken answer:* Here a d is zero, while b c is minus one half. They differ, so the state is entangled.
+2. Measured S = 1.9 ± 0.05.  Entangled? → **No: A classical model could explain it** (from `B7_02.END.Q1`). *Spoken answer:* It is not above two. So a classical model could still explain it, and the test is inconclusive.
+3. (|00⟩ + |10⟩ + |11⟩)/√3:  first = 1? → **Second qubit: (|0⟩ + |1⟩)/√2** (from `B7_03.END.Q1`). *Spoken answer:* Two terms match, so the chance is two thirds. The second qubit is left in ket plus.
 
 *Note:* items reuse each class's end-of-class question; the last class's own question is asked minutes earlier, so it is listed but may be dropped.
 
@@ -3604,7 +3607,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that an expectation value is a result you can get in one shot. That idea is not correct. ✱
 - *Spoken (summary):* Keep this in mind: Rotate first for X or Y.
 - *Spoken (transition):* Next: Parity Observables.
-- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
+- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. yes/no verdict added in front of the last step by the reviewer (taken from the lesson's answer sentences)
 
 ### Topic: Parity Observables
 
@@ -3689,17 +3692,18 @@ Placement: after seg_01_s1 (title), before the class objectives.
 
 ### Topic: Fragile versus Robust
 
-`B8_02.seg_11.Q1` · Practical application · video 10:44.24-11:11.20 (question at 10:49.54) · scene `seg_11_s3` · Slide 441
+`B8_02.seg_11.Q1` · Multiple choice · video 10:44.24-11:11.20 (question at 10:49.54) · scene `seg_11_s3` · Slide 441
 
-- *Spoken:* Here is a question for you. a network expects to lose photons now and then. Should it share GHZ or W states?
+- *Spoken:* Two options: choose one before the reveal. a network expects to lose photons now and then. Should it share GHZ or W states?
 - *Card:* A network may lose a photon. GHZ or W?
-- **Hold 12 s** (today: 4.6 s)
+- **Hold 10 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's work through it together. Losing a GHZ qubit destroys all the entanglement. Losing a W qubit still leaves an entangled pair. So choose W.
 - *Answer shown:* Losing a GHZ qubit destroys the entanglement · Losing a W qubit leaves pairs entangled · Choose W
+- *Spoken:* If your answer was different, look for the step where it changed.
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that all three-qubit entangled states are alike. That idea is not correct. ✱
 - *Spoken (summary):* The takeaway: Measuring a GHZ qubit leaves a product state; W stays entangled.
 - *Spoken (transition):* Time to review what we covered.
-- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
+- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. multiple choice: both options are the ones named in the question itself
 
 ### End of class
 
@@ -3882,9 +3886,9 @@ Placement: B8_03: after the end-of-class challenge, before the outro.
 - **Hold:** invite the viewer to pause; keep the list on screen for 30 s.
 - *Spoken (reveal):* Let's check them one at a time.
 
-1. CNOT · (|0⟩ + |1⟩)/√2 ⊗ |1⟩ = ? → **Result: (|01⟩ + |10⟩)/√2 = |Ψ⁺⟩** (from `B8_01.END.Q1`)
-2. 00: 400, 01: 100, 10: 100, 11: 400.  ⟨Z⊗Z⟩ = ? → **(800 − 200)/1000 = 0.6** (from `B8_02.END.Q1`)
-3. |+⟩|+⟩ → CNOT → H on control → ? → **Control stays |+⟩, so H gives 0** (from `B8_03.END.Q1`)
+1. CNOT · (|0⟩ + |1⟩)/√2 ⊗ |1⟩ = ? → **Result: (|01⟩ + |10⟩)/√2 = |Ψ⁺⟩** (from `B8_01.END.Q1`). *Spoken answer:* Zero one stays zero one, and one one becomes one zero. The result is the Bell state psi plus.
+2. 00: 400, 01: 100, 10: 100, 11: 400.  ⟨Z⊗Z⟩ = ? → **(800 − 200)/1000 = 0.6** (from `B8_02.END.Q1`). *Spoken answer:* Even parity gives eight hundred, odd gives two hundred. So Z Z is six hundred over a thousand, zero point six.
+3. |+⟩|+⟩ → CNOT → H on control → ? → **Control stays |+⟩, so H gives 0** (from `B8_03.END.Q1`). *Spoken answer:* X leaves ket plus unchanged, with eigenvalue plus one. So no sign is kicked back, and the control reads zero.
 
 *Note:* items reuse each class's end-of-class question; the last class's own question is asked minutes earlier, so it is listed but may be dropped.
 
@@ -4366,9 +4370,9 @@ Placement: B9_03: after the end-of-class challenge, before the outro.
 - **Hold:** invite the viewer to pause; keep the list on screen for 30 s.
 - *Spoken (reveal):* Let's check them one at a time.
 
-1. H on q0, then CNOT, then Z on q1:  U = ? → **U = (I ⊗ Z) · CNOT · (H ⊗ I)** (from `B9_01.END.Q1`)
-2. 100 two-qubit gates, ε = 1%:  P ≈ ? → **≈ 0.37** (from `B9_02.END.Q1`)
-3. H = Z₁Z₂ − Z₁:  which state is lowest? → **|01⟩: energy −1 − 1 = −2, lowest** (from `B9_03.END.Q1`)
+1. H on q0, then CNOT, then Z on q1:  U = ? → **U = (I ⊗ Z) · CNOT · (H ⊗ I)** (from `B9_01.END.Q1`). *Spoken answer:* In time, the order is H tensor I, CNOT, then I tensor Z. Reversed, U is I tensor Z, times CNOT, times H tensor I.
+2. 100 two-qubit gates, ε = 1%:  P ≈ ? → **≈ 0.37** (from `B9_02.END.Q1`). *Spoken answer:* Zero point nine nine to the hundred. That is only about thirty-seven percent.
+3. H = Z₁Z₂ − Z₁:  which state is lowest? → **|01⟩: energy −1 − 1 = −2, lowest** (from `B9_03.END.Q1`). *Spoken answer:* For one zero, the energy is minus one plus one, zero. For zero one, it is minus one minus one, minus two. So zero one is the unique ground state.
 
 *Note:* items reuse each class's end-of-class question; the last class's own question is asked minutes earlier, so it is listed but may be dropped.
 
@@ -4432,16 +4436,17 @@ Placement: after seg_01_s1 (title), before the class objectives. The question co
 
 ### Topic: Version Control with Git
 
-`B10_01.seg_05.Q1` · Practical application · video 4:06.22-4:27.40 (question at 4:06.22) · scene `seg_05_s3` · Slide 524
+`B10_01.seg_05.Q1` · Multiple choice · video 4:06.22-4:27.40 (question at 4:06.22) · scene `seg_05_s3` · Slide 524
 
-- *Spoken:* Time to test the idea. Which commit message helps more, update, or add CHSH circuits and S estimate?
+- *Spoken:* Two options: choose one before the reveal. Which commit message helps more, update, or add CHSH circuits and S estimate?
 - *Card:* Which commit message helps most?
-- **Hold 12 s** (today: 4.6 s)
+- **Hold 10 s** (today: 4.6 s)
 - *Spoken (reveal):* Let's check. The second one says exactly what changed. Months later, it lets you find that step instantly.
 - *Answer shown:* "update" · "Add CHSH circuits and S estimate" · The second says exactly what changed
+- *Spoken:* If you reached this answer, well done.
 - *Spoken (summary):* Keep this in mind: git init, add, commit, push.
 - *Spoken (transition):* Next: Creating a Circuit.
-- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
+- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. multiple choice: both options are the ones named in the question itself
 
 ### Topic: Creating a Circuit
 
@@ -4859,9 +4864,9 @@ Placement: B10_03: after the end-of-class challenge, before the outro.
 - **Hold:** invite the viewer to pause; keep the list on screen for 30 s.
 - *Spoken (reveal):* Let's check them one at a time.
 
-1. QuantumCircuit(1); qc.h(0) → probabilities_dict() = ? → **{'0': 0.5, '1': 0.5}** (from `B10_01.END.Q1`)
-2. Bell on hardware: 01 = 2.5%, 10 = 2.0%.  Error? → **4.5% of shots are wrong outcomes** (from `B10_02.END.Q1`)
-3. Qiskit '110' (3 qubits) = textbook |?⟩ → **Textbook ket: |011⟩** (from `B10_03.END.Q1`)
+1. QuantumCircuit(1); qc.h(0) → probabilities_dict() = ? → **{'0': 0.5, '1': 0.5}** (from `B10_01.END.Q1`). *Spoken answer:* The amplitudes are both one over root two. So the table shows one half for zero, and one half for one.
+2. Bell on hardware: 01 = 2.5%, 10 = 2.0%.  Error? → **4.5% of shots are wrong outcomes** (from `B10_02.END.Q1`). *Spoken answer:* Ideally those never appear. So four point five percent of the shots are wrong outcomes.
+3. Qiskit '110' (3 qubits) = textbook |?⟩ → **Textbook ket: |011⟩** (from `B10_03.END.Q1`). *Spoken answer:* Reading from the right, qubit zero is zero, and qubits one and two are one. So the textbook ket is zero one one.
 
 *Note:* items reuse each class's end-of-class question; the last class's own question is asked minutes earlier, so it is listed but may be dropped.
 
@@ -5154,7 +5159,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - *Answer shown:* No: only B1 and B2 · A and C stay far apart · Yet they end up entangled
 - *Spoken (summary):* Keep this in mind: The same circuit as teleportation's Bell measurement.
 - *Spoken (transition):* Next: A and C Entangled.
-- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
+- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. yes/no verdict added in front of the last step by the reviewer (taken from the lesson's answer sentences)
 
 ### Topic: A and C Entangled
 
@@ -5331,9 +5336,9 @@ Placement: B11_03: after the end-of-class challenge, before the outro.
 - **Hold:** invite the viewer to pause; keep the list on screen for 30 s.
 - *Spoken (reveal):* Let's check them one at a time.
 
-1. m0 = 1, m1 = 1:  Bob applies ? → **m0 = 1 → then Z** (from `B11_01.END.Q1`)
-2. Message 10:  Alice applies ?  Bell state ? → **(|00⟩ − |11⟩)/√2 = |Φ⁻⟩** (from `B11_02.END.Q1`)
-3. Diagonal: 97%, 96%, 95%, 95%.  Success rate? → **≈ 95.75%** (from `B11_03.END.Q1`)
+1. m0 = 1, m1 = 1:  Bob applies ? → **m0 = 1 → then Z** (from `B11_01.END.Q1`). *Spoken answer:* Since m one is one, he applies X. And since m zero is one, he then applies Z.
+2. Message 10:  Alice applies ?  Bell state ? → **(|00⟩ − |11⟩)/√2 = |Φ⁻⟩** (from `B11_02.END.Q1`). *Spoken answer:* She applies Z. That gives phi minus, zero zero minus one one, over root two.
+3. Diagonal: 97%, 96%, 95%, 95%.  Success rate? → **≈ 95.75%** (from `B11_03.END.Q1`). *Spoken answer:* Average them. That gives about ninety-five point seven five percent.
 
 *Note:* items reuse each class's end-of-class question; the last class's own question is asked minutes earlier, so it is listed but may be dropped.
 
@@ -5558,7 +5563,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that the exponential gap holds against randomised classical algorithms too. That idea is not correct. ✱
 - *Summary on screen:* Deterministic worst case 2ⁿ⁻¹ + 1; randomised few; quantum 1 (spoken form still to be written)
 - *Spoken (transition):* Next up: The Hidden-String Problem.
-- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
+- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. yes/no verdict added in front of the last step by the reviewer (taken from the lesson's answer sentences)
 
 ### Topic: The Hidden-String Problem
 
@@ -5635,15 +5640,15 @@ Placement: after seg_01_s1 (title), before the class objectives.
 
 #### 2. Cumulative challenge
 
-`B12_02.END.Q1` · True or false · video 10:25.44-10:43.58 (question at 10:31.83) · scene `seg_11_s2` · Slide 641, Slide 642
+`B12_02.END.Q1` · Multiple choice · video 10:25.44-10:43.58 (question at 10:31.83) · scene `seg_11_s2` · Slide 641, Slide 642
 
 - *Spoken:* Here is your end-of-class challenge. Quick check: a Deutsch–Jozsa run on three bits measures zero one zero. Is f constant or balanced?
 - *Card:* DJ, n = 3: measured 010.  Constant or balanced?
-- **Hold 8 s** (today: 0.65 s)
+- **Hold 10 s** (today: 0.65 s)
 - *Spoken (reveal):* Let's work through it together. A constant function would give all zeros with certainty. So f must be balanced.
 - *Answer shown:* 010 is not all zeros · So f is balanced
 - *Spoken:* If you got that, nicely done.
-- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
+- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. multiple choice: both options are the ones named in the question itself
 
 3. **Application (Pause and solve, take-home):** Practise: run Bernstein–Vazirani for s = 110101  
    The video sets this as practice and gives no answer. Revealing an answer would need a worked solution that is not in the source: author it and have it reviewed, or keep it as take-home work.
@@ -5686,7 +5691,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - *Answer shown:* Flipping x₀ and x₁ together keeps x₀ ⊕ x₁ · x₂ is unchanged by s = 110 · So f(x) = f(x ⊕ 110) for every x
 - *Spoken (summary):* So, remember: H on the first register, oracle into the second, H again, measure the first.
 - *Spoken (transition):* Keep this in mind as we move on to Each Run Gives an Equation.
-- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
+- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. yes/no verdict added in front of the last step by the reviewer (taken from the lesson's answer sentences)
 
 ### Topic: Each Run Gives an Equation
 
@@ -5831,16 +5836,17 @@ Placement: after seg_01_s1 (title), before the class objectives.
 
 ### Topic: Quantum Computing Today
 
-`B12_04.seg_03.Q1` · Practical application · video 2:29.76-2:54.68 (question at 2:29.76) · scene `seg_03_s3` · Slide 214
+`B12_04.seg_03.Q1` · Multiple choice · video 2:29.76-2:54.68 (question at 2:29.76) · scene `seg_03_s3` · Slide 214
 
-- *Spoken:* Before we move on, let me ask you something. Which is more useful, a large noisy device or a smaller one with low error rates?
+- *Spoken:* Which of the two is right? Decide first. Which is more useful, a large noisy device or a smaller one with low error rates?
 - *Card:* A large noisy device or a smaller precise one?
-- **Hold 12 s** (today: 4.6 s)
+- **Hold 10 s** (today: 4.6 s)
 - *Spoken (reveal):* Here is the reasoning. Noise spoils long computations. Low error rates let us trust the results. So the smaller, precise device can be the more useful one.
 - *Answer shown:* Noise spoils long computations · Low error rates let results be trusted · The smaller, precise device can be more useful
+- *Spoken:* If you reached this answer, well done.
 - *Spoken (summary):* The key point: Several competing platforms, accessed through the cloud.
 - *Spoken (transition):* Next up: Quantum Communication.
-- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
+- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. multiple choice: both options are the ones named in the question itself
 
 ### Topic: Quantum Communication
 
@@ -5854,7 +5860,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - *Spoken (misconception, from plan.json):* Be careful with one common mix-up: thinking that quantum computers are faster versions of ordinary computers. That idea is not correct. ✱
 - *Spoken (summary):* So, remember: QKD keys are secured by physics, not computational difficulty.
 - *Spoken (transition):* Keep this in mind as we move on to Quantum Sensing.
-- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
+- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. yes/no verdict added in front of the last step by the reviewer (taken from the lesson's answer sentences)
 
 ### Topic: Quantum Sensing
 
@@ -5951,7 +5957,7 @@ Placement: after seg_01_s1 (title), before the class objectives.
 - *Spoken (reveal):* Here is the reasoning. Yes, it is a strong case, once fault-tolerant hardware exists. And is streaming a video a good fit? No, that task stays classical.
 - *Answer shown:* Simulating a catalyst molecule → Strong case, needs fault tolerance · Streaming a video → Stays classical
 - *Spoken:* If you chose something else, compare your reasoning with these steps.
-- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's.
+- *Verification:* final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's. correct answer restated by the reviewer: the last step answers a different sub-question
 
 3. **Application (Pause and solve, take-home):** Practise: sort five quantum news headlines into strong, unproven or classical  
    The video sets this as practice and gives no answer. Revealing an answer would need a worked solution that is not in the source: author it and have it reviewed, or keep it as take-home work.
@@ -5966,10 +5972,10 @@ Placement: B12_04: after the end-of-class challenge, before the outro.
 - **Hold:** invite the viewer to pause; keep the list on screen for 30 s.
 - *Spoken (reveal):* Let's check them one at a time.
 
-1. f(0) = 1, f(1) = 1:  Deutsch's output = ? → **Output 0** (from `B12_01.END.Q1`)
-2. DJ, n = 3: measured 010.  Constant or balanced? → **So f is balanced** (from `B12_02.END.Q1`)
-3. Runs: y = 011 and y = 100.  s = ? (n = 3) → **s₁ = s₂ = 1 → s = 011** (from `B12_03.END.Q1`)
-4. Quick Check: Good Fit? → **Streaming a video → Stays classical** (from `B12_04.END.Q1`)
+1. f(0) = 1, f(1) = 1:  Deutsch's output = ? → **Output 0** (from `B12_01.END.Q1`). *Spoken answer:* The two values are equal, so f is constant. The output is zero.
+2. DJ, n = 3: measured 010.  Constant or balanced? → **So f is balanced** (from `B12_02.END.Q1`). *Spoken answer:* A constant function would give all zeros with certainty. So f must be balanced.
+3. Runs: y = 011 and y = 100.  s = ? (n = 3) → **s₁ = s₂ = 1 → s = 011** (from `B12_03.END.Q1`). *Spoken answer:* One zero zero says s zero is zero. Zero one one says s one equals s two. Since s is non-zero, s is zero one one.
+4. Quick Check: Good Fit? → **Yes: a strong case, once fault-tolerant hardware exists (streaming a video stays classical)** (from `B12_04.END.Q1`). *Spoken answer:* Yes, it is a strong case, once fault-tolerant hardware exists. And is streaming a video a good fit? No, that task stays classical.
 
 *Note:* items reuse each class's end-of-class question; the last class's own question is asked minutes earlier, so it is listed but may be dropped.
 

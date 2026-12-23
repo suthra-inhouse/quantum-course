@@ -13,12 +13,13 @@ Prepared 2026-12-23. Every figure below is measured from the project files by `b
 | Existing interactions | 368 (one per topic, plus one recap Quick check per class) |
 | Existing interactions retained unchanged | 0 |
 | Existing interactions improved | 368: every one gets a type-based hold and the new delivery sequence; 254 also lose the "Pause:" opener |
+| Corrections in the second pass (2026-12-23) | 2 tasks re-typed as calculations; 8 either-or questions made multiple choice (options from the question itself); 25 answers restated with their verdict; `refersToVisual` and module-revision `spokenAnswer` fields added |
 | Existing end-of-class parts retained | 38 recaps, 38 outro next-class lines, 38 outro "Practise" tasks (kept as take-home work) |
 | New interactions proposed | 49: 37 opening recalls (B1_01 has none) and 12 module revisions. Both reuse questions already asked and checked. |
 | Topics missing interactions | 0 |
 | Items needing expert or editorial review | 6 rewordings ✱; 101 misconception lines; 87 summaries needing a spoken form; 5 transitions into titles with notation (details in section 5) |
 | Missing source files | none for the 38 classes (section 6) |
-| Estimated additional runtime | **+188.4 min (+45.0%)**: 418.2 → 606.6 min (section 7) |
+| Estimated additional runtime | **+193.6 min (+46.3%)**: 418.2 → 611.8 min (section 7) |
 
 ## 2. Inventory by module
 
@@ -51,9 +52,9 @@ Topic titles were never guessed from lesson numbers.
 
 | Finding | Count | Evidence |
 |---|---|---|
-| Thinking hold of exactly 4.6 s after the question | 327 of 330 topic checks | cue gaps; rule at `beginner_notepad.ts:79` |
+| Thinking hold of exactly 4.6 s after the question | 327 of 368 checks: 326 topic checks and the B1_01 recap | cue gaps; rule at `beginner_notepad.ts:79` |
 | No hold at all (no sentence ends with "?") | 3 topic checks: B1_02 seg_07, B1_02 seg_10, B2_02 seg_02. Also 2 recap checks: B1_02, B11_03. | cue files |
-| Recap Quick checks with no real hold (0.65 s or none) | 38 of 38 | cue gaps; the hold rule covers only `pause_question`/`pause_check` |
+| Hold of only 0.65 s: scene not treated as a check | 36: 35 recap Quick checks and B12_04 seg_06 (a `comparison` scene) | cue gaps; the hold rule covers only `pause_question`/`pause_check` |
 | Hold silently lost because `splitSentences` glued a short answer onto the question | 2 (B2_02 seg_02 "…same amount? No."; B11_03 recap "…success rate? Average them.") | cue text; `ttsTool.ts:41-43` |
 | Openers "Pause: …" (forbidden by `prompts.ts` rule 7) | 254 of 368 | first cue of each check |
 | Question card gives the answer during the hold | 1 (B9_03 seg_02) | card text vs. final step |
@@ -100,8 +101,8 @@ The early-reveal check also flagged four items that turned out to be false posit
 
 | Status | Items | Meaning |
 |---|---|---|
-| `answer_verified_rederived` | 72 | numeric answers recomputed by script or re-derived by hand |
-| `answer_verified_checked` | 290 | other answers checked as described above |
+| `answer_verified_rederived` | 73 | numeric answers recomputed by script or re-derived by hand |
+| `answer_verified_checked` | 289 | other answers checked as described above |
 | `answer_verified__new_wording_needs_approval` | 6 | answer verified; the wording is new and needs approval |
 
 **Grounding.**
@@ -145,50 +146,68 @@ The early-reveal check also flagged four items that turned out to be false posit
 
 **Method:**
 
-- Added words ÷ the measured speech rate (133.3 words per minute of speech, from all 38 cue files).
+- Added words ÷ the measured speech rate (133.2 words per minute of speech, from the cue files of the rendered voice).
 - Plus 0.65 s for each added sentence (the course pace).
 - Plus (new hold − measured hold).
 
-These are estimates until the voice is generated.
+These are estimates until the voice is generated. One measured check exists: B1_01 was re-voiced by the 2026-12-23 rollout and grew by 271.2 s, against an estimate of +290.7 s. The rollout version leaves out the misconception lines.
 
 | Module | Classes | Now (min) | Added (min) | New (min) | Change |
 |---|---|---|---|---|---|
-| B1 | 4 | 44.0 | +18.3 | 62.3 | +42% |
-| B2 | 2 | 25.5 | +10.3 | 35.8 | +40% |
-| B3 | 3 | 34.1 | +14.3 | 48.4 | +42% |
-| B4 | 4 | 39.8 | +18.3 | 58.1 | +46% |
-| B5 | 3 | 33.3 | +15.6 | 48.9 | +47% |
-| B6 | 3 | 34.1 | +14.7 | 48.8 | +43% |
-| B7 | 3 | 32.7 | +15.3 | 48.0 | +47% |
-| B8 | 3 | 34.4 | +15.4 | 49.8 | +45% |
-| B9 | 3 | 33.2 | +15.1 | 48.3 | +45% |
-| B10 | 3 | 31.2 | +17.1 | 48.3 | +55% |
-| B11 | 3 | 31.1 | +15.1 | 46.2 | +48% |
-| B12 | 4 | 44.7 | +18.9 | 63.6 | +42% |
-| **All** | **38** | **418.2** | **+188.4** | **606.6** | **+45.0%** |
+| B1 | 4 | 44.0 | +19.2 | 63.2 | +44% |
+| B2 | 2 | 25.5 | +10.7 | 36.2 | +42% |
+| B3 | 3 | 34.1 | +14.6 | 48.8 | +43% |
+| B4 | 4 | 39.8 | +18.8 | 58.6 | +47% |
+| B5 | 3 | 33.3 | +16.0 | 49.2 | +48% |
+| B6 | 3 | 34.1 | +15.1 | 49.2 | +44% |
+| B7 | 3 | 32.7 | +15.7 | 48.3 | +48% |
+| B8 | 3 | 34.4 | +15.8 | 50.2 | +46% |
+| B9 | 3 | 33.2 | +15.5 | 48.7 | +47% |
+| B10 | 3 | 31.2 | +17.5 | 48.7 | +56% |
+| B11 | 3 | 31.1 | +15.3 | 46.4 | +49% |
+| B12 | 4 | 44.7 | +19.4 | 64.2 | +43% |
+| **All** | **38** | **418.2** | **+193.6** | **611.8** | **+46.3%** |
 
-Per-class figures are in `_runtime.json`. B10_01 (+60%), B11_03 (+60%) and B10_03 (+57%) grow the most, because they have longer code holds and module revisions. Section 8 of the implementation plan lists ways to shorten.
+**Breakdown:**
 
-**Question variety after classification** (368 items):
+- Opening recalls: 23.9 min.
+- Module revisions: 15.8 min.
+- Using the shortest thinking time in every range would save 16.1 min.
+
+Per-class figures are in `_runtime.json`. B11_03 (+63%), B4_04 (+62%) and B10_03 (+61%) grow the most: they end a module, so they carry its revision.
+
+**Question variety** (368 items):
 
 | Type | Items |
 |---|---|
-| Conceptual understanding | 81 |
-| Mathematical calculation | 67 |
-| Predict the outcome | 56 |
+| Conceptual understanding | 80 |
+| Mathematical calculation | 69 |
+| Predict the outcome | 55 |
 | Explain in your own words | 40 |
-| True or false | 39 |
-| Practical application | 24 |
+| True or false | 35 |
+| Practical application | 20 |
 | Compare and contrast | 16 |
 | Circuit interpretation | 13 |
 | Code prediction | 12 |
+| Multiple choice | 8 |
 | Visual identification | 6 |
 | Find the mistake | 5 |
 | Fill in the blank | 4 |
 | Code debugging | 3 |
 | Quick recall | 2 |
 
-Every class uses 4–8 types, and no class has more than 3 questions of the same type in a row. There are no multiple-choice items: none of the existing questions has options. Adding options would mean writing new distractors, which then need review.
+- Every class uses 4–8 types, and no class has more than 3 questions of the same type in a row.
+- The 8 multiple-choice items use only the alternatives each question names. No new distractors were written.
+- Holds:
+
+  | Hold (s) | 6 | 8 | 10 | 12 | 15 | 20 | 25 |
+  |---|---|---|---|---|---|---|---|
+  | Items | 2 | 41 | 108 | 115 | 87 | 14 | 1 |
+
+  15 items also invite a pause.
+- Statuses: 289 `answer_verified_checked`, 73 `answer_verified_rederived`, 6 `answer_verified__new_wording_needs_approval`.
+
+The status of the rollout that started on 2026-12-23 is reported in `../course_redesign/01-course-audit.md` §7.
 
 ## 8. Not done
 

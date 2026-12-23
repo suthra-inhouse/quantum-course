@@ -137,7 +137,7 @@ Leave those parts out of the narration until they are written. Everything else c
 
 1. **Voice:** for every changed class, run `scripts/edge_voice.ts <class>`. It uses the free Edge voice en-US-JennyNeural at the course pace, and writes `tools/voice/woman/<class>_woman.wav` and `.cues.json`. Check that the cue after each question has `pause` equal to `thinkSeconds`.
 2. **Presenter:** rerun the E1 lip-sync (`tools/lipsync/`, MuseTalk) for every changed class.
-   - It runs at about 3.5× real time on the RTX 4060 (`CLAUDE.md`). For roughly 607 minutes of new video, that is about 35 hours.
+   - It runs at about 3.5× real time on the RTX 4060 (`CLAUDE.md`). For roughly 612 minutes of new video, that is about 36 hours.
    - On 16 Dec, Windows app control blocked Python for this step **[log]**. Confirm the uv Python 3.11 still runs before starting.
 3. **Render:** `npx tsx scripts/render_masterclass.ts <class>` in `_render_v23`. It took about 12 min per class (`progress.txt`), and longer classes will take more.
 4. **QA:** run `qa_new.mjs` and the checks in section 7. Install the videos only after every check passes. Keep the 18-12-2026 videos as the fallback.
@@ -164,7 +164,7 @@ Leave those parts out of the narration until they are written. Everything else c
 
 ## 8. Decisions for the course owner before production
 
-1. **Length.** The full design adds about **188 min (+45%)**: 418 → 607 min. Measured parts:
+1. **Length.** The full design adds about **194 min (+46%)**: 418.2 → 611.8 min (updated 2026-12-23 after module revisions switched to spoken answers; opening recalls 23.9 min, module revisions 15.8 min). Earlier breakdown of the parts:
 
    | Part | Minutes |
    |---|---|

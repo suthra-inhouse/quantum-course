@@ -1,0 +1,474 @@
+{
+ "python": "3.14.7",
+ "cards": [
+  {
+   "classId": "B5_03",
+   "sceneId": "seg_05_s1",
+   "sceneFile": "_render_v22/lectures_workspace/notepad/B5_03_scenes.json",
+   "language": "python",
+   "imports": [],
+   "lines": 5,
+   "stdout": "outcome 0\noutcome 1",
+   "expectedComments": [
+    "outcome 0, then outcome 1"
+   ],
+   "status": "executed_match"
+  },
+  {
+   "classId": "B5_03",
+   "sceneId": "seg_06_s1",
+   "sceneFile": "_render_v22/lectures_workspace/notepad/B5_03_scenes.json",
+   "language": "python",
+   "imports": [],
+   "lines": 7,
+   "stdout": "{'00': 0.498, '11': 0.502}",
+   "expectedComments": [
+    "{'00': 0.498, '11': 0.502}"
+   ],
+   "status": "executed_match"
+  },
+  {
+   "classId": "B5_03",
+   "sceneId": "seg_07_s1",
+   "sceneFile": "_render_v22/lectures_workspace/notepad/B5_03_scenes.json",
+   "language": "python",
+   "imports": [
+    "numpy"
+   ],
+   "lines": 5,
+   "status": "blocked_missing_package",
+   "missing": [
+    "numpy"
+   ]
+  },
+  {
+   "classId": "B5_03",
+   "sceneId": "seg_08_s1",
+   "sceneFile": "_render_v22/lectures_workspace/notepad/B5_03_scenes.json",
+   "language": "python",
+   "imports": [],
+   "lines": 6,
+   "status": "blocked_fragment"
+  },
+  {
+   "classId": "B5_03",
+   "sceneId": "seg_09_s1",
+   "sceneFile": "_render_v22/lectures_workspace/notepad/B5_03_scenes.json",
+   "language": "python",
+   "imports": [
+    "matplotlib"
+   ],
+   "lines": 6,
+   "status": "blocked_missing_package",
+   "missing": [
+    "matplotlib"
+   ]
+  },
+  {
+   "classId": "B6_02",
+   "sceneId": "seg_05_s2",
+   "sceneFile": "_render_v23/lectures_workspace/notepad/B6_02_scenes.json",
+   "language": "python",
+   "imports": [
+    "numpy"
+   ],
+   "lines": 5,
+   "status": "blocked_missing_package",
+   "missing": [
+    "numpy"
+   ]
+  },
+  {
+   "classId": "B6_02",
+   "sceneId": "seg_08_s2",
+   "sceneFile": "_render_v23/lectures_workspace/notepad/B6_02_scenes.json",
+   "language": "python",
+   "imports": [
+    "numpy"
+   ],
+   "lines": 6,
+   "status": "blocked_missing_package",
+   "missing": [
+    "numpy"
+   ]
+  },
+  {
+   "classId": "B6_02",
+   "sceneId": "seg_11_s1",
+   "sceneFile": "_render_v23/lectures_workspace/notepad/B6_02_scenes.json",
+   "language": "python",
+   "imports": [
+    "numpy"
+   ],
+   "lines": 6,
+   "status": "blocked_missing_package",
+   "missing": [
+    "numpy"
+   ]
+  },
+  {
+   "classId": "B7_02",
+   "sceneId": "seg_04_s1",
+   "sceneFile": "_render_v22/lectures_workspace/notepad/B7_02_scenes.json",
+   "language": "python",
+   "imports": [
+    "numpy"
+   ],
+   "lines": 5,
+   "status": "blocked_missing_package",
+   "missing": [
+    "numpy"
+   ]
+  },
+  {
+   "classId": "B8_02",
+   "sceneId": "seg_07_s2",
+   "sceneFile": "_render_v23/lectures_workspace/notepad/B8_02_scenes.json",
+   "language": "python",
+   "imports": [
+    "numpy"
+   ],
+   "lines": 5,
+   "status": "blocked_missing_package",
+   "missing": [
+    "numpy"
+   ]
+  },
+  {
+   "classId": "B9_01",
+   "sceneId": "seg_06_s1",
+   "sceneFile": "_render_v22/lectures_workspace/notepad/B9_01_scenes.json",
+   "language": "python",
+   "imports": [
+    "numpy"
+   ],
+   "lines": 6,
+   "status": "blocked_missing_package",
+   "missing": [
+    "numpy"
+   ]
+  },
+  {
+   "classId": "B9_02",
+   "sceneId": "seg_08_s1",
+   "sceneFile": "_render_v22/lectures_workspace/notepad/B9_02_scenes.json",
+   "language": "pseudocode",
+   "imports": [],
+   "lines": 5,
+   "status": "not_python"
+  },
+  {
+   "classId": "B9_02",
+   "sceneId": "seg_09_s1",
+   "sceneFile": "_render_v22/lectures_workspace/notepad/B9_02_scenes.json",
+   "language": "pseudocode",
+   "imports": [],
+   "lines": 4,
+   "status": "not_python"
+  },
+  {
+   "classId": "B10_01",
+   "sceneId": "seg_02_s1",
+   "sceneFile": "_render_v22/lectures_workspace/notepad/B10_01_scenes.json",
+   "language": "bash",
+   "imports": [],
+   "lines": 5,
+   "status": "not_python"
+  },
+  {
+   "classId": "B10_01",
+   "sceneId": "seg_03_s1",
+   "sceneFile": "_render_v22/lectures_workspace/notepad/B10_01_scenes.json",
+   "language": "bash",
+   "imports": [],
+   "lines": 4,
+   "status": "not_python"
+  },
+  {
+   "classId": "B10_01",
+   "sceneId": "seg_04_s1",
+   "sceneFile": "_render_v22/lectures_workspace/notepad/B10_01_scenes.json",
+   "language": "bash",
+   "imports": [],
+   "lines": 4,
+   "status": "not_python"
+  },
+  {
+   "classId": "B10_01",
+   "sceneId": "seg_05_s1",
+   "sceneFile": "_render_v22/lectures_workspace/notepad/B10_01_scenes.json",
+   "language": "bash",
+   "imports": [],
+   "lines": 4,
+   "status": "not_python"
+  },
+  {
+   "classId": "B10_01",
+   "sceneId": "seg_06_s1",
+   "sceneFile": "_render_v22/lectures_workspace/notepad/B10_01_scenes.json",
+   "language": "python",
+   "imports": [
+    "qiskit"
+   ],
+   "lines": 4,
+   "status": "blocked_missing_package",
+   "missing": [
+    "qiskit"
+   ]
+  },
+  {
+   "classId": "B10_01",
+   "sceneId": "seg_07_s1",
+   "sceneFile": "_render_v22/lectures_workspace/notepad/B10_01_scenes.json",
+   "language": "python",
+   "imports": [],
+   "lines": 5,
+   "status": "blocked_fragment"
+  },
+  {
+   "classId": "B10_01",
+   "sceneId": "seg_08_s1",
+   "sceneFile": "_render_v22/lectures_workspace/notepad/B10_01_scenes.json",
+   "language": "python",
+   "imports": [],
+   "lines": 2,
+   "status": "blocked_fragment"
+  },
+  {
+   "classId": "B10_01",
+   "sceneId": "seg_09_s1",
+   "sceneFile": "_render_v22/lectures_workspace/notepad/B10_01_scenes.json",
+   "language": "python",
+   "imports": [
+    "qiskit"
+   ],
+   "lines": 6,
+   "status": "blocked_missing_package",
+   "missing": [
+    "qiskit"
+   ]
+  },
+  {
+   "classId": "B10_02",
+   "sceneId": "seg_03_s1",
+   "sceneFile": "_render_v22/lectures_workspace/notepad/B10_02_scenes.json",
+   "language": "python",
+   "imports": [
+    "qiskit",
+    "qiskit_aer"
+   ],
+   "lines": 7,
+   "status": "blocked_missing_package",
+   "missing": [
+    "qiskit",
+    "qiskit_aer"
+   ]
+  },
+  {
+   "classId": "B10_02",
+   "sceneId": "seg_04_s1",
+   "sceneFile": "_render_v22/lectures_workspace/notepad/B10_02_scenes.json",
+   "language": "python",
+   "imports": [
+    "qiskit_aer"
+   ],
+   "lines": 5,
+   "status": "blocked_missing_package",
+   "missing": [
+    "qiskit_aer"
+   ]
+  },
+  {
+   "classId": "B10_02",
+   "sceneId": "seg_07_s1",
+   "sceneFile": "_render_v22/lectures_workspace/notepad/B10_02_scenes.json",
+   "language": "python",
+   "imports": [
+    "qiskit_ibm_runtime"
+   ],
+   "lines": 4,
+   "status": "blocked_missing_package",
+   "missing": [
+    "qiskit_ibm_runtime"
+   ]
+  },
+  {
+   "classId": "B10_02",
+   "sceneId": "seg_08_s1",
+   "sceneFile": "_render_v22/lectures_workspace/notepad/B10_02_scenes.json",
+   "language": "python",
+   "imports": [
+    "qiskit",
+    "qiskit_ibm_runtime"
+   ],
+   "lines": 6,
+   "status": "blocked_missing_package",
+   "missing": [
+    "qiskit",
+    "qiskit_ibm_runtime"
+   ]
+  },
+  {
+   "classId": "B10_03",
+   "sceneId": "seg_02_s1",
+   "sceneFile": "_render_v22/lectures_workspace/notepad/B10_03_scenes.json",
+   "language": "qasm",
+   "imports": [],
+   "lines": 4,
+   "status": "not_python"
+  },
+  {
+   "classId": "B10_03",
+   "sceneId": "seg_03_s1",
+   "sceneFile": "_render_v22/lectures_workspace/notepad/B10_03_scenes.json",
+   "language": "qasm",
+   "imports": [],
+   "lines": 4,
+   "status": "not_python"
+  },
+  {
+   "classId": "B10_03",
+   "sceneId": "seg_04_s1",
+   "sceneFile": "_render_v22/lectures_workspace/notepad/B10_03_scenes.json",
+   "language": "qasm",
+   "imports": [],
+   "lines": 4,
+   "status": "not_python"
+  },
+  {
+   "classId": "B10_03",
+   "sceneId": "seg_05_s1",
+   "sceneFile": "_render_v22/lectures_workspace/notepad/B10_03_scenes.json",
+   "language": "python",
+   "imports": [
+    "qiskit"
+   ],
+   "lines": 5,
+   "status": "blocked_missing_package",
+   "missing": [
+    "qiskit"
+   ]
+  },
+  {
+   "classId": "B10_03",
+   "sceneId": "seg_06_s1",
+   "sceneFile": "_render_v22/lectures_workspace/notepad/B10_03_scenes.json",
+   "language": "python",
+   "imports": [
+    "qiskit"
+   ],
+   "lines": 3,
+   "status": "blocked_missing_package",
+   "missing": [
+    "qiskit"
+   ]
+  },
+  {
+   "classId": "B10_03",
+   "sceneId": "seg_07_s1",
+   "sceneFile": "_render_v22/lectures_workspace/notepad/B10_03_scenes.json",
+   "language": "python",
+   "imports": [
+    "qiskit"
+   ],
+   "lines": 5,
+   "status": "blocked_missing_package",
+   "missing": [
+    "qiskit"
+   ]
+  },
+  {
+   "classId": "B10_03",
+   "sceneId": "seg_08_s1",
+   "sceneFile": "_render_v22/lectures_workspace/notepad/B10_03_scenes.json",
+   "language": "python",
+   "imports": [],
+   "lines": 5,
+   "stdout": "",
+   "expectedComments": [
+    "counts -> {'001': 1024}",
+    "qubit 0 is the RIGHTMOST character"
+   ],
+   "status": "blocked_fragment",
+   "undefined": [
+    "QuantumCircuit"
+   ]
+  },
+  {
+   "classId": "B11_01",
+   "sceneId": "seg_06_s1",
+   "sceneFile": "_render_v22/lectures_workspace/notepad/B11_01_scenes.json",
+   "language": "python",
+   "imports": [
+    "qiskit"
+   ],
+   "lines": 5,
+   "status": "blocked_missing_package",
+   "missing": [
+    "qiskit"
+   ]
+  },
+  {
+   "classId": "B11_01",
+   "sceneId": "seg_07_s1",
+   "sceneFile": "_render_v22/lectures_workspace/notepad/B11_01_scenes.json",
+   "language": "python",
+   "imports": [],
+   "lines": 2,
+   "status": "blocked_fragment"
+  },
+  {
+   "classId": "B11_01",
+   "sceneId": "seg_09_s2",
+   "sceneFile": "_render_v22/lectures_workspace/notepad/B11_01_scenes.json",
+   "language": "python",
+   "imports": [],
+   "lines": 6,
+   "status": "blocked_fragment"
+  },
+  {
+   "classId": "B11_02",
+   "sceneId": "seg_05_s1",
+   "sceneFile": "_render_v22/lectures_workspace/notepad/B11_02_scenes.json",
+   "language": "python",
+   "imports": [
+    "qiskit"
+   ],
+   "lines": 6,
+   "status": "blocked_missing_package",
+   "missing": [
+    "qiskit"
+   ]
+  },
+  {
+   "classId": "B11_03",
+   "sceneId": "seg_03_s1",
+   "sceneFile": "_render_v22/lectures_workspace/notepad/B11_03_scenes.json",
+   "language": "python",
+   "imports": [
+    "numpy",
+    "qiskit"
+   ],
+   "lines": 7,
+   "status": "blocked_missing_package",
+   "missing": [
+    "numpy",
+    "qiskit"
+   ]
+  },
+  {
+   "classId": "B12_02",
+   "sceneId": "seg_09_s1",
+   "sceneFile": "_render_v23/lectures_workspace/notepad/B12_02_scenes.json",
+   "language": "python",
+   "imports": [
+    "qiskit"
+   ],
+   "lines": 9,
+   "status": "blocked_missing_package",
+   "missing": [
+    "qiskit"
+   ]
+  }
+ ]
+}

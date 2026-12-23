@@ -1,0 +1,1205 @@
+{
+ "classes": {
+  "B1_01": {
+   "applied": true,
+   "scenesOriginal": 30,
+   "scenesNow": 30,
+   "warmupInserted": false,
+   "revisionInserted": false,
+   "revoiced": true,
+   "voiceSecondsOriginal": 567.09,
+   "voiceSecondsNow": 838.31,
+   "checksFound": 9
+  },
+  "B1_02": {
+   "applied": true,
+   "scenesOriginal": 34,
+   "scenesNow": 35,
+   "warmupInserted": true,
+   "revisionInserted": false,
+   "revoiced": true,
+   "voiceSecondsOriginal": 770.25,
+   "voiceSecondsNow": 1039.72,
+   "checksFound": 10
+  },
+  "B1_03": {
+   "applied": true,
+   "scenesOriginal": 30,
+   "scenesNow": 31,
+   "warmupInserted": true,
+   "revisionInserted": false,
+   "revoiced": true,
+   "voiceSecondsOriginal": 674.92,
+   "voiceSecondsNow": 898.12,
+   "checksFound": 9
+  },
+  "B1_04": {
+   "applied": true,
+   "scenesOriginal": 27,
+   "scenesNow": 29,
+   "warmupInserted": true,
+   "revisionInserted": true,
+   "revoiced": true,
+   "voiceSecondsOriginal": 620.57,
+   "voiceSecondsNow": 905.31,
+   "checksFound": 8
+  },
+  "B2_01": {
+   "applied": true,
+   "scenesOriginal": 33,
+   "scenesNow": 34,
+   "warmupInserted": true,
+   "revisionInserted": false,
+   "revoiced": false,
+   "voiceSecondsOriginal": 796.3,
+   "voiceSecondsNow": 796.3,
+   "checksFound": 10
+  },
+  "B2_02": {
+   "applied": true,
+   "scenesOriginal": 33,
+   "scenesNow": 35,
+   "warmupInserted": true,
+   "revisionInserted": true,
+   "revoiced": false,
+   "voiceSecondsOriginal": 728.86,
+   "voiceSecondsNow": 728.86,
+   "checksFound": 10
+  },
+  "B3_01": {
+   "applied": true,
+   "scenesOriginal": 30,
+   "scenesNow": 31,
+   "warmupInserted": true,
+   "revisionInserted": false,
+   "revoiced": false,
+   "voiceSecondsOriginal": 651.42,
+   "voiceSecondsNow": 651.42,
+   "checksFound": 9
+  },
+  "B3_02": {
+   "applied": true,
+   "scenesOriginal": 33,
+   "scenesNow": 34,
+   "warmupInserted": true,
+   "revisionInserted": false,
+   "revoiced": false,
+   "voiceSecondsOriginal": 726.37,
+   "voiceSecondsNow": 726.37,
+   "checksFound": 10
+  },
+  "B3_03": {
+   "applied": true,
+   "scenesOriginal": 30,
+   "scenesNow": 32,
+   "warmupInserted": true,
+   "revisionInserted": true,
+   "revoiced": false,
+   "voiceSecondsOriginal": 664.65,
+   "voiceSecondsNow": 664.65,
+   "checksFound": 9
+  },
+  "B4_01": {
+   "applied": true,
+   "scenesOriginal": 24,
+   "scenesNow": 25,
+   "warmupInserted": true,
+   "revisionInserted": false,
+   "revoiced": false,
+   "voiceSecondsOriginal": 514.39,
+   "voiceSecondsNow": 514.39,
+   "checksFound": 7
+  },
+  "B4_02": {
+   "applied": true,
+   "scenesOriginal": 33,
+   "scenesNow": 34,
+   "warmupInserted": true,
+   "revisionInserted": false,
+   "revoiced": false,
+   "voiceSecondsOriginal": 677.41,
+   "voiceSecondsNow": 677.41,
+   "checksFound": 10
+  },
+  "B4_03": {
+   "applied": true,
+   "scenesOriginal": 36,
+   "scenesNow": 37,
+   "warmupInserted": true,
+   "revisionInserted": false,
+   "revoiced": false,
+   "voiceSecondsOriginal": 718.32,
+   "voiceSecondsNow": 718.32,
+   "checksFound": 11
+  },
+  "B4_04": {
+   "applied": true,
+   "scenesOriginal": 24,
+   "scenesNow": 26,
+   "warmupInserted": true,
+   "revisionInserted": true,
+   "revoiced": false,
+   "voiceSecondsOriginal": 467.52,
+   "voiceSecondsNow": 467.52,
+   "checksFound": 7
+  },
+  "B5_01": {
+   "applied": true,
+   "scenesOriginal": 30,
+   "scenesNow": 31,
+   "warmupInserted": true,
+   "revisionInserted": false,
+   "revoiced": false,
+   "voiceSecondsOriginal": 635.41,
+   "voiceSecondsNow": 635.41,
+   "checksFound": 9
+  },
+  "B5_02": {
+   "applied": true,
+   "scenesOriginal": 30,
+   "scenesNow": 31,
+   "warmupInserted": true,
+   "revisionInserted": false,
+   "revoiced": false,
+   "voiceSecondsOriginal": 642.57,
+   "voiceSecondsNow": 642.57,
+   "checksFound": 9
+  },
+  "B5_03": {
+   "applied": true,
+   "scenesOriginal": 33,
+   "scenesNow": 35,
+   "warmupInserted": true,
+   "revisionInserted": true,
+   "revoiced": false,
+   "voiceSecondsOriginal": 711.21,
+   "voiceSecondsNow": 711.21,
+   "checksFound": 10
+  },
+  "B6_01": {
+   "applied": true,
+   "scenesOriginal": 34,
+   "scenesNow": 35,
+   "warmupInserted": true,
+   "revisionInserted": false,
+   "revoiced": false,
+   "voiceSecondsOriginal": 658.77,
+   "voiceSecondsNow": 658.77,
+   "checksFound": 10
+  },
+  "B6_02": {
+   "applied": true,
+   "scenesOriginal": 36,
+   "scenesNow": 37,
+   "warmupInserted": true,
+   "revisionInserted": false,
+   "revoiced": false,
+   "voiceSecondsOriginal": 711.34,
+   "voiceSecondsNow": 711.34,
+   "checksFound": 11
+  },
+  "B6_03": {
+   "applied": true,
+   "scenesOriginal": 33,
+   "scenesNow": 35,
+   "warmupInserted": true,
+   "revisionInserted": true,
+   "revoiced": false,
+   "voiceSecondsOriginal": 672.78,
+   "voiceSecondsNow": 672.78,
+   "checksFound": 10
+  },
+  "B7_01": {
+   "applied": true,
+   "scenesOriginal": 33,
+   "scenesNow": 34,
+   "warmupInserted": true,
+   "revisionInserted": false,
+   "revoiced": false,
+   "voiceSecondsOriginal": 665.6,
+   "voiceSecondsNow": 665.6,
+   "checksFound": 10
+  },
+  "B7_02": {
+   "applied": true,
+   "scenesOriginal": 33,
+   "scenesNow": 34,
+   "warmupInserted": true,
+   "revisionInserted": false,
+   "revoiced": false,
+   "voiceSecondsOriginal": 658.64,
+   "voiceSecondsNow": 658.64,
+   "checksFound": 10
+  },
+  "B7_03": {
+   "applied": true,
+   "scenesOriginal": 33,
+   "scenesNow": 35,
+   "warmupInserted": true,
+   "revisionInserted": true,
+   "revoiced": false,
+   "voiceSecondsOriginal": 629.47,
+   "voiceSecondsNow": 629.47,
+   "checksFound": 10
+  },
+  "B8_01": {
+   "applied": true,
+   "scenesOriginal": 33,
+   "scenesNow": 34,
+   "warmupInserted": true,
+   "revisionInserted": false,
+   "revoiced": false,
+   "voiceSecondsOriginal": 662.2,
+   "voiceSecondsNow": 662.2,
+   "checksFound": 10
+  },
+  "B8_02": {
+   "applied": true,
+   "scenesOriginal": 36,
+   "scenesNow": 37,
+   "warmupInserted": true,
+   "revisionInserted": false,
+   "revoiced": false,
+   "voiceSecondsOriginal": 731.21,
+   "voiceSecondsNow": 731.21,
+   "checksFound": 11
+  },
+  "B8_03": {
+   "applied": true,
+   "scenesOriginal": 33,
+   "scenesNow": 35,
+   "warmupInserted": true,
+   "revisionInserted": true,
+   "revoiced": false,
+   "voiceSecondsOriginal": 665.49,
+   "voiceSecondsNow": 665.49,
+   "checksFound": 10
+  },
+  "B9_01": {
+   "applied": true,
+   "scenesOriginal": 33,
+   "scenesNow": 34,
+   "warmupInserted": true,
+   "revisionInserted": false,
+   "revoiced": false,
+   "voiceSecondsOriginal": 668.98,
+   "voiceSecondsNow": 668.98,
+   "checksFound": 10
+  },
+  "B9_02": {
+   "applied": true,
+   "scenesOriginal": 33,
+   "scenesNow": 34,
+   "warmupInserted": true,
+   "revisionInserted": false,
+   "revoiced": false,
+   "voiceSecondsOriginal": 643.52,
+   "voiceSecondsNow": 643.52,
+   "checksFound": 10
+  },
+  "B9_03": {
+   "applied": true,
+   "scenesOriginal": 33,
+   "scenesNow": 35,
+   "warmupInserted": true,
+   "revisionInserted": true,
+   "revoiced": false,
+   "voiceSecondsOriginal": 674.94,
+   "voiceSecondsNow": 674.94,
+   "checksFound": 10
+  },
+  "B10_01": {
+   "applied": true,
+   "scenesOriginal": 33,
+   "scenesNow": 34,
+   "warmupInserted": true,
+   "revisionInserted": false,
+   "revoiced": false,
+   "voiceSecondsOriginal": 605.97,
+   "voiceSecondsNow": 605.97,
+   "checksFound": 10
+  },
+  "B10_02": {
+   "applied": true,
+   "scenesOriginal": 33,
+   "scenesNow": 34,
+   "warmupInserted": true,
+   "revisionInserted": false,
+   "revoiced": false,
+   "voiceSecondsOriginal": 624.8,
+   "voiceSecondsNow": 624.8,
+   "checksFound": 10
+  },
+  "B10_03": {
+   "applied": true,
+   "scenesOriginal": 33,
+   "scenesNow": 35,
+   "warmupInserted": true,
+   "revisionInserted": true,
+   "revoiced": false,
+   "voiceSecondsOriginal": 638.17,
+   "voiceSecondsNow": 638.17,
+   "checksFound": 10
+  },
+  "B11_01": {
+   "applied": true,
+   "scenesOriginal": 36,
+   "scenesNow": 37,
+   "warmupInserted": true,
+   "revisionInserted": false,
+   "revoiced": false,
+   "voiceSecondsOriginal": 701.96,
+   "voiceSecondsNow": 701.96,
+   "checksFound": 11
+  },
+  "B11_02": {
+   "applied": true,
+   "scenesOriginal": 36,
+   "scenesNow": 37,
+   "warmupInserted": true,
+   "revisionInserted": false,
+   "revoiced": false,
+   "voiceSecondsOriginal": 673.04,
+   "voiceSecondsNow": 673.04,
+   "checksFound": 11
+  },
+  "B11_03": {
+   "applied": true,
+   "scenesOriginal": 24,
+   "scenesNow": 26,
+   "warmupInserted": true,
+   "revisionInserted": true,
+   "revoiced": false,
+   "voiceSecondsOriginal": 486.0,
+   "voiceSecondsNow": 486.0,
+   "checksFound": 7
+  },
+  "B12_01": {
+   "applied": true,
+   "scenesOriginal": 33,
+   "scenesNow": 34,
+   "warmupInserted": true,
+   "revisionInserted": false,
+   "revoiced": false,
+   "voiceSecondsOriginal": 633.55,
+   "voiceSecondsNow": 633.55,
+   "checksFound": 10
+  },
+  "B12_02": {
+   "applied": true,
+   "scenesOriginal": 33,
+   "scenesNow": 34,
+   "warmupInserted": true,
+   "revisionInserted": false,
+   "revoiced": false,
+   "voiceSecondsOriginal": 656.38,
+   "voiceSecondsNow": 656.38,
+   "checksFound": 10
+  },
+  "B12_03": {
+   "applied": true,
+   "scenesOriginal": 33,
+   "scenesNow": 34,
+   "warmupInserted": true,
+   "revisionInserted": false,
+   "revoiced": false,
+   "voiceSecondsOriginal": 708.96,
+   "voiceSecondsNow": 708.96,
+   "checksFound": 10
+  },
+  "B12_04": {
+   "applied": true,
+   "scenesOriginal": 33,
+   "scenesNow": 35,
+   "warmupInserted": true,
+   "revisionInserted": true,
+   "revoiced": false,
+   "voiceSecondsOriginal": 677.69,
+   "voiceSecondsNow": 677.69,
+   "checksFound": 10
+  }
+ },
+ "totals": {
+  "figure_hidden": 32,
+  "unapproved_wording_applied": 3,
+  "think_time_differs": 9,
+  "no_question_card": 10,
+  "wrong_lead": 1,
+  "notation_in_voice": 12,
+  "voice_not_regenerated": 34,
+  "options_missing": 8,
+  "no_hold": 1
+ },
+ "findings": [
+  {
+   "classId": "B1_01",
+   "sceneId": "seg_03_s3",
+   "kind": "figure_hidden",
+   "severity": "medium",
+   "detail": "question refers to a figure; scene lacks refersToVisual so the card hides it"
+  },
+  {
+   "classId": "B1_01",
+   "sceneId": "seg_08_s3",
+   "kind": "figure_hidden",
+   "severity": "medium",
+   "detail": "question refers to a figure; scene lacks refersToVisual so the card hides it"
+  },
+  {
+   "classId": "B1_01",
+   "sceneId": "seg_09_s3",
+   "kind": "figure_hidden",
+   "severity": "medium",
+   "detail": "question refers to a figure; scene lacks refersToVisual so the card hides it"
+  },
+  {
+   "classId": "B1_02",
+   "sceneId": "seg_04_s3",
+   "kind": "figure_hidden",
+   "severity": "medium",
+   "detail": "question refers to a figure; scene lacks refersToVisual so the card hides it"
+  },
+  {
+   "classId": "B1_02",
+   "sceneId": "seg_07_s3",
+   "kind": "unapproved_wording_applied",
+   "severity": "high",
+   "detail": "new wording is in the narration before approval: 'What do you get when we reverse the order and compute the inner product of b with a?'"
+  },
+  {
+   "classId": "B1_02",
+   "sceneId": "seg_08_s3",
+   "kind": "figure_hidden",
+   "severity": "medium",
+   "detail": "question refers to a figure; scene lacks refersToVisual so the card hides it"
+  },
+  {
+   "classId": "B1_02",
+   "sceneId": "seg_10_s3",
+   "kind": "unapproved_wording_applied",
+   "severity": "high",
+   "detail": "new wording is in the narration before approval: 'What happens if we measure ket plus in the basis of ket plus and ket minus instead?'"
+  },
+  {
+   "classId": "B1_02",
+   "sceneId": "seg_11_s2",
+   "kind": "think_time_differs",
+   "severity": "medium",
+   "detail": "scene thinkSeconds=8 plan=15 (Mathematical calculation)"
+  },
+  {
+   "classId": "B1_02",
+   "sceneId": "seg_11_s2",
+   "kind": "unapproved_wording_applied",
+   "severity": "high",
+   "detail": "new wording is in the narration before approval: 'Can you normalise the vector one, i?'"
+  },
+  {
+   "classId": "B1_02",
+   "sceneId": "seg_11_s2",
+   "kind": "no_question_card",
+   "severity": "high",
+   "detail": "renderer layout is 'stage:mathFormula', so no question card or countdown is drawn"
+  },
+  {
+   "classId": "B1_03",
+   "sceneId": "seg_06_s3",
+   "kind": "figure_hidden",
+   "severity": "medium",
+   "detail": "question refers to a figure; scene lacks refersToVisual so the card hides it"
+  },
+  {
+   "classId": "B1_03",
+   "sceneId": "seg_07_s3",
+   "kind": "figure_hidden",
+   "severity": "medium",
+   "detail": "question refers to a figure; scene lacks refersToVisual so the card hides it"
+  },
+  {
+   "classId": "B1_03",
+   "sceneId": "seg_09_s3",
+   "kind": "figure_hidden",
+   "severity": "medium",
+   "detail": "question refers to a figure; scene lacks refersToVisual so the card hides it"
+  },
+  {
+   "classId": "B1_03",
+   "sceneId": "seg_10_s2",
+   "kind": "no_question_card",
+   "severity": "high",
+   "detail": "renderer layout is 'stage:mathFormula', so no question card or countdown is drawn"
+  },
+  {
+   "classId": "B1_04",
+   "sceneId": "seg_03_s3",
+   "kind": "think_time_differs",
+   "severity": "medium",
+   "detail": "scene thinkSeconds=8 plan=15 (Mathematical calculation)"
+  },
+  {
+   "classId": "B1_04",
+   "sceneId": "seg_03_s3",
+   "kind": "wrong_lead",
+   "severity": "high",
+   "detail": "narration calls a 'Mathematical calculation' item a yes-or-no question"
+  },
+  {
+   "classId": "B1_04",
+   "sceneId": "seg_07_s3",
+   "kind": "figure_hidden",
+   "severity": "medium",
+   "detail": "question refers to a figure; scene lacks refersToVisual so the card hides it"
+  },
+  {
+   "classId": "B1_04",
+   "sceneId": "seg_09_s2",
+   "kind": "no_question_card",
+   "severity": "high",
+   "detail": "renderer layout is 'stage:mathFormula', so no question card or countdown is drawn"
+  },
+  {
+   "classId": "B1_04",
+   "sceneId": "module_revision",
+   "kind": "notation_in_voice",
+   "severity": "high",
+   "detail": "TTS would read notation aloud: 'Question 1: |3 + 4i| = √25 = 5.'"
+  },
+  {
+   "classId": "B2_01",
+   "sceneId": null,
+   "kind": "voice_not_regenerated",
+   "severity": "high",
+   "detail": "sentence list changed but the voice/cues are still the original ones: render_masterclass.ts would pair new scenes with old timings"
+  },
+  {
+   "classId": "B2_01",
+   "sceneId": "seg_04_s3",
+   "kind": "figure_hidden",
+   "severity": "medium",
+   "detail": "question refers to a figure; scene lacks refersToVisual so the card hides it"
+  },
+  {
+   "classId": "B2_01",
+   "sceneId": "seg_11_s2",
+   "kind": "no_question_card",
+   "severity": "high",
+   "detail": "renderer layout is 'stage:cards', so no question card or countdown is drawn"
+  },
+  {
+   "classId": "B2_02",
+   "sceneId": null,
+   "kind": "voice_not_regenerated",
+   "severity": "high",
+   "detail": "sentence list changed but the voice/cues are still the original ones: render_masterclass.ts would pair new scenes with old timings"
+  },
+  {
+   "classId": "B2_02",
+   "sceneId": "seg_02_s3",
+   "kind": "figure_hidden",
+   "severity": "medium",
+   "detail": "question refers to a figure; scene lacks refersToVisual so the card hides it"
+  },
+  {
+   "classId": "B2_02",
+   "sceneId": "module_revision",
+   "kind": "notation_in_voice",
+   "severity": "high",
+   "detail": "TTS would read notation aloud: 'Question 1: Var = 1 − (−0.4)² = 1 − 0.16 = 0.84.'"
+  },
+  {
+   "classId": "B3_01",
+   "sceneId": null,
+   "kind": "voice_not_regenerated",
+   "severity": "high",
+   "detail": "sentence list changed but the voice/cues are still the original ones: render_masterclass.ts would pair new scenes with old timings"
+  },
+  {
+   "classId": "B3_01",
+   "sceneId": "seg_03_s3",
+   "kind": "options_missing",
+   "severity": "medium",
+   "detail": "plan has options ['Dim blue light', 'Intense red light']"
+  },
+  {
+   "classId": "B3_01",
+   "sceneId": "seg_07_s3",
+   "kind": "figure_hidden",
+   "severity": "medium",
+   "detail": "question refers to a figure; scene lacks refersToVisual so the card hides it"
+  },
+  {
+   "classId": "B3_02",
+   "sceneId": null,
+   "kind": "voice_not_regenerated",
+   "severity": "high",
+   "detail": "sentence list changed but the voice/cues are still the original ones: render_masterclass.ts would pair new scenes with old timings"
+  },
+  {
+   "classId": "B3_02",
+   "sceneId": "seg_02_s3",
+   "kind": "figure_hidden",
+   "severity": "medium",
+   "detail": "question refers to a figure; scene lacks refersToVisual so the card hides it"
+  },
+  {
+   "classId": "B3_02",
+   "sceneId": "seg_07_s3",
+   "kind": "figure_hidden",
+   "severity": "medium",
+   "detail": "question refers to a figure; scene lacks refersToVisual so the card hides it"
+  },
+  {
+   "classId": "B3_03",
+   "sceneId": null,
+   "kind": "voice_not_regenerated",
+   "severity": "high",
+   "detail": "sentence list changed but the voice/cues are still the original ones: render_masterclass.ts would pair new scenes with old timings"
+  },
+  {
+   "classId": "B3_03",
+   "sceneId": "seg_02_s3",
+   "kind": "figure_hidden",
+   "severity": "medium",
+   "detail": "question refers to a figure; scene lacks refersToVisual so the card hides it"
+  },
+  {
+   "classId": "B3_03",
+   "sceneId": "seg_10_s2",
+   "kind": "no_question_card",
+   "severity": "high",
+   "detail": "renderer layout is 'stage:mathFormula', so no question card or countdown is drawn"
+  },
+  {
+   "classId": "B3_03",
+   "sceneId": "module_revision",
+   "kind": "notation_in_voice",
+   "severity": "high",
+   "detail": "TTS would read notation aloud: 'Question 1: P = 1² = 1.'"
+  },
+  {
+   "classId": "B4_01",
+   "sceneId": null,
+   "kind": "voice_not_regenerated",
+   "severity": "high",
+   "detail": "sentence list changed but the voice/cues are still the original ones: render_masterclass.ts would pair new scenes with old timings"
+  },
+  {
+   "classId": "B4_02",
+   "sceneId": null,
+   "kind": "voice_not_regenerated",
+   "severity": "high",
+   "detail": "sentence list changed but the voice/cues are still the original ones: render_masterclass.ts would pair new scenes with old timings"
+  },
+  {
+   "classId": "B4_03",
+   "sceneId": null,
+   "kind": "voice_not_regenerated",
+   "severity": "high",
+   "detail": "sentence list changed but the voice/cues are still the original ones: render_masterclass.ts would pair new scenes with old timings"
+  },
+  {
+   "classId": "B4_03",
+   "sceneId": "seg_04_s3",
+   "kind": "figure_hidden",
+   "severity": "medium",
+   "detail": "question refers to a figure; scene lacks refersToVisual so the card hides it"
+  },
+  {
+   "classId": "B4_04",
+   "sceneId": null,
+   "kind": "voice_not_regenerated",
+   "severity": "high",
+   "detail": "sentence list changed but the voice/cues are still the original ones: render_masterclass.ts would pair new scenes with old timings"
+  },
+  {
+   "classId": "B4_04",
+   "sceneId": "module_revision",
+   "kind": "notation_in_voice",
+   "severity": "high",
+   "detail": "TTS would read notation aloud: 'Question 1: |β| = 0.8.'"
+  },
+  {
+   "classId": "B5_01",
+   "sceneId": null,
+   "kind": "voice_not_regenerated",
+   "severity": "high",
+   "detail": "sentence list changed but the voice/cues are still the original ones: render_masterclass.ts would pair new scenes with old timings"
+  },
+  {
+   "classId": "B5_02",
+   "sceneId": null,
+   "kind": "voice_not_regenerated",
+   "severity": "high",
+   "detail": "sentence list changed but the voice/cues are still the original ones: render_masterclass.ts would pair new scenes with old timings"
+  },
+  {
+   "classId": "B5_02",
+   "sceneId": "seg_02_s3",
+   "kind": "think_time_differs",
+   "severity": "medium",
+   "detail": "scene thinkSeconds=12 plan=10 (Multiple choice)"
+  },
+  {
+   "classId": "B5_02",
+   "sceneId": "seg_02_s3",
+   "kind": "options_missing",
+   "severity": "medium",
+   "detail": "plan has options ['Increase x', 'Decrease x']"
+  },
+  {
+   "classId": "B5_02",
+   "sceneId": "seg_05_s3",
+   "kind": "figure_hidden",
+   "severity": "medium",
+   "detail": "question refers to a figure; scene lacks refersToVisual so the card hides it"
+  },
+  {
+   "classId": "B5_03",
+   "sceneId": null,
+   "kind": "voice_not_regenerated",
+   "severity": "high",
+   "detail": "sentence list changed but the voice/cues are still the original ones: render_masterclass.ts would pair new scenes with old timings"
+  },
+  {
+   "classId": "B5_03",
+   "sceneId": "seg_05_s3",
+   "kind": "figure_hidden",
+   "severity": "medium",
+   "detail": "question refers to a figure; scene lacks refersToVisual so the card hides it"
+  },
+  {
+   "classId": "B5_03",
+   "sceneId": "module_revision",
+   "kind": "notation_in_voice",
+   "severity": "high",
+   "detail": "TTS would read notation aloud: 'Question 2: θ = 2 − 0.25 × 4 = 1.'"
+  },
+  {
+   "classId": "B6_01",
+   "sceneId": null,
+   "kind": "voice_not_regenerated",
+   "severity": "high",
+   "detail": "sentence list changed but the voice/cues are still the original ones: render_masterclass.ts would pair new scenes with old timings"
+  },
+  {
+   "classId": "B6_02",
+   "sceneId": null,
+   "kind": "voice_not_regenerated",
+   "severity": "high",
+   "detail": "sentence list changed but the voice/cues are still the original ones: render_masterclass.ts would pair new scenes with old timings"
+  },
+  {
+   "classId": "B6_03",
+   "sceneId": null,
+   "kind": "voice_not_regenerated",
+   "severity": "high",
+   "detail": "sentence list changed but the voice/cues are still the original ones: render_masterclass.ts would pair new scenes with old timings"
+  },
+  {
+   "classId": "B6_03",
+   "sceneId": "module_revision",
+   "kind": "notation_in_voice",
+   "severity": "high",
+   "detail": "TTS would read notation aloud: 'Question 1: Z|+⟩ = |−⟩.'"
+  },
+  {
+   "classId": "B7_01",
+   "sceneId": null,
+   "kind": "voice_not_regenerated",
+   "severity": "high",
+   "detail": "sentence list changed but the voice/cues are still the original ones: render_masterclass.ts would pair new scenes with old timings"
+  },
+  {
+   "classId": "B7_01",
+   "sceneId": "seg_09_s3",
+   "kind": "think_time_differs",
+   "severity": "medium",
+   "detail": "scene thinkSeconds=12 plan=10 (Multiple choice)"
+  },
+  {
+   "classId": "B7_01",
+   "sceneId": "seg_09_s3",
+   "kind": "options_missing",
+   "severity": "medium",
+   "detail": "plan has options ['Product state', 'Entangled state']"
+  },
+  {
+   "classId": "B7_01",
+   "sceneId": "seg_09_s3",
+   "kind": "figure_hidden",
+   "severity": "medium",
+   "detail": "question refers to a figure; scene lacks refersToVisual so the card hides it"
+  },
+  {
+   "classId": "B7_01",
+   "sceneId": "seg_11_s2",
+   "kind": "think_time_differs",
+   "severity": "medium",
+   "detail": "scene thinkSeconds=8 plan=10 (Multiple choice)"
+  },
+  {
+   "classId": "B7_01",
+   "sceneId": "seg_11_s2",
+   "kind": "options_missing",
+   "severity": "medium",
+   "detail": "plan has options ['Product state', 'Entangled state']"
+  },
+  {
+   "classId": "B7_02",
+   "sceneId": null,
+   "kind": "voice_not_regenerated",
+   "severity": "high",
+   "detail": "sentence list changed but the voice/cues are still the original ones: render_masterclass.ts would pair new scenes with old timings"
+  },
+  {
+   "classId": "B7_02",
+   "sceneId": "seg_06_s3",
+   "kind": "figure_hidden",
+   "severity": "medium",
+   "detail": "question refers to a figure; scene lacks refersToVisual so the card hides it"
+  },
+  {
+   "classId": "B7_02",
+   "sceneId": "seg_07_s3",
+   "kind": "figure_hidden",
+   "severity": "medium",
+   "detail": "question refers to a figure; scene lacks refersToVisual so the card hides it"
+  },
+  {
+   "classId": "B7_02",
+   "sceneId": "seg_11_s2",
+   "kind": "no_question_card",
+   "severity": "high",
+   "detail": "renderer layout is 'stage:mathFormula', so no question card or countdown is drawn"
+  },
+  {
+   "classId": "B7_03",
+   "sceneId": null,
+   "kind": "voice_not_regenerated",
+   "severity": "high",
+   "detail": "sentence list changed but the voice/cues are still the original ones: render_masterclass.ts would pair new scenes with old timings"
+  },
+  {
+   "classId": "B7_03",
+   "sceneId": "seg_07_s3",
+   "kind": "figure_hidden",
+   "severity": "medium",
+   "detail": "question refers to a figure; scene lacks refersToVisual so the card hides it"
+  },
+  {
+   "classId": "B7_03",
+   "sceneId": "seg_11_s2",
+   "kind": "figure_hidden",
+   "severity": "medium",
+   "detail": "question refers to a figure; scene lacks refersToVisual so the card hides it"
+  },
+  {
+   "classId": "B7_03",
+   "sceneId": "module_revision",
+   "kind": "notation_in_voice",
+   "severity": "high",
+   "detail": "TTS would read notation aloud: 'Question 1: ad ≠ bc: entangled.'"
+  },
+  {
+   "classId": "B8_01",
+   "sceneId": null,
+   "kind": "voice_not_regenerated",
+   "severity": "high",
+   "detail": "sentence list changed but the voice/cues are still the original ones: render_masterclass.ts would pair new scenes with old timings"
+  },
+  {
+   "classId": "B8_01",
+   "sceneId": "seg_04_s3",
+   "kind": "figure_hidden",
+   "severity": "medium",
+   "detail": "question refers to a figure; scene lacks refersToVisual so the card hides it"
+  },
+  {
+   "classId": "B8_02",
+   "sceneId": null,
+   "kind": "voice_not_regenerated",
+   "severity": "high",
+   "detail": "sentence list changed but the voice/cues are still the original ones: render_masterclass.ts would pair new scenes with old timings"
+  },
+  {
+   "classId": "B8_02",
+   "sceneId": "seg_11_s3",
+   "kind": "think_time_differs",
+   "severity": "medium",
+   "detail": "scene thinkSeconds=12 plan=10 (Multiple choice)"
+  },
+  {
+   "classId": "B8_02",
+   "sceneId": "seg_11_s3",
+   "kind": "options_missing",
+   "severity": "medium",
+   "detail": "plan has options ['GHZ states', 'W states']"
+  },
+  {
+   "classId": "B8_03",
+   "sceneId": null,
+   "kind": "voice_not_regenerated",
+   "severity": "high",
+   "detail": "sentence list changed but the voice/cues are still the original ones: render_masterclass.ts would pair new scenes with old timings"
+  },
+  {
+   "classId": "B8_03",
+   "sceneId": "seg_11_s2",
+   "kind": "no_question_card",
+   "severity": "high",
+   "detail": "renderer layout is 'stage:mathFormula', so no question card or countdown is drawn"
+  },
+  {
+   "classId": "B8_03",
+   "sceneId": "module_revision",
+   "kind": "notation_in_voice",
+   "severity": "high",
+   "detail": "TTS would read notation aloud: 'Question 1: Result: (|01⟩ + |10⟩)/√2 = |Ψ⁺⟩.'"
+  },
+  {
+   "classId": "B9_01",
+   "sceneId": null,
+   "kind": "voice_not_regenerated",
+   "severity": "high",
+   "detail": "sentence list changed but the voice/cues are still the original ones: render_masterclass.ts would pair new scenes with old timings"
+  },
+  {
+   "classId": "B9_01",
+   "sceneId": "seg_02_s3",
+   "kind": "figure_hidden",
+   "severity": "medium",
+   "detail": "question refers to a figure; scene lacks refersToVisual so the card hides it"
+  },
+  {
+   "classId": "B9_01",
+   "sceneId": "seg_11_s2",
+   "kind": "no_question_card",
+   "severity": "high",
+   "detail": "renderer layout is 'stage:mathFormula', so no question card or countdown is drawn"
+  },
+  {
+   "classId": "B9_02",
+   "sceneId": null,
+   "kind": "voice_not_regenerated",
+   "severity": "high",
+   "detail": "sentence list changed but the voice/cues are still the original ones: render_masterclass.ts would pair new scenes with old timings"
+  },
+  {
+   "classId": "B9_03",
+   "sceneId": null,
+   "kind": "voice_not_regenerated",
+   "severity": "high",
+   "detail": "sentence list changed but the voice/cues are still the original ones: render_masterclass.ts would pair new scenes with old timings"
+  },
+  {
+   "classId": "B9_03",
+   "sceneId": "seg_11_s2",
+   "kind": "no_question_card",
+   "severity": "high",
+   "detail": "renderer layout is 'stage:mathFormula', so no question card or countdown is drawn"
+  },
+  {
+   "classId": "B9_03",
+   "sceneId": "module_revision",
+   "kind": "notation_in_voice",
+   "severity": "high",
+   "detail": "TTS would read notation aloud: 'Question 1: U = (I ⊗ Z) · CNOT · (H ⊗ I).'"
+  },
+  {
+   "classId": "B10_01",
+   "sceneId": null,
+   "kind": "voice_not_regenerated",
+   "severity": "high",
+   "detail": "sentence list changed but the voice/cues are still the original ones: render_masterclass.ts would pair new scenes with old timings"
+  },
+  {
+   "classId": "B10_01",
+   "sceneId": "seg_05_s3",
+   "kind": "think_time_differs",
+   "severity": "medium",
+   "detail": "scene thinkSeconds=12 plan=10 (Multiple choice)"
+  },
+  {
+   "classId": "B10_01",
+   "sceneId": "seg_05_s3",
+   "kind": "options_missing",
+   "severity": "medium",
+   "detail": "plan has options ['\"update\"', '\"Add CHSH circuits and S estimate\"']"
+  },
+  {
+   "classId": "B10_01",
+   "sceneId": "seg_09_s3",
+   "kind": "figure_hidden",
+   "severity": "medium",
+   "detail": "question refers to a figure; scene lacks refersToVisual so the card hides it"
+  },
+  {
+   "classId": "B10_02",
+   "sceneId": null,
+   "kind": "voice_not_regenerated",
+   "severity": "high",
+   "detail": "sentence list changed but the voice/cues are still the original ones: render_masterclass.ts would pair new scenes with old timings"
+  },
+  {
+   "classId": "B10_03",
+   "sceneId": null,
+   "kind": "voice_not_regenerated",
+   "severity": "high",
+   "detail": "sentence list changed but the voice/cues are still the original ones: render_masterclass.ts would pair new scenes with old timings"
+  },
+  {
+   "classId": "B10_03",
+   "sceneId": "module_revision",
+   "kind": "notation_in_voice",
+   "severity": "high",
+   "detail": "TTS would read notation aloud: 'Question 1: {'0': 0.5, '1': 0.5}.'"
+  },
+  {
+   "classId": "B11_01",
+   "sceneId": null,
+   "kind": "voice_not_regenerated",
+   "severity": "high",
+   "detail": "sentence list changed but the voice/cues are still the original ones: render_masterclass.ts would pair new scenes with old timings"
+  },
+  {
+   "classId": "B11_01",
+   "sceneId": "seg_05_s3",
+   "kind": "figure_hidden",
+   "severity": "medium",
+   "detail": "question refers to a figure; scene lacks refersToVisual so the card hides it"
+  },
+  {
+   "classId": "B11_02",
+   "sceneId": null,
+   "kind": "voice_not_regenerated",
+   "severity": "high",
+   "detail": "sentence list changed but the voice/cues are still the original ones: render_masterclass.ts would pair new scenes with old timings"
+  },
+  {
+   "classId": "B11_02",
+   "sceneId": "seg_04_s3",
+   "kind": "figure_hidden",
+   "severity": "medium",
+   "detail": "question refers to a figure; scene lacks refersToVisual so the card hides it"
+  },
+  {
+   "classId": "B11_03",
+   "sceneId": null,
+   "kind": "voice_not_regenerated",
+   "severity": "high",
+   "detail": "sentence list changed but the voice/cues are still the original ones: render_masterclass.ts would pair new scenes with old timings"
+  },
+  {
+   "classId": "B11_03",
+   "sceneId": "module_revision",
+   "kind": "notation_in_voice",
+   "severity": "high",
+   "detail": "TTS would read notation aloud: 'Question 1: m0 = 1 → then Z.'"
+  },
+  {
+   "classId": "B12_01",
+   "sceneId": null,
+   "kind": "voice_not_regenerated",
+   "severity": "high",
+   "detail": "sentence list changed but the voice/cues are still the original ones: render_masterclass.ts would pair new scenes with old timings"
+  },
+  {
+   "classId": "B12_01",
+   "sceneId": "seg_05_s3",
+   "kind": "figure_hidden",
+   "severity": "medium",
+   "detail": "question refers to a figure; scene lacks refersToVisual so the card hides it"
+  },
+  {
+   "classId": "B12_02",
+   "sceneId": null,
+   "kind": "voice_not_regenerated",
+   "severity": "high",
+   "detail": "sentence list changed but the voice/cues are still the original ones: render_masterclass.ts would pair new scenes with old timings"
+  },
+  {
+   "classId": "B12_02",
+   "sceneId": "seg_11_s2",
+   "kind": "think_time_differs",
+   "severity": "medium",
+   "detail": "scene thinkSeconds=8 plan=10 (Multiple choice)"
+  },
+  {
+   "classId": "B12_02",
+   "sceneId": "seg_11_s2",
+   "kind": "options_missing",
+   "severity": "medium",
+   "detail": "plan has options ['Constant', 'Balanced']"
+  },
+  {
+   "classId": "B12_03",
+   "sceneId": null,
+   "kind": "voice_not_regenerated",
+   "severity": "high",
+   "detail": "sentence list changed but the voice/cues are still the original ones: render_masterclass.ts would pair new scenes with old timings"
+  },
+  {
+   "classId": "B12_03",
+   "sceneId": "seg_03_s3",
+   "kind": "figure_hidden",
+   "severity": "medium",
+   "detail": "question refers to a figure; scene lacks refersToVisual so the card hides it"
+  },
+  {
+   "classId": "B12_04",
+   "sceneId": null,
+   "kind": "voice_not_regenerated",
+   "severity": "high",
+   "detail": "sentence list changed but the voice/cues are still the original ones: render_masterclass.ts would pair new scenes with old timings"
+  },
+  {
+   "classId": "B12_04",
+   "sceneId": "seg_03_s3",
+   "kind": "think_time_differs",
+   "severity": "medium",
+   "detail": "scene thinkSeconds=12 plan=10 (Multiple choice)"
+  },
+  {
+   "classId": "B12_04",
+   "sceneId": "seg_03_s3",
+   "kind": "options_missing",
+   "severity": "medium",
+   "detail": "plan has options ['A large noisy device', 'A smaller device with low error rates']"
+  },
+  {
+   "classId": "B12_04",
+   "sceneId": "seg_06_s3",
+   "kind": "no_hold",
+   "severity": "high",
+   "detail": "no sentence of this scene has a thinking pause"
+  },
+  {
+   "classId": "B12_04",
+   "sceneId": "seg_06_s3",
+   "kind": "no_question_card",
+   "severity": "high",
+   "detail": "renderer layout is 'stage:cards', so no question card or countdown is drawn"
+  },
+  {
+   "classId": "B12_04",
+   "sceneId": "seg_07_s3",
+   "kind": "figure_hidden",
+   "severity": "medium",
+   "detail": "question refers to a figure; scene lacks refersToVisual so the card hides it"
+  },
+  {
+   "classId": "B12_04",
+   "sceneId": "seg_08_s3",
+   "kind": "figure_hidden",
+   "severity": "medium",
+   "detail": "question refers to a figure; scene lacks refersToVisual so the card hides it"
+  },
+  {
+   "classId": "B12_04",
+   "sceneId": "module_revision",
+   "kind": "notation_in_voice",
+   "severity": "high",
+   "detail": "TTS would read notation aloud: 'Question 3: s₁ = s₂ = 1 → s = 011.'"
+  }
+ ]
+}

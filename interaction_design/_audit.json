@@ -43,13 +43,13 @@
   "B1_04": {
    "topics": 7,
    "types": {
-    "true_or_false": 3,
+    "true_or_false": 2,
+    "mathematical_calculation": 2,
     "explain_in_your_own_words": 1,
     "predict_the_outcome": 1,
-    "conceptual_understanding": 1,
-    "mathematical_calculation": 1
+    "conceptual_understanding": 1
    },
-   "longestSameTypeRun": 2,
+   "longestSameTypeRun": 1,
    "videoPresent": true,
    "misconceptionsListed": 3,
    "misconceptionsPlaced": 2
@@ -83,7 +83,8 @@
   "B3_01": {
    "topics": 8,
    "types": {
-    "conceptual_understanding": 4,
+    "conceptual_understanding": 3,
+    "multiple_choice": 1,
     "explain_in_your_own_words": 1,
     "predict_the_outcome": 1,
     "true_or_false": 2
@@ -198,11 +199,12 @@
   "B5_02": {
    "topics": 8,
    "types": {
-    "practical_application": 2,
+    "multiple_choice": 1,
     "mathematical_calculation": 1,
     "conceptual_understanding": 2,
     "predict_the_outcome": 2,
-    "explain_in_your_own_words": 1
+    "explain_in_your_own_words": 1,
+    "practical_application": 1
    },
    "longestSameTypeRun": 1,
    "videoPresent": true,
@@ -275,8 +277,9 @@
     "mathematical_calculation": 2,
     "true_or_false": 1,
     "find_the_mistake": 1,
-    "predict_the_outcome": 2,
+    "predict_the_outcome": 1,
     "conceptual_understanding": 1,
+    "multiple_choice": 1,
     "explain_in_your_own_words": 1
    },
    "longestSameTypeRun": 2,
@@ -337,7 +340,7 @@
     "true_or_false": 1,
     "predict_the_outcome": 2,
     "explain_in_your_own_words": 1,
-    "practical_application": 1
+    "multiple_choice": 1
    },
    "longestSameTypeRun": 1,
    "videoPresent": true,
@@ -409,7 +412,7 @@
     "code_debugging": 3,
     "explain_in_your_own_words": 2,
     "code_prediction": 2,
-    "practical_application": 1,
+    "multiple_choice": 1,
     "predict_the_outcome": 1
    },
    "longestSameTypeRun": 1,
@@ -543,7 +546,7 @@
    "topics": 9,
    "types": {
     "conceptual_understanding": 4,
-    "practical_application": 1,
+    "multiple_choice": 1,
     "true_or_false": 1,
     "predict_the_outcome": 1,
     "explain_in_your_own_words": 2

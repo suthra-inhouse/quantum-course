@@ -12,7 +12,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B1_01_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v22/lectures_workspace/notepad/B1_01_scenes.json",
-     "cueFile": "tools/voice/woman/B1_01_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B1_01_woman.cues.json",
      "planFile": "course_content/B1/B1_01/plan.json",
      "durationSeconds": 569.09,
      "learningObjectives": [
@@ -376,7 +376,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B1_02_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v22/lectures_workspace/notepad/B1_02_scenes.json",
-     "cueFile": "tools/voice/woman/B1_02_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B1_02_woman.cues.json",
      "planFile": "course_content/B1/B1_02/plan.json",
      "durationSeconds": 772.25,
      "learningObjectives": [
@@ -769,7 +769,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B1_03_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v22/lectures_workspace/notepad/B1_03_scenes.json",
-     "cueFile": "tools/voice/woman/B1_03_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B1_03_woman.cues.json",
      "planFile": "course_content/B1/B1_03/plan.json",
      "durationSeconds": 676.92,
      "learningObjectives": [
@@ -1135,7 +1135,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B1_04_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v22/lectures_workspace/notepad/B1_04_scenes.json",
-     "cueFile": "tools/voice/woman/B1_04_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B1_04_woman.cues.json",
      "planFile": "course_content/B1/B1_04/plan.json",
      "durationSeconds": 622.57,
      "learningObjectives": [
@@ -1443,7 +1443,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B2_01_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v22/lectures_workspace/notepad/B2_01_scenes.json",
-     "cueFile": "tools/voice/woman/B2_01_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B2_01_woman.cues.json",
      "planFile": "course_content/B2/B2_01/plan.json",
      "durationSeconds": 798.3,
      "learningObjectives": [
@@ -1840,7 +1840,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B2_02_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v23/lectures_workspace/notepad/B2_02_scenes.json",
-     "cueFile": "tools/voice/woman/B2_02_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B2_02_woman.cues.json",
      "planFile": "course_content/B2/B2_02/plan.json",
      "durationSeconds": 730.86,
      "learningObjectives": [
@@ -2236,7 +2236,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B3_01_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v22/lectures_workspace/notepad/B3_01_scenes.json",
-     "cueFile": "tools/voice/woman/B3_01_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B3_01_woman.cues.json",
      "planFile": "course_content/B3/B3_01/plan.json",
      "durationSeconds": 653.42,
      "learningObjectives": [
@@ -2592,7 +2592,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B3_02_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v23/lectures_workspace/notepad/B3_02_scenes.json",
-     "cueFile": "tools/voice/woman/B3_02_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B3_02_woman.cues.json",
      "planFile": "course_content/B3/B3_02/plan.json",
      "durationSeconds": 728.37,
      "learningObjectives": [
@@ -2978,7 +2978,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B3_03_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v22/lectures_workspace/notepad/B3_03_scenes.json",
-     "cueFile": "tools/voice/woman/B3_03_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B3_03_woman.cues.json",
      "planFile": "course_content/B3/B3_03/plan.json",
      "durationSeconds": 666.65,
      "learningObjectives": [
@@ -3328,7 +3328,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B4_01_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v22/lectures_workspace/notepad/B4_01_scenes.json",
-     "cueFile": "tools/voice/woman/B4_01_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B4_01_woman.cues.json",
      "planFile": "course_content/B4/B4_01/plan.json",
      "durationSeconds": 516.39,
      "learningObjectives": [
@@ -3583,7 +3583,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B4_02_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v22/lectures_workspace/notepad/B4_02_scenes.json",
-     "cueFile": "tools/voice/woman/B4_02_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B4_02_woman.cues.json",
      "planFile": "course_content/B4/B4_02/plan.json",
      "durationSeconds": 679.41,
      "learningObjectives": [
@@ -3954,7 +3954,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B4_03_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v23/lectures_workspace/notepad/B4_03_scenes.json",
-     "cueFile": "tools/voice/woman/B4_03_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B4_03_woman.cues.json",
      "planFile": "course_content/B4/B4_03/plan.json",
      "durationSeconds": 720.32,
      "learningObjectives": [
@@ -4614,7 +4614,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B5_01_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v22/lectures_workspace/notepad/B5_01_scenes.json",
-     "cueFile": "tools/voice/woman/B5_01_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B5_01_woman.cues.json",
      "planFile": "course_content/B5/B5_01/plan.json",
      "durationSeconds": 637.41,
      "learningObjectives": [
@@ -4989,7 +4989,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B5_02_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v22/lectures_workspace/notepad/B5_02_scenes.json",
-     "cueFile": "tools/voice/woman/B5_02_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B5_02_woman.cues.json",
      "planFile": "course_content/B5/B5_02/plan.json",
      "durationSeconds": 644.57,
      "learningObjectives": [
@@ -5358,7 +5358,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B5_03_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v22/lectures_workspace/notepad/B5_03_scenes.json",
-     "cueFile": "tools/voice/woman/B5_03_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B5_03_woman.cues.json",
      "planFile": "course_content/B5/B5_03/plan.json",
      "durationSeconds": 713.21,
      "learningObjectives": [
@@ -5768,7 +5768,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B6_01_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v23/lectures_workspace/notepad/B6_01_scenes.json",
-     "cueFile": "tools/voice/woman/B6_01_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B6_01_woman.cues.json",
      "planFile": "course_content/B6/B6_01/plan.json",
      "durationSeconds": 660.77,
      "learningObjectives": [
@@ -6142,7 +6142,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B6_02_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v23/lectures_workspace/notepad/B6_02_scenes.json",
-     "cueFile": "tools/voice/woman/B6_02_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B6_02_woman.cues.json",
      "planFile": "course_content/B6/B6_02/plan.json",
      "durationSeconds": 713.34,
      "learningObjectives": [
@@ -6532,7 +6532,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B6_03_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v23/lectures_workspace/notepad/B6_03_scenes.json",
-     "cueFile": "tools/voice/woman/B6_03_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B6_03_woman.cues.json",
      "planFile": "course_content/B6/B6_03/plan.json",
      "durationSeconds": 674.78,
      "learningObjectives": [
@@ -6903,7 +6903,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B7_01_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v22/lectures_workspace/notepad/B7_01_scenes.json",
-     "cueFile": "tools/voice/woman/B7_01_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B7_01_woman.cues.json",
      "planFile": "course_content/B7/B7_01/plan.json",
      "durationSeconds": 667.6,
      "learningObjectives": [
@@ -7253,7 +7253,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B7_02_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v22/lectures_workspace/notepad/B7_02_scenes.json",
-     "cueFile": "tools/voice/woman/B7_02_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B7_02_woman.cues.json",
      "planFile": "course_content/B7/B7_02/plan.json",
      "durationSeconds": 660.64,
      "learningObjectives": [
@@ -7614,7 +7614,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B7_03_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v22/lectures_workspace/notepad/B7_03_scenes.json",
-     "cueFile": "tools/voice/woman/B7_03_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B7_03_woman.cues.json",
      "planFile": "course_content/B7/B7_03/plan.json",
      "durationSeconds": 631.47,
      "learningObjectives": [
@@ -7969,7 +7969,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B8_01_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v22/lectures_workspace/notepad/B8_01_scenes.json",
-     "cueFile": "tools/voice/woman/B8_01_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B8_01_woman.cues.json",
      "planFile": "course_content/B8/B8_01/plan.json",
      "durationSeconds": 664.2,
      "learningObjectives": [
@@ -8337,7 +8337,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B8_02_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v23/lectures_workspace/notepad/B8_02_scenes.json",
-     "cueFile": "tools/voice/woman/B8_02_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B8_02_woman.cues.json",
      "planFile": "course_content/B8/B8_02/plan.json",
      "durationSeconds": 733.21,
      "learningObjectives": [
@@ -8732,7 +8732,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B8_03_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v22/lectures_workspace/notepad/B8_03_scenes.json",
-     "cueFile": "tools/voice/woman/B8_03_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B8_03_woman.cues.json",
      "planFile": "course_content/B8/B8_03/plan.json",
      "durationSeconds": 667.49,
      "learningObjectives": [
@@ -9092,7 +9092,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B9_01_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v22/lectures_workspace/notepad/B9_01_scenes.json",
-     "cueFile": "tools/voice/woman/B9_01_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B9_01_woman.cues.json",
      "planFile": "course_content/B9/B9_01/plan.json",
      "durationSeconds": 670.98,
      "learningObjectives": [
@@ -9450,7 +9450,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B9_02_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v22/lectures_workspace/notepad/B9_02_scenes.json",
-     "cueFile": "tools/voice/woman/B9_02_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B9_02_woman.cues.json",
      "planFile": "course_content/B9/B9_02/plan.json",
      "durationSeconds": 645.52,
      "learningObjectives": [
@@ -9810,7 +9810,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B9_03_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v23/lectures_workspace/notepad/B9_03_scenes.json",
-     "cueFile": "tools/voice/woman/B9_03_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B9_03_woman.cues.json",
      "planFile": "course_content/B9/B9_03/plan.json",
      "durationSeconds": 676.94,
      "learningObjectives": [
@@ -10185,7 +10185,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B10_01_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v22/lectures_workspace/notepad/B10_01_scenes.json",
-     "cueFile": "tools/voice/woman/B10_01_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B10_01_woman.cues.json",
      "planFile": "course_content/B10/B10_01/plan.json",
      "durationSeconds": 607.97,
      "learningObjectives": [
@@ -10541,7 +10541,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B10_02_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v22/lectures_workspace/notepad/B10_02_scenes.json",
-     "cueFile": "tools/voice/woman/B10_02_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B10_02_woman.cues.json",
      "planFile": "course_content/B10/B10_02/plan.json",
      "durationSeconds": 626.8,
      "learningObjectives": [
@@ -10897,7 +10897,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B10_03_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v22/lectures_workspace/notepad/B10_03_scenes.json",
-     "cueFile": "tools/voice/woman/B10_03_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B10_03_woman.cues.json",
      "planFile": "course_content/B10/B10_03/plan.json",
      "durationSeconds": 640.17,
      "learningObjectives": [
@@ -11254,7 +11254,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B11_01_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v22/lectures_workspace/notepad/B11_01_scenes.json",
-     "cueFile": "tools/voice/woman/B11_01_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B11_01_woman.cues.json",
      "planFile": "course_content/B11/B11_01/plan.json",
      "durationSeconds": 703.96,
      "learningObjectives": [
@@ -11616,7 +11616,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B11_02_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v22/lectures_workspace/notepad/B11_02_scenes.json",
-     "cueFile": "tools/voice/woman/B11_02_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B11_02_woman.cues.json",
      "planFile": "course_content/B11/B11_02/plan.json",
      "durationSeconds": 675.04,
      "learningObjectives": [
@@ -11991,7 +11991,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B11_03_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v22/lectures_workspace/notepad/B11_03_scenes.json",
-     "cueFile": "tools/voice/woman/B11_03_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B11_03_woman.cues.json",
      "planFile": "course_content/B11/B11_03/plan.json",
      "durationSeconds": 488.0,
      "learningObjectives": [
@@ -12245,7 +12245,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B12_01_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v23/lectures_workspace/notepad/B12_01_scenes.json",
-     "cueFile": "tools/voice/woman/B12_01_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B12_01_woman.cues.json",
      "planFile": "course_content/B12/B12_01/plan.json",
      "durationSeconds": 635.55,
      "learningObjectives": [
@@ -12602,7 +12602,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B12_02_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v23/lectures_workspace/notepad/B12_02_scenes.json",
-     "cueFile": "tools/voice/woman/B12_02_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B12_02_woman.cues.json",
      "planFile": "course_content/B12/B12_02/plan.json",
      "durationSeconds": 658.38,
      "learningObjectives": [
@@ -12956,7 +12956,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B12_03_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v23/lectures_workspace/notepad/B12_03_scenes.json",
-     "cueFile": "tools/voice/woman/B12_03_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B12_03_woman.cues.json",
      "planFile": "course_content/B12/B12_03/plan.json",
      "durationSeconds": 710.96,
      "learningObjectives": [
@@ -13300,7 +13300,7 @@
      "video": "output/Quantum_Beginner_38_Videos_18-12-2026/B12_04_masterclass.mp4",
      "videoMissing": false,
      "sceneFile": "_render_v22/lectures_workspace/notepad/B12_04_scenes.json",
-     "cueFile": "tools/voice/woman/B12_04_woman.cues.json",
+     "cueFile": "tools/voice/woman_orig/B12_04_woman.cues.json",
      "planFile": "course_content/B12/B12_04/plan.json",
      "durationSeconds": 679.69,
      "learningObjectives": [

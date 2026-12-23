@@ -1,0 +1,134 @@
+{
+ "method": "WCAG 2.x relative luminance; AA = 4.5:1 normal text, 3:1 large text (>= 24 px regular / 18.66 px bold at 1x)",
+ "source": "src/remotion/masterclass/kit.tsx MC + prompt palette",
+ "rows": [
+  {
+   "token": "axis",
+   "hex": "#8AA4C4",
+   "onBg_081524": 7.16,
+   "onPanel_11283D": 5.87,
+   "passesAA_text_on_panel": true,
+   "passesAA_large_on_panel": true
+  },
+  {
+   "token": "text",
+   "hex": "#F4F8FF",
+   "onBg_081524": 17.25,
+   "onPanel_11283D": 14.14,
+   "passesAA_text_on_panel": true,
+   "passesAA_large_on_panel": true
+  },
+  {
+   "token": "muted",
+   "hex": "#B6C7DE",
+   "onBg_081524": 10.68,
+   "onPanel_11283D": 8.76,
+   "passesAA_text_on_panel": true,
+   "passesAA_large_on_panel": true
+  },
+  {
+   "token": "dim",
+   "hex": "#7D97B8",
+   "onBg_081524": 6.12,
+   "onPanel_11283D": 5.01,
+   "passesAA_text_on_panel": true,
+   "passesAA_large_on_panel": true
+  },
+  {
+   "token": "cyan",
+   "hex": "#57E5DB",
+   "onBg_081524": 11.93,
+   "onPanel_11283D": 9.78,
+   "passesAA_text_on_panel": true,
+   "passesAA_large_on_panel": true
+  },
+  {
+   "token": "blue",
+   "hex": "#4EA1FF",
+   "onBg_081524": 6.88,
+   "onPanel_11283D": 5.64,
+   "passesAA_text_on_panel": true,
+   "passesAA_large_on_panel": true
+  },
+  {
+   "token": "violet",
+   "hex": "#9E85F2",
+   "onBg_081524": 6.2,
+   "onPanel_11283D": 5.08,
+   "passesAA_text_on_panel": true,
+   "passesAA_large_on_panel": true
+  },
+  {
+   "token": "amber",
+   "hex": "#FFD06E",
+   "onBg_081524": 12.68,
+   "onPanel_11283D": 10.4,
+   "passesAA_text_on_panel": true,
+   "passesAA_large_on_panel": true
+  },
+  {
+   "token": "green",
+   "hex": "#34D399",
+   "onBg_081524": 9.56,
+   "onPanel_11283D": 7.83,
+   "passesAA_text_on_panel": true,
+   "passesAA_large_on_panel": true
+  },
+  {
+   "token": "pink",
+   "hex": "#F472B6",
+   "onBg_081524": 6.94,
+   "onPanel_11283D": 5.68,
+   "passesAA_text_on_panel": true,
+   "passesAA_large_on_panel": true
+  },
+  {
+   "token": "prompt.text",
+   "hex": "#F4F8FF",
+   "onBg_081524": 17.25,
+   "onPanel_11283D": 14.14,
+   "passesAA_text_on_panel": true,
+   "passesAA_large_on_panel": true
+  },
+  {
+   "token": "prompt.secondaryText",
+   "hex": "#CBD8E6",
+   "onBg_081524": 12.69,
+   "onPanel_11283D": 10.4,
+   "passesAA_text_on_panel": true,
+   "passesAA_large_on_panel": true
+  },
+  {
+   "token": "prompt.active",
+   "hex": "#57E5DB",
+   "onBg_081524": 11.93,
+   "onPanel_11283D": 9.78,
+   "passesAA_text_on_panel": true,
+   "passesAA_large_on_panel": true
+  },
+  {
+   "token": "prompt.result",
+   "hex": "#FFD06E",
+   "onBg_081524": 12.68,
+   "onPanel_11283D": 10.4,
+   "passesAA_text_on_panel": true,
+   "passesAA_large_on_panel": true
+  },
+  {
+   "token": "prompt.correct",
+   "hex": "#4ADE80",
+   "onBg_081524": 10.54,
+   "onPanel_11283D": 8.64,
+   "passesAA_text_on_panel": true,
+   "passesAA_large_on_panel": true
+  },
+  {
+   "token": "prompt.error",
+   "hex": "#FF8888",
+   "onBg_081524": 7.99,
+   "onPanel_11283D": 6.55,
+   "passesAA_text_on_panel": true,
+   "passesAA_large_on_panel": true
+  }
+ ]
+}

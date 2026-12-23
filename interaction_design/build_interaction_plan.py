@@ -6,7 +6,8 @@ Inputs (read only, nothing is modified):
   lectures_workspace/course/curriculum.json                  class list and titles
   course_content/<module>/<class>/plan.json                  objectives, key points, misconceptions, check questions
   _render_v22|_render_v23/lectures_workspace/notepad/<class>_scenes.json   the scene files that rendered the videos
-  tools/voice/woman/<class>_woman.cues.json                  sentence timings of the rendered voice
+  tools/voice/woman_orig/<class>_woman.cues.json             sentence timings of the rendered voice (backup made
+      before the 2026-12-23 re-voicing; tools/voice/woman/ when no backup exists)
       (B4_04: _render_v23/overrides/B4_04_woman.cues.json, as rendered)
   output/Quantum_Beginner_38_Videos_18-12-2026/<class>_masterclass.mp4   the videos the timings refer to
 
@@ -251,7 +252,7 @@ def think_time(t, lines, question):
             sec = max(sec, 25)
     else:
         sec = {
-            "quick_recall": 6, "true_or_false": 8, "visual_identification": 8, "conceptual_understanding": 10,
+            "quick_recall": 6, "true_or_false": 8, "multiple_choice": 10, "visual_identification": 8, "conceptual_understanding": 10,
             "compare_and_contrast": 10, "fill_in_the_blank": 10, "explain_in_your_own_words": 12, "predict_the_outcome": 12,
             "practical_application": 12, "find_the_mistake": 15, "circuit_interpretation": 15, "code_prediction": 15,
             "code_debugging": 20,
@@ -266,6 +267,7 @@ LEADS = {
     "mathematical_calculation": ["Grab a pen for this one.", "Let's do a short calculation.", "Work this one out yourself first.", "Here is a calculation to try."],
     "predict_the_outcome": ["Before I show you, make a prediction.", "Here is a prediction for you to make.", "Let's see if you can predict the result."],
     "quick_recall": ["Quick recall.", "Let's see what stuck.", "A quick one from memory."],
+    "multiple_choice": ["Two options: choose one before the reveal.", "Which of the two is right? Decide first.", "Pick one of the two options on screen."],
     "true_or_false": ["Yes or no: decide before the reveal.", "Here is a yes-or-no question.", "Decide for yourself first."],
     "code_prediction": ["Read the code carefully.", "Let's predict what this code does.", "Here is some code to think about."],
     "code_debugging": ["Something is wrong here. Can you find it?", "Let's do some debugging.", "Time to play detective with this code."],
@@ -288,7 +290,7 @@ FEEDBACK = [
     "If that matches your answer, great.",
 ]
 # Conditional feedback only where the viewer produces an answer to compare; conceptual items already end on the reasoning.
-FEEDBACK_TYPES = {"mathematical_calculation", "predict_the_outcome", "code_prediction", "code_debugging", "circuit_interpretation",
+FEEDBACK_TYPES = {"multiple_choice", "mathematical_calculation", "predict_the_outcome", "code_prediction", "code_debugging", "circuit_interpretation",
                   "find_the_mistake", "fill_in_the_blank", "visual_identification"}
 SUMMARY_LEAD = ["Keep this in mind:", "The key point:", "So, remember:", "The takeaway:"]
 TRANSITIONS = ["Next: {t}.", "Next up: {t}.", "Keep this in mind as we move on to {t}.", "Our next topic: {t}."]
@@ -319,6 +321,36 @@ ONSCREEN_FIX = {
 LEAK_FALSE_POSITIVE = {"B5_01.END.Q1": "Toffoli leaves (1, 0, 1) unchanged, so the input equals the answer",
                        "B12_03.END.Q1": "011 is one of the measured runs, which happens to equal s; the runs are data, not the answer"}
 VISUAL_REF = re.compile(r"\b(this|these|the same|shown|above)\b", re.I)
+
+# Reviewed 2026-12-23 (second pass). "Can you find/normalise ..." is a task, not a yes/no question.
+TYPE_FIX = {"B1_02.END.Q1": "mathematical_calculation", "B1_04.seg_03.Q1": "mathematical_calculation"}
+# Either-or questions: the two options are the ones the question itself names (no new distractors written).
+CHOICE = {
+    "B3_01.seg_03.Q1": (["Dim blue light", "Intense red light"], 0),
+    "B5_02.seg_02.Q1": (["Increase x", "Decrease x"], 0),
+    "B7_01.seg_09.Q1": (["Product state", "Entangled state"], 1),
+    "B7_01.END.Q1": (["Product state", "Entangled state"], 1),
+    "B8_02.seg_11.Q1": (["GHZ states", "W states"], 1),
+    "B10_01.seg_05.Q1": (['"update"', '"Add CHSH circuits and S estimate"'], 1),
+    "B12_02.END.Q1": (["Constant", "Balanced"], 1),
+    "B12_04.seg_03.Q1": (["A large noisy device", "A smaller device with low error rates"], 1),
+}
+# Yes/no items whose last step is a supporting reason rather than the verdict. The verdict is the one the lesson's
+# own answer sentences reach (read by the reviewer); it is put in front of the last step.
+VERDICT = {
+    "B1_02.seg_04.Q1": "No", "B1_03.seg_06.Q1": "Yes", "B1_03.seg_08.Q1": "No", "B2_01.seg_04.Q1": "No",
+    "B2_01.seg_10.Q1": "No", "B2_02.seg_02.Q1": "No", "B2_02.seg_06.Q1": "No", "B2_02.seg_08.Q1": "Unlikely",
+    "B3_01.seg_09.Q1": "Yes", "B4_01.seg_04.Q1": "No", "B4_03.seg_03.Q1": "Not necessarily", "B4_04.seg_02.Q1": "No",
+    "B5_03.seg_02.Q1": "No", "B6_03.seg_02.Q1": "Yes", "B7_01.seg_05.Q1": "No", "B7_02.seg_09.Q1": "No",
+    "B7_02.END.Q1": "No", "B7_03.seg_10.Q1": "No", "B8_02.seg_04.Q1": "No", "B11_02.seg_09.Q1": "No",
+    "B12_02.seg_05.Q1": "Only against deterministic classical algorithms", "B12_03.seg_03.Q1": "Yes",
+    "B12_04.seg_04.Q1": "No",
+}
+# Answers where the last step answers a different sub-question.
+ANSWER_FIX = {
+    "B7_02.seg_06.Q1": "Yes: in Module B11 (sending a qubit state, sending two bits in one qubit, linking distant pairs)",
+    "B12_04.END.Q1": "Yes: a strong case, once fault-tolerant hardware exists (streaming a video stays classical)",
+}
 
 
 def pick(bank, k, avoid=None):
@@ -368,7 +400,10 @@ def main():
         cid, mid = c["classId"], c["moduleId"]
         ver = "_render_v23" if cid in V23 else "_render_v22"
         scene_path = f"{ver}/lectures_workspace/notepad/{cid}_scenes.json"
-        cue_path = "_render_v23/overrides/B4_04_woman.cues.json" if cid == "B4_04" else f"tools/voice/woman/{cid}_woman.cues.json"
+        # The voice the videos were rendered with. From 2026-12-23 16:46 tools/voice/woman/ is being re-voiced with the new
+        # interactions; the untouched originals were backed up to tools/voice/woman_orig/, so read those when they exist.
+        orig = f"tools/voice/woman_orig/{cid}_woman.cues.json"
+        cue_path = "_render_v23/overrides/B4_04_woman.cues.json" if cid == "B4_04" else (orig if os.path.exists(orig) else f"tools/voice/woman/{cid}_woman.cues.json")
         plan_path = f"course_content/{mid}/{cid}/plan.json"
         scenes = load(scene_path)["scenes"]
         cues = load(cue_path)
@@ -463,10 +498,10 @@ def main():
                     lines = [f"{a} → {b}" for a, b in zip(s.get("leftPoints") or [], s.get("rightPoints") or [])]
                 onscreen_q = s.get("subheading") or s.get("formula") or s.get("heading")
                 qtype, verb = classify(s, q_sent or "")
-                if role == "recap_and_close":
-                    qtype_final = qtype
-                else:
-                    qtype_final = qtype
+                qtype_final = TYPE_FIX.get(item_id, qtype)
+                options, correct_option = (CHOICE[item_id][0], CHOICE[item_id][1]) if item_id in CHOICE else (None, None)
+                if options:
+                    qtype_final = "multiple_choice"
                 think, invite = think_time(qtype_final, lines, q_sent or "")
                 eq_ok, eq_bad = check_equations(lines + [s.get("formula", ""), s.get("subheading", "")])
 
@@ -566,6 +601,17 @@ def main():
                 else:
                     verif_method = "final answer checked by the reviewer against the lesson's own statements and standard conventions (2026-12-23); reasoning steps are the rendered scene's"
 
+                answer = lines[-1] if lines else (answer_sents[-1] if answer_sents else None)
+                if item_id in ANSWER_FIX:
+                    answer = ANSWER_FIX[item_id]
+                    resolved.append("correct answer restated by the reviewer: the last step answers a different sub-question")
+                elif item_id in VERDICT:
+                    answer = f"{VERDICT[item_id]}: {answer}"
+                    resolved.append("yes/no verdict added in front of the last step by the reviewer (taken from the lesson's answer sentences)")
+                if item_id in TYPE_FIX:
+                    resolved.append(f"type corrected by the reviewer to '{TYPE_LABEL[qtype_final]}' (a task, not a yes/no question)")
+                if options:
+                    resolved.append("multiple choice: both options are the ones named in the question itself")
                 q_start = mine[qi]["start"] if qi >= 0 else (mine[0]["start"] if mine else None)
                 rec = {
                     "id": item_id, "moduleId": mid, "classId": cid, "topicId": f"{cid}.{sg['id']}" if role == "instructional_topic" else f"{cid}.recap",
@@ -583,16 +629,18 @@ def main():
                     "instructorQuestionNarration": " ".join([lead] + context + ([q_core] if q_core else [])) if q_sent else None,
                     "thinkingPrompt": think_line,
                     "onScreenQuestion": onscreen_q,
-                    "options": None,
+                    "options": options,
+                    "correctOption": correct_option,
                     "thinkingSeconds": think,
                     "invitePause": invite,
-                    "correctAnswer": lines[-1] if lines else (answer_sents[-1] if answer_sents else None),
+                    "correctAnswer": answer,
                     "answerSteps": lines,
                     "explanationNarration": " ".join([reveal] + answer_sents),
                     "conditionalFeedback": feedback,
                     "misconceptionFeedback": misc,
                     "summaryNarration": summary_narr,
                     "summaryOnScreen": summary_onscreen,
+                    "refersToVisual": refers_to_visual,
                     "visualInstructions": visual_instructions(s, think, invite, role, refers_to_visual),
                     "transitionNarration": nxt,
                     "verification": {"method": verif_method, "equationsRecomputed": eq_ok, "equationFailures": eq_bad, "resolvedIssues": resolved,
@@ -652,7 +700,10 @@ def main():
             if key in seen:
                 continue
             seen.add(key)
-            items.append({"from": ch["id"], "onScreenQuestion": ch["onScreenQuestion"], "correctAnswer": ch["correctAnswer"],
+            # spokenAnswer: the source item's own explanation sentences (already voiced in that class, no notation);
+            # the on-screen correctAnswer must not be voiced, because TTS cannot read notation such as |3 + 4i| = √25.
+            spoken = re.sub(r"^(Let's work through it together|Let's check|Here is the reasoning|Let's see)\.\s*", "", ch["explanationNarration"] or "")
+            items.append({"from": ch["id"], "onScreenQuestion": ch["onScreenQuestion"], "correctAnswer": ch["correctAnswer"], "spokenAnswer": spoken,
                           "answerSteps": ch["answerSteps"], "type": ch["interactionType"], "reviewStatus": ch["reviewStatus"]})
         last = cls[-1]["classId"]
         plan_out["moduleRevisions"].append({

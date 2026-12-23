@@ -63,6 +63,7 @@ def main():
             module_seen = mid
         md += [f"## {cid}: {cls['title']}", ""]
         total = 0.0
+        rec_t = rev_t = 0.0
         rec = cls["openingRecall"]
         if rec.get("id"):
             md += [f"### Opening recall ({rec['type']}, reuses {rec['reusesQuestion']})", "",
@@ -73,6 +74,7 @@ def main():
             t = n_words(rec["instructorNarration"], rec["explanationNarration"], rec["transitionNarration"]) / wps
             t += SENT_PAUSE * n_sents(rec["instructorNarration"], rec["explanationNarration"], rec["transitionNarration"]) + rec["thinkingSeconds"]
             total += t
+            rec_t = t
         else:
             md += ["*No opening recall: this is the first class of the course.*", ""]
         for q in cls["topics"]:
@@ -90,16 +92,21 @@ def main():
         if mid in revisions and revisions[mid]["placement"].startswith(cid):
             r = revisions[mid]
             t = n_words(r["instructorNarration"], r["revealNarration"], *[""]) / wps + r["thinkingSeconds"]
-            t += sum(n_words(i["correctAnswer"] or "") / wps + SENT_PAUSE for i in r["items"])
+            # the answers are voiced from spokenAnswer (notation-free), not from the on-screen correctAnswer
+            t += sum(n_words(i.get("spokenAnswer") or i["correctAnswer"] or "") / wps + SENT_PAUSE * n_sents(i.get("spokenAnswer") or "x") for i in r["items"])
             total += t
+            rev_t = t
         runtime["classes"][cid] = {"currentSeconds": durations[cid], "addedSeconds": round(total, 1),
-                                   "newSeconds": round(durations[cid] + total, 1), "increasePercent": round(100 * total / durations[cid], 1)}
+                                   "newSeconds": round(durations[cid] + total, 1), "increasePercent": round(100 * total / durations[cid], 1),
+                                   "openingRecallSeconds": round(rec_t, 1), "moduleRevisionSeconds": round(rev_t, 1)}
     if module_seen in revisions:
         md += render_revision(revisions[module_seen])
     cur = sum(v["currentSeconds"] for v in runtime["classes"].values())
     add = sum(v["addedSeconds"] for v in runtime["classes"].values())
     runtime["totals"] = {"currentMinutes": round(cur / 60, 1), "addedMinutes": round(add / 60, 1), "newMinutes": round((cur + add) / 60, 1),
-                         "increasePercent": round(100 * add / cur, 1)}
+                         "increasePercent": round(100 * add / cur, 1),
+                         "openingRecallMinutes": round(sum(v["openingRecallSeconds"] for v in runtime["classes"].values()) / 60, 1),
+                         "moduleRevisionMinutes": round(sum(v["moduleRevisionSeconds"] for v in runtime["classes"].values()) / 60, 1)}
     with open(os.path.join(OUT, "instructor-interactions.md"), "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(md) + "\n")
     with open(os.path.join(OUT, "_runtime.json"), "w", encoding="utf-8", newline="\n") as f:
@@ -139,7 +146,7 @@ def render_revision(r):
            f"- *Spoken:* {r['instructorNarration']}", f"- **Hold:** invite the viewer to pause; keep the list on screen for {r['thinkingSeconds']} s.",
            f"- *Spoken (reveal):* {r['revealNarration']}", ""]
     for i, it in enumerate(r["items"], 1):
-        out.append(f"{i}. {it['onScreenQuestion']} → **{it['correctAnswer']}** (from `{it['from']}`)")
+        out.append(f"{i}. {it['onScreenQuestion']} → **{it['correctAnswer']}** (from `{it['from']}`). *Spoken answer:* {it.get('spokenAnswer')}")
     if r.get("note"):
         out += ["", f"*Note:* {r['note']}."]
     out.append("")
