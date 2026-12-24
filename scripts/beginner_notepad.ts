@@ -72,11 +72,11 @@ async function build() {
     const sentences: Array<{ text: string; pause: number; scene: number }> = [];
     scenes.forEach((s: any, i: number) => {
       const parts = splitSentences(String(s.narration ?? '').trim()).filter(Boolean);
-      const check = s.type === 'pause_question' || s.type === 'pause_check';
+      const check = s.type === 'pause_question' || s.type === 'pause_check' || s.type === 'module_revision' || /^quick check/i.test(String(s.heading ?? ''));
       const q = check ? parts.findIndex((p) => p.trim().endsWith('?')) : -1;
       parts.forEach((p, k) => {
         let pause = 0.65;
-        if (k === q) pause = 4.6; // thinking time after the question
+        if (k === q) pause = Number(s.thinkSeconds) || 4.6; // type-based thinking time after the question
         if (k === parts.length - 1) pause = Math.max(pause, 0.9);
         sentences.push({ text: p.trim(), pause, scene: i });
       });

@@ -15,6 +15,20 @@
    "durationInSeconds": 15
   },
   {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "After H: 600 zeros, 400 ones.  ⟨X⟩ = ?",
+   "steps": [
+    "P(0) = 0.6, P(1) = 0.4",
+    "⟨X⟩ = 0.2"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "narration": "Let us warm up with one question from last class. Quick check: after a Hadamard, a thousand shots give six hundred zeros and four hundred ones. What is the X average? Let's check. The probabilities are zero point six and zero point four. So the X average is zero point two."
+  },
+  {
    "type": "comparison",
    "beat": "intuition",
    "sources": [
@@ -147,16 +161,19 @@
     "Binary: 110",
     "|6⟩ = |110⟩"
    ],
-   "narration": "Pause: which bit-string is ket six on three qubits? Six is four plus two. In binary that is one one zero. So ket six is ket one one zero.",
+   "narration": "Here is a question for you. Which bit-string is ket six on three qubits? Let's see. Six is four plus two. In binary that is one one zero. So ket six is ket one one zero. If you reached this answer, well done. Keep this in mind as we move on to Exponential Growth.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_02_s3",
    "section": "Four Basis States",
-   "durationInSeconds": 15
+   "durationInSeconds": 15,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -218,16 +235,19 @@
     "So memory doubles too",
     "31 qubits: about 32 GB"
    ],
-   "narration": "Pause: thirty qubits need about sixteen gigabytes. How much do thirty-one need? One more qubit doubles the number of amplitudes. So the memory doubles too. Thirty-one qubits need about thirty-two gigabytes.",
+   "narration": "Work this one out yourself first. thirty qubits need about sixteen gigabytes. How much do thirty-one need? Let's work through it together. One more qubit doubles the number of amplitudes. So the memory doubles too. Thirty-one qubits need about thirty-two gigabytes. If your answer was different, look for the step where it changed. Our next topic: Normalisation over Bit-Strings.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_03_s3",
    "section": "Exponential Growth",
-   "durationInSeconds": 16
+   "durationInSeconds": 16,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -296,16 +316,19 @@
     "Each probability: 1/2ⁿ",
     "n = 3: each string 1/8"
    ],
-   "narration": "Pause: in a uniform superposition of n qubits, what is each string's probability? There are two to the n equal amplitudes. So each string has probability one over two to the n. For three qubits, that is one eighth.",
+   "narration": "Here is a calculation to try. In a uniform superposition of n qubits, what is each string's probability? Let's check. There are two to the n equal amplitudes. So each string has probability one over two to the n. For three qubits, that is one eighth. If you got that, nicely done. Next: One-Qubit Gates in a Register.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_04_s3",
    "section": "Normalisation over Bit-Strings",
-   "durationInSeconds": 20
+   "durationInSeconds": 20,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -374,16 +397,19 @@
     "Simulators update only the affected amplitudes",
     "Far cheaper, same result"
    ],
-   "narration": "Pause: does a simulator really build the huge matrix X tensor many identities? That matrix would be two to the n by two to the n. Instead, simulators update only the amplitudes that change. It is far cheaper, with the same result.",
+   "narration": "Yes or no: decide before the reveal. Does a simulator really build the huge matrix X tensor many identities? Here is the reasoning. That matrix would be two to the n by two to the n. Instead, simulators update only the amplitudes that change. It is far cheaper, with the same result. The key point: A gate on one qubit is U with identities elsewhere. Next up: Bit-Ordering Conventions.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_05_s3",
    "section": "One-Qubit Gates in a Register",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -448,16 +474,19 @@
     "Reverse the string",
     "They agree: no bug"
    ],
-   "narration": "Pause: your textbook predicts ket one zero, but the software prints zero one. Is something broken? First check each tool's convention. Then reverse the string. They agree, so there is no bug at all.",
+   "narration": "Let's look for the mistake. your textbook predicts ket one zero, but the software prints zero one. Is something broken? Let's see. First check each tool's convention. Then reverse the string. They agree, so there is no bug at all. If that matches your answer, great. So, remember: Textbooks: qubit 0 on the left; Qiskit: on the right. Keep this in mind as we move on to Product States.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_06_s3",
    "section": "Bit-Ordering Conventions",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -515,16 +544,19 @@
     "The state stays |a⟩ ⊗ |b⟩",
     "Always a product state"
    ],
-   "narration": "Pause: starting from ket zero zero, can one-qubit gates alone make anything but a product state? Each gate acts on one qubit by itself. So the state stays a product of two single-qubit states. The answer is no.",
+   "narration": "Let's see if you can predict the result. Starting from ket zero zero, can one-qubit gates alone make anything but a product state? Let's work through it together. Each gate acts on one qubit by itself. So the state stays a product of two single-qubit states. The answer is no. If you reached this answer, well done. The takeaway: Only about 2n numbers needed. Our next topic: Entangled States.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_07_s3",
    "section": "Product States",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -591,16 +623,19 @@
     "The correlation shows only when results are compared",
     "So no faster-than-light messages"
    ],
-   "narration": "Pause: if the bits always agree, could one side send a message instantly? Each side alone sees only random bits. The correlation appears only when results are compared. So entanglement cannot send messages faster than light.",
+   "narration": "Before we move on, let me ask you something. If the bits always agree, could one side send a message instantly? Let's check. Each side alone sees only random bits. The correlation appears only when results are compared. So entanglement cannot send messages faster than light. Keep this in mind: Cannot be factorised; no individual pure states.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_08_s3",
    "section": "Entangled States",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -660,16 +695,19 @@
     "bc = 1/2 × 1/2 = 1/4",
     "−1/4 ≠ 1/4: entangled"
    ],
-   "narration": "Pause: is this state, with a minus sign on one one, a product or entangled? Here a d is minus one quarter. And b c is plus one quarter. They differ, so one sign change made it entangled.",
+   "narration": "Here is a prediction for you to make. Is this state, with a minus sign on one one, a product or entangled? Here is the reasoning. Here a d is minus one quarter. And b c is plus one quarter. They differ, so one sign change made it entangled. If you got that, nicely done. Next up: Creating Entanglement.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_09_s3",
    "section": "The ad = bc Test",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "circuit",
@@ -748,16 +786,19 @@
     "Easy to simulate classically",
     "Entanglement is a necessary ingredient"
    ],
-   "narration": "Pause: why is entanglement needed for a quantum speedup? With little entanglement, the state needs few numbers to describe. Then a classical computer can simulate it efficiently. So entanglement is a necessary ingredient for any speedup.",
+   "narration": "Say it in your own words before the reveal. Why is entanglement needed for a quantum speedup? Let's see. With little entanglement, the state needs few numbers to describe. Then a classical computer can simulate it efficiently. So entanglement is a necessary ingredient for any speedup. So, remember: Only multi-qubit gates create entanglement. Let's bring everything from this class together.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_10_s3",
    "section": "Creating Entanglement",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -804,10 +845,14 @@
     "ad = 0, bc = −1/2",
     "ad ≠ bc: entangled"
    ],
-   "narration": "Quick check: is ket zero one minus ket one zero, over root two, a product or entangled? Here a d is zero, while b c is minus one half. They differ, so the state is entangled.",
+   "narration": "Here is your end-of-class challenge. Quick check: is ket zero one minus ket one zero, over root two, a product or entangled? Let's work through it together. Here a d is zero, while b c is minus one half. They differ, so the state is entangled. If that matches your answer, great.",
    "id": "seg_11_s2",
    "section": "Recap",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": false,
+   "subheading": "(|01⟩ − |10⟩)/√2:  product or entangled?"
   },
   {
    "type": "outro",

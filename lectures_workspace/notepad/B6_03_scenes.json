@@ -15,6 +15,20 @@
    "durationInSeconds": 16
   },
   {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "Ry(θ)|0⟩ with P(1) = 0.5:  θ = ?",
+   "steps": [
+    "sin²(θ/2) = 0.5 → θ/2 = π/4",
+    "θ = π/2"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "narration": "Before we start, a quick look back at last class. Quick check: which R y angle gives a fifty percent chance of one? Let's see. We need sin squared of half theta to be one half, so half theta is pi over four. Therefore theta is pi over two."
+  },
+  {
    "type": "comparison",
    "beat": "intuition",
    "sources": [
@@ -131,16 +145,19 @@
     "sin(π/2) = 1 off the diagonal",
     "Phases: −e^(iπ) = 1 and e^(0) = 1, giving [[0,1],[1,0]]"
    ],
-   "narration": "Pause: does U of pi, zero, pi really give X? The diagonal entries contain cos of pi over two, which is zero. The off-diagonal entries contain sin of pi over two, which is one. And both phases come out as one, giving the X matrix exactly.",
+   "narration": "Yes or no: decide before the reveal. Does U of pi, zero, pi really give X? Let's work through it together. The diagonal entries contain cos of pi over two, which is zero. The off-diagonal entries contain sin of pi over two, which is one. And both phases come out as one, giving the X matrix exactly. Our next topic: ZYZ Euler Decomposition.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_02_s3",
    "section": "The U Gate",
-   "durationInSeconds": 23
+   "durationInSeconds": 23,
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -200,16 +217,19 @@
     "ZYZ writes it as three rotations",
     "Ten gates shrink to three: less depth, less error"
    ],
-   "narration": "Pause: a circuit has ten single-qubit gates in a row on one qubit. What can a compiler do? Their product is just one two by two unitary. The ZYZ form writes it as three rotations. So ten gates shrink to three, reducing depth and error.",
+   "narration": "One quick question before we continue. a circuit has ten single-qubit gates in a row on one qubit. What can a compiler do? Let's check. Their product is just one two by two unitary. The ZYZ form writes it as three rotations. So ten gates shrink to three, reducing depth and error. Keep this in mind: Used to merge consecutive gates. Next: Native Gate Sets.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_03_s3",
    "section": "ZYZ Euler Decomposition",
-   "durationInSeconds": 23
+   "durationInSeconds": 23,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -273,16 +293,19 @@
     "Each H becomes native gates",
     "Gate count and depth change"
    ],
-   "narration": "Pause: your circuit has five Hadamards. What will the transpiled circuit contain? H is not a native gate. Each H is rewritten in native gates. So the gate count, and the depth, change after compilation.",
+   "narration": "Here is some code to think about. your circuit has five Hadamards. What will the transpiled circuit contain? Here is the reasoning. H is not a native gate. Each H is rewritten in native gates. So the gate count, and the depth, change after compilation. If that matches your answer, great. The key point: Native sets differ by vendor. Next up: Virtual Rz Gates.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_04_s3",
    "section": "Native Gate Sets",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -345,16 +368,19 @@
     "Only √X and two-qubit gates cost time",
     "Count those to judge speed and error"
    ],
-   "narration": "Pause: a compiled circuit is full of R z gates. Will it be slow? No, R z gates take no time. Only root X pulses and two-qubit gates cost time and add error. So count those to judge a circuit.",
+   "narration": "Let's compare the options. a compiled circuit is full of R z gates. Will it be slow? Let's see. No, R z gates take no time. Only root X pulses and two-qubit gates cost time and add error. So count those to judge a circuit. So, remember: Rz is a phase-frame change: zero time, near-zero error. Keep this in mind as we move on to Measuring Along Any Axis.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_05_s3",
    "section": "Virtual Rz Gates",
-   "durationInSeconds": 20
+   "durationInSeconds": 20,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -414,16 +440,19 @@
     "In X: always +, so ⟨X⟩ = 1",
     "Only the X measurement reveals the state"
    ],
-   "narration": "Pause: what do Z and X measurements of ket plus show? In Z it is fifty-fifty, so the Z average is zero. In X it is always plus, so the X average is one. Only the X measurement reveals the state clearly.",
+   "narration": "Here is a prediction for you to make. What do Z and X measurements of ket plus show? Let's work through it together. In Z it is fifty-fifty, so the Z average is zero. In X it is always plus, so the X average is one. Only the X measurement reveals the state clearly. If your answer was different, look for the step where it changed. The takeaway: Rotate the basis onto Z, then measure. Our next topic: X-Basis Measurement.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_06_s3",
    "section": "Measuring Along Any Axis",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "circuit",
@@ -495,16 +524,19 @@
     "Then measure all of them",
     "VQE measures terms like X⊗X this way"
    ],
-   "narration": "Pause: how would you measure several qubits in the X basis? Put a Hadamard on each one you want in X. Then measure them all. V Q E measures terms like X X on two qubits exactly this way.",
+   "narration": "Time to test the idea. How would you measure several qubits in the X basis? Let's check. Put a Hadamard on each one you want in X. Then measure them all. V Q E measures terms like X X on two qubits exactly this way. Next: Y-Basis Measurement.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_07_s3",
    "section": "X-Basis Measurement",
-   "durationInSeconds": 20
+   "durationInSeconds": 20,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "circuit",
@@ -576,16 +608,19 @@
     "H|+⟩ = |0⟩",
     "Outcome 0 every time: '+i'"
    ],
-   "narration": "Pause: what does ket plus i give through S dagger, H and a measurement? S dagger turns it into ket plus. H turns ket plus into ket zero. So every shot gives zero, meaning plus i.",
+   "narration": "Before I show you, make a prediction. What does ket plus i give through S dagger, H and a measurement? Here is the reasoning. S dagger turns it into ket plus. H turns ket plus into ket zero. So every shot gives zero, meaning plus i. If you chose something else, compare your reasoning with these steps. Next up: Counts to Bloch Coordinates.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_08_s3",
    "section": "Y-Basis Measurement",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -651,16 +686,19 @@
     "Shorter than 1",
     "The state is mixed: noise is present"
    ],
-   "narration": "Pause: suppose you reconstruct the vector zero point seven, zero, zero point four. What does it tell you? Its length is about zero point eight one. That is shorter than one. So the state is mixed, and the device is noisy.",
+   "narration": "Let's look for the mistake. suppose you reconstruct the vector zero point seven, zero, zero point four. What does it tell you? Let's see. Its length is about zero point eight one. That is shorter than one. So the state is mixed, and the device is noisy. If that matches your answer, great. Keep this in mind as we move on to Tomography and Fidelity.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_09_s3",
    "section": "Counts to Bloch Coordinates",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -720,16 +758,19 @@
     "Use scalable methods instead",
     "Such as randomized benchmarking"
    ],
-   "narration": "Pause: how could anyone check a fifty-qubit device, then? Three to the fifty settings is impossible. So we use scalable methods instead. Randomized benchmarking is one, covered later in the course.",
+   "narration": "One quick question before we continue. How could anyone check a fifty-qubit device, then? Let's work through it together. Three to the fifty settings is impossible. So we use scalable methods instead. Randomized benchmarking is one, covered later in the course. Now let's pull the whole class together.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_10_s3",
    "section": "Tomography and Fidelity",
-   "durationInSeconds": 16
+   "durationInSeconds": 16,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -776,10 +817,50 @@
     "P(0) = 0.6, P(1) = 0.4",
     "⟨X⟩ = 0.2"
    ],
-   "narration": "Quick check: after a Hadamard, a thousand shots give six hundred zeros and four hundred ones. What is the X average? The probabilities are zero point six and zero point four. So the X average is zero point two.",
+   "narration": "Here is your end-of-class challenge. Quick check: after a Hadamard, a thousand shots give six hundred zeros and four hundred ones. What is the X average? Let's check. The probabilities are zero point six and zero point four. So the X average is zero point two. If your answer was different, look for the step where it changed.",
    "id": "seg_11_s2",
    "section": "Recap",
-   "durationInSeconds": 20
+   "durationInSeconds": 20,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false,
+   "subheading": "After H: 600 zeros, 400 ones.  ⟨X⟩ = ?"
+  },
+  {
+   "id": "module_revision",
+   "type": "module_revision",
+   "section": "Module Revision",
+   "heading": "B6 Module Revision",
+   "subheading": "Single-Qubit Gates & Measurements",
+   "revisionItems": [
+    {
+     "question": "H·X·H |+⟩ = ?",
+     "answer": "Z|+⟩ = |−⟩",
+     "steps": [
+      "H·X·H = Z",
+      "Z|+⟩ = |−⟩"
+     ]
+    },
+    {
+     "question": "Ry(θ)|0⟩ with P(1) = 0.5:  θ = ?",
+     "answer": "θ = π/2",
+     "steps": [
+      "sin²(θ/2) = 0.5 → θ/2 = π/4",
+      "θ = π/2"
+     ]
+    },
+    {
+     "question": "After H: 600 zeros, 400 ones.  ⟨X⟩ = ?",
+     "answer": "⟨X⟩ = 0.2",
+     "steps": [
+      "P(0) = 0.6, P(1) = 0.4",
+      "⟨X⟩ = 0.2"
+     ]
+    }
+   ],
+   "thinkSeconds": 30,
+   "invitePause": true,
+   "narration": "That completes this module. Before the next one, here are 3 revision questions, one from each class. Pause the video and answer them all, then play on to check. Question 1: Z|+⟩ = |−⟩. Question 2: θ = π/2. Question 3: ⟨X⟩ = 0.2."
   },
   {
    "type": "outro",

@@ -1,0 +1,113 @@
+{
+ "classId": "B4_01",
+ "checks": [
+  {
+   "check": "media",
+   "ok": true,
+   "detail": "{'duration': 719.4, 'video': ('h264', 1920, 1080, 30.0), 'audio': ('aac', 48000)}"
+  },
+  {
+   "check": "duration",
+   "ok": true,
+   "detail": "719.4 s vs cues 719.4 s"
+  },
+  {
+   "check": "voice = sentence list",
+   "ok": true,
+   "detail": "118 cues, 118 sentences"
+  },
+  {
+   "check": "captions = voice cues",
+   "ok": true,
+   "detail": "118 captions, 118 cues"
+  },
+  {
+   "check": "coverage",
+   "ok": true,
+   "detail": "8 planned interactions; missing []"
+  },
+  {
+   "check": "holds",
+   "ok": true,
+   "detail": "8 holds as planned"
+  },
+  {
+   "check": "question card during hold",
+   "ok": true,
+   "detail": "25 scenes planned; without card []"
+  },
+  {
+   "check": "presenter E1 track",
+   "ok": true,
+   "detail": "718.3 s vs 719.4 s"
+  },
+  {
+   "check": "wording",
+   "ok": true,
+   "detail": "banned []; forbidden headings []"
+  }
+ ],
+ "problems": [],
+ "durationSeconds": 719.4,
+ "interactions": 8,
+ "holds": [
+  {
+   "sceneId": "warmup_recall",
+   "plannedSeconds": 8.0,
+   "measuredSeconds": 8.0,
+   "afterSentence": 2,
+   "question": "How large can the X average be?"
+  },
+  {
+   "sceneId": "seg_02_s3",
+   "plannedSeconds": 10.0,
+   "measuredSeconds": 10.0,
+   "afterSentence": 1,
+   "question": "Bit or qubit?"
+  },
+  {
+   "sceneId": "seg_03_s3",
+   "plannedSeconds": 15.0,
+   "measuredSeconds": 15.0,
+   "afterSentence": 1,
+   "question": "How would you repair the vector three, four?"
+  },
+  {
+   "sceneId": "seg_04_s3",
+   "plannedSeconds": 8.0,
+   "measuredSeconds": 8.0,
+   "afterSentence": 1,
+   "question": "ld we store a very long number inside one qubit's amplitudes, and read it later?"
+  },
+  {
+   "sceneId": "seg_05_s3",
+   "plannedSeconds": 15.0,
+   "measuredSeconds": 15.0,
+   "afterSentence": 1,
+   "question": "Ten qubits need how many amplitudes, and give how many bits per run?"
+  },
+  {
+   "sceneId": "seg_06_s3",
+   "plannedSeconds": 12.0,
+   "measuredSeconds": 12.0,
+   "afterSentence": 2,
+   "question": "Pause the video if you need more time."
+  },
+  {
+   "sceneId": "seg_07_s3",
+   "plannedSeconds": 8.0,
+   "measuredSeconds": 8.0,
+   "afterSentence": 2,
+   "question": "Is it right?"
+  },
+  {
+   "sceneId": "seg_08_s2",
+   "plannedSeconds": 15.0,
+   "measuredSeconds": 15.0,
+   "afterSentence": 1,
+   "question": "Quick check: if alpha is zero point six, how large must beta be?"
+  }
+ ],
+ "stills": "output/redesign_24-12-26/stills/B4_01/ (8 mid-hold frames)",
+ "passed": true
+}

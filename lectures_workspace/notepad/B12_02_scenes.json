@@ -15,6 +15,20 @@
    "durationInSeconds": 15
   },
   {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "f(0) = 1, f(1) = 1:  Deutsch's output = ?",
+   "steps": [
+    "f(0) = f(1): constant",
+    "Output 0"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "narration": "First, a quick question from our previous class. Quick check: f of zero is one and f of one is one. What does Deutsch's algorithm output? Let's check. The two values are equal, so f is constant. The output is zero."
+  },
+  {
    "type": "comparison",
    "beat": "intuition",
    "sources": [
@@ -126,16 +140,19 @@
     "That is 1 of 4 inputs, not half",
     "Neither constant nor balanced: breaks the promise"
    ],
-   "narration": "Pause: does the AND of two bits satisfy the promise? It outputs one only for one one. That is one input out of four, not half. So it is neither constant nor balanced, and breaks the promise.",
+   "narration": "Before I show you, make a prediction. Does the AND of two bits satisfy the promise? Let's see. It outputs one only for one one. That is one input out of four, not half. So it is neither constant nor balanced, and breaks the promise. If you chose something else, compare your reasoning with these steps. Keep this in mind as we move on to The Deutsch–Jozsa Circuit.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_02_s3",
    "section": "The Promise Problem",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "circuit",
@@ -256,16 +273,19 @@
     "So 000 cannot appear",
     "We measure 100 (q0 = 1) every time"
    ],
-   "narration": "Pause: with the balanced oracle f equal to x zero, what do we measure? Because f is balanced, zero zero zero cannot appear. In fact we measure qubit zero as one and the others as zero, every time.",
+   "narration": "Think about what this circuit does. With the balanced oracle f equal to x zero, what do we measure? Let's work through it together. Because f is balanced, zero zero zero cannot appear. In fact we measure qubit zero as one and the others as zero, every time. If that matches your answer, great. Our next topic: Why All Zeros Means Constant.",
    "stageCues": [
-    0,
     1,
-    1,
-    2
+    2,
+    2,
+    3
    ],
    "id": "seg_03_s3",
    "section": "The Deutsch–Jozsa Circuit",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -324,16 +344,19 @@
     "They cancel exactly",
     "Perfect destructive interference"
    ],
-   "narration": "Pause: what kind of interference makes the all-zeros outcome vanish for balanced functions? Plus and minus contributions meet at that outcome. They cancel exactly. This is perfect destructive interference.",
+   "narration": "A quick one from memory. What kind of interference makes the all-zeros outcome vanish for balanced functions? Let's check. Plus and minus contributions meet at that outcome. They cancel exactly. This is perfect destructive interference. Keep this in mind: Constant: ±1; balanced: exactly 0. Next: An Honest Classical Comparison.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_04_s3",
    "section": "Why All Zeros Means Constant",
-   "durationInSeconds": 15
+   "durationInSeconds": 15,
+   "thinkSeconds": 6,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "bar_chart",
@@ -402,16 +425,19 @@
     "Not against randomised ones: a few queries suffice",
     "Always name the classical baseline"
    ],
-   "narration": "Pause: is it fair to say Deutsch–Jozsa gives an exponential speedup? It is true against deterministic classical algorithms. But not against randomised ones, which need only a few queries. So always name the classical baseline you compare against.",
+   "narration": "Yes or no: decide before the reveal. Is it fair to say Deutsch–Jozsa gives an exponential speedup? Here is the reasoning. It is true against deterministic classical algorithms. But not against randomised ones, which need only a few queries. So always name the classical baseline you compare against. Next up: The Hidden-String Problem.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_05_s3",
    "section": "An Honest Classical Comparison",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -473,16 +499,19 @@
     "s has n unknown bits",
     "So at least n classical queries"
    ],
-   "narration": "Pause: could a cleverer classical query learn more at once? Each query returns a single bit. And s has n unknown bits. So any classical method needs at least n queries.",
+   "narration": "Let's do a short calculation. Could a cleverer classical query learn more at once? Let's see. Each query returns a single bit. And s has n unknown bits. So any classical method needs at least n queries. If you got that, nicely done. Keep this in mind as we move on to Building the Oracle.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_06_s3",
    "section": "The Hidden-String Problem",
-   "durationInSeconds": 16
+   "durationInSeconds": 16,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "circuit",
@@ -558,16 +587,19 @@
     "CNOTs from q1 and q2",
     "No CNOT from q0 or q3"
    ],
-   "narration": "Pause: how would you build the oracle for s equal to zero one one zero, in Qiskit order? Reading from the right, q zero is zero, q one and q two are one, and q three is zero. So add CNOTs from q one and q two only.",
+   "narration": "Let's check that this idea is clear. How would you build the oracle for s equal to zero one one zero, in Qiskit order? Let's work through it together. Reading from the right, q zero is zero, q one and q two are one, and q three is zero. So add CNOTs from q one and q two only. Our next topic: The Phase Pattern.",
    "stageCues": [
-    0,
     1,
-    1,
-    2
+    2,
+    2,
+    3
    ],
    "id": "seg_07_s3",
    "section": "Building the Oracle",
-   "durationInSeconds": 24
+   "durationInSeconds": 24,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -626,16 +658,19 @@
     "H⊗ⁿ is its own inverse",
     "So the register becomes |s⟩"
    ],
-   "narration": "Pause: what will the final layer of Hadamards do? The register holds the Hadamard transform of ket s. Hadamards are their own inverse. So the register turns back into ket s itself.",
+   "narration": "Before I show you, make a prediction. What will the final layer of Hadamards do? Let's check. The register holds the Hadamard transform of ket s. Hadamards are their own inverse. So the register turns back into ket s itself. If that matches your answer, great. Next: Reading s in One Shot.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_08_s3",
    "section": "The Phase Pattern",
-   "durationInSeconds": 16
+   "durationInSeconds": 16,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "code_snippet",
@@ -693,16 +728,19 @@
     "Quantum: 1 query",
     "Same circuit, just wider"
    ],
-   "narration": "Pause: for a twenty-bit hidden string, how do the two compare? Classically, we need twenty queries. Quantumly, just one. The circuit is the same, only wider.",
+   "narration": "Weigh these two against each other. For a twenty-bit hidden string, how do the two compare? Here is the reasoning. Classically, we need twenty queries. Quantumly, just one. The circuit is the same, only wider. The key point: On hardware, s is the most frequent outcome. Next up: One Template, Two Answers.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_09_s3",
    "section": "Reading s in One Shot",
-   "durationInSeconds": 13
+   "durationInSeconds": 13,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -766,16 +804,19 @@
     "So f is constant",
     "Measuring all zeros matches Deutsch–Jozsa"
    ],
-   "narration": "Pause: in Bernstein–Vazirani, what is f if s is all zeros? Then s dot x is zero for every input. So f is constant. And we measure all zeros, exactly as Deutsch–Jozsa predicts for a constant function.",
+   "narration": "Here is a question for you. In Bernstein–Vazirani, what is f if s is all zeros? Let's see. Then s dot x is zero for every input. So f is constant. And we measure all zeros, exactly as Deutsch–Jozsa predicts for a constant function. So, remember: Same H–oracle–H shape. Time to review what we covered.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_10_s3",
    "section": "One Template, Two Answers",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -822,10 +863,14 @@
     "010 is not all zeros",
     "So f is balanced"
    ],
-   "narration": "Quick check: a Deutsch–Jozsa run on three bits measures zero one zero. Is f constant or balanced? A constant function would give all zeros with certainty. So f must be balanced.",
+   "narration": "Here is your end-of-class challenge. Quick check: a Deutsch–Jozsa run on three bits measures zero one zero. Is f constant or balanced? Let's work through it together. A constant function would give all zeros with certainty. So f must be balanced. If you got that, nicely done.",
    "id": "seg_11_s2",
    "section": "Recap",
-   "durationInSeconds": 16
+   "durationInSeconds": 16,
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": false,
+   "subheading": "DJ, n = 3: measured 010.  Constant or balanced?"
   },
   {
    "type": "outro",

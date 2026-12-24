@@ -15,6 +15,20 @@
    "durationInSeconds": 15
   },
   {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "H = Z₁Z₂ − Z₁:  which state is lowest?",
+   "steps": [
+    "|10⟩: energy −1 + 1 = 0",
+    "|01⟩: energy −1 − 1 = −2, lowest"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "narration": "Let us warm up with one question from last class. Quick check: add a local field, so H is Z one Z two minus Z one. Which state is lowest? Let's work through it together. For one zero, the energy is minus one plus one, zero. For zero one, it is minus one minus one, minus two. So zero one is the unique ground state."
+  },
+  {
    "type": "comparison",
    "beat": "intuition",
    "sources": [
@@ -117,16 +131,19 @@
     "The upgrade changed the old lab's packages",
     "Fix: one environment per project"
    ],
-   "narration": "Pause: an old lab stops working after you upgrade Qiskit for a new one. What went wrong? Both labs shared a single environment. The upgrade changed the old lab's packages too. The fix is one environment per project.",
+   "narration": "Something is wrong here. Can you find it? an old lab stops working after you upgrade Qiskit for a new one. What went wrong? Take your time, and pause the video if you need to. Here is the reasoning. Both labs shared a single environment. The upgrade changed the old lab's packages too. The fix is one environment per project. If you got that, nicely done. The key point: Activate before working. Next up: Installing the Quantum Stack.",
    "stageCues": [
-    0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5,
+    6
    ],
    "id": "seg_02_s3",
    "section": "Virtual Environments",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 20,
+   "invitePause": true,
+   "refersToVisual": false
   },
   {
    "type": "code_snippet",
@@ -181,16 +198,19 @@
     "Examples must match your version",
     "Follow the matching documentation"
    ],
-   "narration": "Pause: why check the version immediately after installing? Quantum SDKs change quickly between major versions. Example code must match the version you have. So follow the documentation for that version, avoiding many beginner errors.",
+   "narration": "Explain this to yourself first. Why check the version immediately after installing? Let's see. Quantum SDKs change quickly between major versions. Example code must match the version you have. So follow the documentation for that version, avoiding many beginner errors. So, remember: pip install qiskit qiskit-aer matplotlib. Keep this in mind as we move on to Pinning Versions.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_03_s3",
    "section": "Installing the Quantum Stack",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "code_snippet",
@@ -245,16 +265,19 @@
     "With requirements.txt: same versions",
     "The notebook runs as you left it"
    ],
-   "narration": "Pause: a reviewer runs your portfolio project a year from now. What happens? Without pinned versions, newer packages may break your code. With a requirements file, they install the same versions. So the notebook runs exactly as you left it.",
+   "narration": "Here is some code to think about. A reviewer runs your portfolio project a year from now. What happens? Let's work through it together. Without pinned versions, newer packages may break your code. With a requirements file, they install the same versions. So the notebook runs exactly as you left it. If that matches your answer, great. The takeaway: pip freeze > requirements.txt; pip install -r. Our next topic: Version Control with Git.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_04_s3",
    "section": "Pinning Versions",
-   "durationInSeconds": 20
+   "durationInSeconds": 20,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "code_snippet",
@@ -309,16 +332,19 @@
     "\"Add CHSH circuits and S estimate\"",
     "The second says exactly what changed"
    ],
-   "narration": "Pause: which commit message helps more, update, or add CHSH circuits and S estimate? The second one says exactly what changed. Months later, it lets you find that step instantly.",
+   "narration": "Time to test the idea. Which commit message helps more, update, or add CHSH circuits and S estimate? Let's check. The second one says exactly what changed. Months later, it lets you find that step instantly. Keep this in mind: git init, add, commit, push. Next: Creating a Circuit.",
    "stageCues": [
-    0,
     1,
-    1,
-    2
+    2,
+    2,
+    3
    ],
    "id": "seg_05_s3",
    "section": "Version Control with Git",
-   "durationInSeconds": 15
+   "durationInSeconds": 15,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "code_snippet",
@@ -375,16 +401,19 @@
     "Index 2 does not exist",
     "Qiskit raises an error"
    ],
-   "narration": "Pause: a circuit is created with two qubits, then H is applied to qubit two. What happens? Two qubits have indices zero and one. Index two does not exist. So Qiskit raises an error.",
+   "narration": "Let's predict what this code does. A circuit is created with two qubits, then H is applied to qubit two. What happens? Here is the reasoning. Two qubits have indices zero and one. Index two does not exist. So Qiskit raises an error. If your answer was different, look for the step where it changed. Next up: Adding Gates and Measurements.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_06_s3",
    "section": "Creating a Circuit",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "code_snippet",
@@ -459,16 +488,19 @@
     "A Z measurement follows directly",
     "No: counts stay about 50% 00, 50% 11"
    ],
-   "narration": "Pause: will the R z gate change the measured counts here? R z only changes a relative phase. A Z measurement follows straight after. So no, the counts stay about half zero zero and half one one.",
+   "narration": "Let's see if you can predict the result. Will the R z gate change the measured counts here? Let's see. R z only changes a relative phase. A Z measurement follows straight after. So no, the counts stay about half zero zero and half one one. If you got that, nicely done. So, remember: h, x, cx, rz take indices and angles; measure maps qubits to bits. Keep this in mind as we move on to Drawing Circuits.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_07_s3",
    "section": "Adding Gates and Measurements",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "code_snippet",
@@ -524,16 +556,19 @@
     "Arguments are control, then target",
     "Fix: qc.cx(0, 1)"
    ],
-   "narration": "Pause: you wanted control zero and target one, but the drawing shows the circled plus on qubit zero. What happened? The call was c x one comma zero. The arguments are control first, then target. So the fix is c x zero comma one.",
+   "narration": "Something is wrong here. Can you find it? You wanted control zero and target one, but the drawing shows the circled plus on qubit zero. What happened? Take your time, and pause the video if you need to. Let's work through it together. The call was c x one comma zero. The arguments are control first, then target. So the fix is c x zero comma one. If you chose something else, compare your reasoning with these steps. The takeaway: draw() text, draw('mpl') figure. Our next topic: Inspecting the Statevector.",
    "stageCues": [
-    0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5,
+    6
    ],
    "id": "seg_08_s3",
    "section": "Drawing Circuits",
-   "durationInSeconds": 22
+   "durationInSeconds": 22,
+   "thinkSeconds": 20,
+   "invitePause": true,
+   "refersToVisual": false
   },
   {
    "type": "code_snippet",
@@ -598,16 +633,19 @@
     "About 30 qubits is the limit on typical machines",
     "Use it to verify small circuits"
    ],
-   "narration": "Pause: why not inspect a fifty-qubit circuit this way? Statevector stores all two to the n amplitudes. Typical machines manage about thirty qubits at most. So use it to verify small circuits exactly.",
+   "narration": "Explain this to yourself first. Why not inspect a fifty-qubit circuit this way? Let's check. Statevector stores all two to the n amplitudes. Typical machines manage about thirty qubits at most. So use it to verify small circuits exactly. Keep this in mind: Statevector(qc) without measurements. Next: A Lab Workflow.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_09_s3",
    "section": "Inspecting the Statevector",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -671,16 +709,19 @@
     "Inspect the statevector",
     "Compare with the expected amplitudes"
    ],
-   "narration": "Pause: your counts look wrong. Where do you start? Remove the measurements. Inspect the statevector. Then compare it with the amplitudes you expected, to find the faulty gate.",
+   "narration": "Time to play detective with this code. your counts look wrong. Where do you start? Pause the video if you need more time. Here is the reasoning. Remove the measurements. Inspect the statevector. Then compare it with the amplitudes you expected, to find the faulty gate. If you reached this answer, well done. The key point: Verify with Statevector, then add measurements and run for counts. Let's bring everything from this class together.",
    "stageCues": [
-    0,
-    1,
     2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_10_s3",
    "section": "A Lab Workflow",
-   "durationInSeconds": 14
+   "durationInSeconds": 14,
+   "thinkSeconds": 20,
+   "invitePause": true,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -727,10 +768,14 @@
     "Amplitudes 1/√2 and 1/√2",
     "{'0': 0.5, '1': 0.5}"
    ],
-   "narration": "Quick check: one qubit with a Hadamard. What does probabilities dict return? The amplitudes are both one over root two. So the table shows one half for zero, and one half for one.",
+   "narration": "Here is your end-of-class challenge. Quick check: one qubit with a Hadamard. What does probabilities dict return? Let's see. The amplitudes are both one over root two. So the table shows one half for zero, and one half for one. If your answer was different, look for the step where it changed.",
    "id": "seg_11_s2",
    "section": "Recap",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false,
+   "subheading": "QuantumCircuit(1); qc.h(0) → probabilities_dict() = ?"
   },
   {
    "type": "outro",

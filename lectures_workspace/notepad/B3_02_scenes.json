@@ -15,6 +15,23 @@
    "durationInSeconds": 14
   },
   {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "beat": "check",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "Paths with amplitudes 0.5 and 0.5:  P = ?",
+   "steps": [
+    "0.5 + 0.5 = 1",
+    "P = 1² = 1"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "holdAfter": 2,
+   "holdText": "Let us warm up with one question from last class. Quick check: two paths to a result have amplitudes zero point five and zero point five. What is the probability?",
+   "narration": "Let us warm up with one question from last class. Quick check: two paths to a result have amplitudes zero point five and zero point five. What is the probability? Let's work through it together. Add first, to get one. Then square: the probability is one. Good. Now let's see what today's class adds."
+  },
+  {
    "type": "comparison",
    "beat": "intuition",
    "sources": [
@@ -126,16 +143,21 @@
     "|0.8i|² = 0.64",
     "0.36 + 0.64 = 1: yes"
    ],
-   "narration": "Now, test this state vector: is the column zero point six, zero point eight i a valid quantum state? The first squared size is zero point three six. The second is zero point six four, because the i does not change the size. They add to one, so yes.",
+   "narration": "Yes or no: decide before the reveal. Now, test this state vector: is the column zero point six, zero point eight i a valid quantum state? Let's see. The first squared size is zero point three six. The second is zero point six four, because the i does not change the size. They add to one, so yes. So, remember: A state is a unit vector. Keep this in mind as we move on to Postulate 2: Evolution.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_02_s3",
    "section": "Postulate 1: The State",
-   "durationInSeconds": 25
+   "durationInSeconds": 25,
+   "holdAfter": 1,
+   "holdText": "Yes or no: decide before the reveal. Now, test this state vector: is the column zero point six, zero point eight i a valid quantum state?",
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": true
   },
   {
    "type": "equation_build",
@@ -199,16 +221,21 @@
     "Unitaries keep different states different",
     "So deleting needs a non-unitary step"
    ],
-   "narration": "Why is it mathematically impossible for any unitary operation to delete or erase information? Deleting would send different states to the same state. But unitaries always keep different states different. So deleting needs a non-unitary step, such as measurement and reset.",
+   "narration": "Explain this to yourself first. Why is it mathematically impossible for any unitary operation to delete or erase information? Take your time, and pause the video if you need to. Let's work through it together. Deleting would send different states to the same state. But unitaries always keep different states different. So deleting needs a non-unitary step, such as measurement and reset. Our next topic: Postulate 3: Measurement.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    4,
+    5,
+    6
    ],
    "id": "seg_03_s3",
    "section": "Postulate 2: Evolution",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "holdAfter": 2,
+   "holdText": "Explain this to yourself first. Why is it mathematically impossible for any unitary operation to delete or erase information? Take your time, and pause the video if you need to.",
+   "thinkSeconds": 12,
+   "invitePause": true,
+   "refersToVisual": false
   },
   {
    "type": "measurement",
@@ -277,16 +304,21 @@
     "Measuring |1⟩ gives 1 with certainty",
     "The original 0.6 and 0.8 cannot be recovered"
    ],
-   "narration": "Suppose we measure a state and obtain outcome one. What happens if we measure the qubit again immediately? The state has collapsed to ket one. So we get one with certainty. The original amplitudes, zero point six and zero point eight, are gone for good.",
+   "narration": "Let's see if you can predict the result. Suppose we measure a state and obtain outcome one. What happens if we measure the qubit again immediately? Let's check. The state has collapsed to ket one. So we get one with certainty. The original amplitudes, zero point six and zero point eight, are gone for good. If you got that, nicely done. Keep this in mind: Irreversible; only statistics are predictable. Next: Postulate 4: Composite Systems.",
    "stageCues": [
     0,
     1,
-    2,
-    3
+    4,
+    5
    ],
    "id": "seg_04_s3",
    "section": "Postulate 3: Measurement",
-   "durationInSeconds": 23
+   "durationInSeconds": 23,
+   "holdAfter": 2,
+   "holdText": "Let's see if you can predict the result. Suppose we measure a state and obtain outcome one. What happens if we measure the qubit again immediately?",
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -350,16 +382,21 @@
     "Dimensions multiply: 2 × 2 × 2",
     "Joint dimension = 8"
    ],
-   "narration": "Now, calculate the joint Hilbert space dimension: what is the total dimension of three combined qubits? Each one has dimension two. Joining multiplies them: two times two times two. So the joint space has dimension eight.",
+   "narration": "Grab a pen for this one. Now, calculate the joint Hilbert space dimension: what is the total dimension of three combined qubits? Here is the reasoning. Each one has dimension two. Joining multiplies them: two times two times two. So the joint space has dimension eight. If you chose something else, compare your reasoning with these steps. The key point: Most joint states cannot be split: entanglement. Next up: The Schrödinger Equation.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_05_s3",
    "section": "Postulate 4: Composite Systems",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "holdAfter": 1,
+   "holdText": "Grab a pen for this one. Now, calculate the joint Hilbert space dimension: what is the total dimension of three combined qubits?",
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -416,16 +453,21 @@
     "The Hamiltonian H",
     "Nothing else, for a closed system"
    ],
-   "narration": "What information is fundamentally required to predict the exact future state of any closed quantum system? The starting state. The Hamiltonian. For a closed system, nothing else is needed.",
+   "narration": "Try this one yourself. What information is fundamentally required to predict the exact future state of any closed quantum system? Let's see. The starting state. The Hamiltonian. For a closed system, nothing else is needed. So, remember: Used conceptually: no equations to solve by hand. Keep this in mind as we move on to The Hamiltonian.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_06_s3",
    "section": "The Schrödinger Equation",
-   "durationInSeconds": 15
+   "durationInSeconds": 15,
+   "holdAfter": 1,
+   "holdText": "Try this one yourself. What information is fundamentally required to predict the exact future state of any closed quantum system?",
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "matrix",
@@ -446,7 +488,7 @@
      "−ω/2"
     ]
    ],
-   "explanation": "Eigenvalues are the allowed energies: +ω/2 and −ω/2",
+   "explanation": "Eigenvalues are the allowed energies: +ω/2 and −ω/2 (units with ħ = 1)",
    "points": [
     "|0⟩: energy +ω/2",
     "|1⟩: energy −ω/2",
@@ -494,18 +536,23 @@
    "steps": [
     "Energy is the observable H",
     "Results are its eigenvalues",
-    "Here only +ω/2 or −ω/2"
+    "Here only +ω/2 or −ω/2 (ħ = 1)"
    ],
-   "narration": "If we measure this physical qubit's energy, what discrete numerical results can our detector observe? Energy is the observable H. Measurement results are its eigenvalues. So only plus omega over two, or minus omega over two.",
+   "narration": "Let's check that this idea is clear. If we measure this physical qubit's energy, what discrete numerical results can our detector observe? Let's work through it together. Energy is the observable H. Measurement results are its eigenvalues. So only plus omega over two, or minus omega over two. The takeaway: Qubit energies, couplings and control fields. Our next topic: Time Evolution Is Unitary.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_07_s3",
    "section": "The Hamiltonian",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "holdAfter": 1,
+   "holdText": "Let's check that this idea is clear. If we measure this physical qubit's energy, what discrete numerical results can our detector observe?",
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": true
   },
   {
    "type": "comparison",
@@ -571,16 +618,21 @@
     "That makes evolution non-unitary",
     "Engineers keep qubits isolated yet controllable"
    ],
-   "narration": "What is much of quantum engineering and hardware design really fighting to accomplish? Real qubits interact with their surroundings. That makes their evolution non-unitary, and noisy. So engineers fight to keep qubits isolated, yet still controllable.",
+   "narration": "One quick question before we continue. What is much of quantum engineering and hardware design really fighting to accomplish? Let's check. Real qubits interact with their surroundings. That makes their evolution non-unitary, and noisy. So engineers fight to keep qubits isolated, yet still controllable. Keep this in mind: Environment interactions add noise. Next: Gates from Hamiltonians.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_08_s3",
    "section": "Time Evolution Is Unitary",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "holdAfter": 1,
+   "holdText": "One quick question before we continue. What is much of quantum engineering and hardware design really fighting to accomplish?",
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -644,16 +696,21 @@
     "So the rotation is about 5% too large",
     "An over-rotation error, repeated in every use"
    ],
-   "narration": "Predict the systematic error: what happens to our quantum gate if a microwave control pulse lasts five percent too long? The angle grows with the duration. So the rotation is about five percent too large. That over-rotation repeats every time the gate is used.",
+   "narration": "Here is a prediction for you to make. Predict the systematic error: what happens to our quantum gate if a microwave control pulse lasts five percent too long? Here is the reasoning. The angle grows with the duration. So the rotation is about five percent too large. That over-rotation repeats every time the gate is used. If your answer was different, look for the step where it changed. The key point: A drive ∝ X for a set time gives an X rotation. Next up: Stationary States.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_09_s3",
    "section": "Gates from Hamiltonians",
-   "durationInSeconds": 22
+   "durationInSeconds": 22,
+   "holdAfter": 1,
+   "holdText": "Here is a prediction for you to make. Predict the systematic error: what happens to our quantum gate if a microwave control pulse lasts five percent too long?",
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -715,16 +772,21 @@
     "It only gains an overall phase",
     "Measuring still gives 0 with certainty"
    ],
-   "narration": "Suppose a qubit in state ket zero sits idle in the processor for an interval. What will we measure afterwards? Ket zero is an energy eigenstate. It only gains an overall phase, which changes nothing. So we still measure zero with certainty.",
+   "narration": "Let's see if you can predict the result. Suppose a qubit in state ket zero sits idle in the processor for an interval. What will we measure afterwards? Let's see. Ket zero is an energy eigenstate. It only gains an overall phase, which changes nothing. So we still measure zero with certainty. If you got that, nicely done. So, remember: Probabilities never change. Let's bring everything from this class together.",
    "stageCues": [
     0,
     1,
-    2,
-    3
+    4,
+    5
    ],
    "id": "seg_10_s3",
    "section": "Stationary States",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "holdAfter": 2,
+   "holdText": "Let's see if you can predict the result. Suppose a qubit in state ket zero sits idle in the processor for an interval. What will we measure afterwards?",
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -772,10 +834,16 @@
     "The state is now |1⟩",
     "Result 1, with certainty"
    ],
-   "narration": "Quick check: a qubit in zero point eight ket zero plus zero point six ket one is measured and gives one. What will the next measurement give? The state has collapsed to ket one. So the next result is one, with certainty.",
+   "narration": "Here is your end-of-class challenge. Quick check: a qubit in zero point eight ket zero plus zero point six ket one is measured and gives one. What will the next measurement give? Let's work through it together. The state has collapsed to ket one. So the next result is one, with certainty. If you chose something else, compare your reasoning with these steps.",
    "id": "seg_11_s2",
    "section": "Recap",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "holdAfter": 2,
+   "holdText": "Here is your end-of-class challenge. Quick check: a qubit in zero point eight ket zero plus zero point six ket one is measured and gives one. What will the next measurement give?",
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false,
+   "subheading": "0.8|0⟩ + 0.6|1⟩ gives 1.  Next measurement?"
   },
   {
    "type": "outro",

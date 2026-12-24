@@ -1,0 +1,141 @@
+{
+ "classId": "B2_02",
+ "checks": [
+  {
+   "check": "media",
+   "ok": true,
+   "detail": "{'duration': 1059.4, 'video': ('h264', 1920, 1080, 30.0), 'audio': ('aac', 48000)}"
+  },
+  {
+   "check": "duration",
+   "ok": true,
+   "detail": "1059.4 s vs cues 1059.4 s"
+  },
+  {
+   "check": "voice = sentence list",
+   "ok": true,
+   "detail": "172 cues, 172 sentences"
+  },
+  {
+   "check": "captions = voice cues",
+   "ok": true,
+   "detail": "172 captions, 172 cues"
+  },
+  {
+   "check": "coverage",
+   "ok": true,
+   "detail": "12 planned interactions; missing []"
+  },
+  {
+   "check": "holds",
+   "ok": true,
+   "detail": "12 holds as planned"
+  },
+  {
+   "check": "question card during hold",
+   "ok": true,
+   "detail": "35 scenes planned; without card []"
+  },
+  {
+   "check": "presenter E1 track",
+   "ok": true,
+   "detail": "1058.27 s vs 1059.4 s"
+  },
+  {
+   "check": "wording",
+   "ok": true,
+   "detail": "banned []; forbidden headings []"
+  }
+ ],
+ "problems": [],
+ "durationSeconds": 1059.4,
+ "interactions": 12,
+ "holds": [
+  {
+   "sceneId": "warmup_recall",
+   "plannedSeconds": 8.0,
+   "measuredSeconds": 8.0,
+   "afterSentence": 2,
+   "question": "What are its expectation value and variance?"
+  },
+  {
+   "sceneId": "seg_02_s3",
+   "plannedSeconds": 8.0,
+   "measuredSeconds": 8.0,
+   "afterSentence": 1,
+   "question": "ng behaves: does every measurement outcome change our belief by the same amount?"
+  },
+  {
+   "sceneId": "seg_03_s3",
+   "plannedSeconds": 15.0,
+   "measuredSeconds": 15.0,
+   "afterSentence": 1,
+   "question": "at is the chance the qubit was truly one, given that the readout registered one?"
+  },
+  {
+   "sceneId": "seg_04_s3",
+   "plannedSeconds": 10.0,
+   "measuredSeconds": 10.0,
+   "afterSentence": 1,
+   "question": "pens when the prior is tiny: what if the true state prior were only one percent?"
+  },
+  {
+   "sceneId": "seg_05_s3",
+   "plannedSeconds": 10.0,
+   "measuredSeconds": 10.0,
+   "afterSentence": 2,
+   "question": "What is our new posterior?"
+  },
+  {
+   "sceneId": "seg_06_s3",
+   "plannedSeconds": 8.0,
+   "measuredSeconds": 8.0,
+   "afterSentence": 2,
+   "question": "Should we conclude the true underlying probability is zero point seven?"
+  },
+  {
+   "sceneId": "seg_07_s3",
+   "plannedSeconds": 10.0,
+   "measuredSeconds": 10.0,
+   "afterSentence": 1,
+   "question": "ind of physical hardware error does Bayes-style readout error mitigation target?"
+  },
+  {
+   "sceneId": "seg_08_s3",
+   "plannedSeconds": 8.0,
+   "measuredSeconds": 8.0,
+   "afterSentence": 1,
+   "question": " interval: could the true underlying physical parameter be zero point five five?"
+  },
+  {
+   "sceneId": "seg_09_s3",
+   "plannedSeconds": 15.0,
+   "measuredSeconds": 15.0,
+   "afterSentence": 1,
+   "question": "shot requirement: how many more shots does it take to cut our error bar in half?"
+  },
+  {
+   "sceneId": "seg_10_s3",
+   "plannedSeconds": 12.0,
+   "measuredSeconds": 12.0,
+   "afterSentence": 2,
+   "question": "Pause the video if you need more time."
+  },
+  {
+   "sceneId": "seg_11_s2",
+   "plannedSeconds": 15.0,
+   "measuredSeconds": 15.0,
+   "afterSentence": 1,
+   "question": "with p one half and two thousand five hundred shots, what is the standard error?"
+  },
+  {
+   "sceneId": "module_revision",
+   "plannedSeconds": 30.0,
+   "measuredSeconds": 30.0,
+   "afterSentence": 2,
+   "question": "Pause the video and answer them all, then play on to check."
+  }
+ ],
+ "stills": "output/redesign_24-12-26/stills/B2_02/ (12 mid-hold frames)",
+ "passed": true
+}

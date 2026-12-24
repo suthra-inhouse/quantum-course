@@ -15,6 +15,20 @@
    "durationInSeconds": 14
   },
   {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "(|00⟩ + |10⟩ + |11⟩)/√3:  first = 1?",
+   "steps": [
+    "P(first = 1) = 2/3",
+    "Second qubit: (|0⟩ + |1⟩)/√2"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "narration": "Let us warm up with one question from last class. Quick check: in this state, what is the chance the first qubit reads one, and what is left? Here is the reasoning. Two terms match, so the chance is two thirds. The second qubit is left in ket plus."
+  },
+  {
    "type": "comparison",
    "beat": "intuition",
    "sources": [
@@ -153,16 +167,19 @@
     "|00⟩ → |00⟩ and |10⟩ → |11⟩",
     "Result: (|00⟩ + |11⟩)/√2"
    ],
-   "narration": "Pause: what does CNOT do to ket zero zero plus ket one zero, over root two? CNOT is linear, so it acts on each branch separately. Zero zero stays, and one zero becomes one one. The result is the Bell state.",
+   "narration": "Time to test the idea. What does CNOT do to ket zero zero plus ket one zero, over root two? Let's work through it together. CNOT is linear, so it acts on each branch separately. Zero zero stays, and one zero becomes one one. The result is the Bell state. The takeaway: Flips the target only when the control is 1. Our next topic: A Reversible XOR.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_02_s3",
    "section": "CNOT on Basis States",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -220,16 +237,19 @@
     "CNOT from A, then CNOT from B",
     "Fresh qubit holds A ⊕ B"
    ],
-   "narration": "Pause: how would you store the parity of qubits A and B in a fresh qubit? Start the fresh qubit in ket zero. Apply a CNOT from A, then one from B. The fresh qubit now holds A XOR B, exactly as error-correction syndrome circuits do.",
+   "narration": "Try this one yourself. How would you store the parity of qubits A and B in a fresh qubit? Let's check. Start the fresh qubit in ket zero. Apply a CNOT from A, then one from B. The fresh qubit now holds A XOR B, exactly as error-correction syndrome circuits do. Keep this in mind: Self-inverse; used for parity checks. Next: CNOT Creates Entanglement.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_03_s3",
    "section": "A Reversible XOR",
-   "durationInSeconds": 23
+   "durationInSeconds": 23,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "circuit",
@@ -303,16 +323,19 @@
     "Each with probability 1/2",
     "All three bits always agree"
    ],
-   "narration": "Pause: what do we see if we measure this GHZ state? Only two strings appear, zero zero zero and one one one. Each has probability one half. So all three bits always agree.",
+   "narration": "Let's see if you can predict the result. What do we see if we measure this GHZ state? Here is the reasoning. Only two strings appear, zero zero zero and one one one. Each has probability one half. So all three bits always agree. If your answer was different, look for the step where it changed. The key point: Superposed control: branches differ, giving entanglement. Next up: The Cost of Two-Qubit Gates.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_04_s3",
    "section": "CNOT Creates Entanglement",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -374,16 +397,19 @@
     "All 20 succeed: 0.99²⁰ ≈ 0.82",
     "About 18% of runs see an error"
    ],
-   "narration": "Pause: a circuit has twenty CNOTs, each failing one percent of the time. How often does at least one fail? Each succeeds with probability zero point nine nine. All twenty succeed about eighty-two percent of the time. So about eighteen percent of runs contain an error.",
+   "narration": "Let's do a short calculation. a circuit has twenty CNOTs, each failing one percent of the time. How often does at least one fail? Let's see. Each succeeds with probability zero point nine nine. All twenty succeed about eighty-two percent of the time. So about eighteen percent of runs contain an error. If you got that, nicely done. So, remember: CNOT built from native ECR or CZ. Keep this in mind as we move on to Controlled-Z.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_05_s3",
    "section": "The Cost of Two-Qubit Gates",
-   "durationInSeconds": 23
+   "durationInSeconds": 23,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "matrix",
@@ -478,16 +504,19 @@
     "CZ flips the sign of |11⟩",
     "Result: (|01⟩ − |11⟩)/√2 = |−⟩|1⟩"
    ],
-   "narration": "Pause: what does CZ do to ket plus on the first qubit with ket one on the second? The terms are zero one and one one. CZ flips the sign of one one. So the first qubit becomes ket minus, while the second stays one.",
+   "narration": "Think about what this circuit does. What does CZ do to ket plus on the first qubit with ket one on the second? Let's work through it together. The terms are zero one and one one. CZ flips the sign of one one. So the first qubit becomes ket minus, while the second stays one. If you chose something else, compare your reasoning with these steps. Our next topic: SWAP.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_06_s3",
    "section": "Controlled-Z",
-   "durationInSeconds": 23
+   "durationInSeconds": 23,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "circuit",
@@ -564,16 +593,19 @@
     "Routing inserts SWAPs to bring them together",
     "Each SWAP adds three noisy CNOTs"
    ],
-   "narration": "Pause: why does qubit layout on a chip matter so much? Distant qubits cannot interact directly. Routing inserts SWAPs to bring them together. And each SWAP adds three noisy CNOTs; all-to-all devices avoid this.",
+   "narration": "Say it in your own words before the reveal. Why does qubit layout on a chip matter so much? Let's check. Distant qubits cannot interact directly. Routing inserts SWAPs to bring them together. And each SWAP adds three noisy CNOTs; all-to-all devices avoid this. Next: Controlled-U.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_07_s3",
    "section": "SWAP",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -638,16 +670,19 @@
     "Arithmetic subroutines",
     "Phase estimation, later in the course"
    ],
-   "narration": "Pause: where do controlled-U gates become essential? They build the steps that compute functions inside algorithms, which we study in Module B12. They build arithmetic subroutines. And they form the core of phase estimation, later in the course.",
+   "narration": "Let's put that idea to work. Where do controlled-U gates become essential? Here is the reasoning. They build the steps that compute functions inside algorithms, which we study in Module B12. They build arithmetic subroutines. And they form the core of phase estimation, later in the course. The key point: Apply U only when the control is 1.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_08_s3",
    "section": "Controlled-U",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -707,16 +742,19 @@
     "Tiny angles barely change the result",
     "The approximate QFT drops them to save gates"
    ],
-   "narration": "Pause: the quantum Fourier transform uses a ladder of CP gates with halving angles. What happens to the tiny ones? They barely change the result. So the approximate version simply drops them, saving gates.",
+   "narration": "Here is a prediction for you to make. the quantum Fourier transform uses a ladder of CP gates with halving angles. What happens to the tiny ones? Let's see. They barely change the result. So the approximate version simply drops them, saving gates. If your answer was different, look for the step where it changed. Keep this in mind as we move on to Counting the Cost.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_09_s3",
    "section": "Controlled-Phase CP(φ)",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "bar_chart",
@@ -794,16 +832,19 @@
     "That removes the 2 SWAPs",
     "Down to about 3 CNOTs"
    ],
-   "narration": "Pause: how could we cut that count? Place the interacting qubits next to each other on the chip. That removes both SWAPs. The circuit drops to about three CNOTs.",
+   "narration": "Try this one yourself. How could we cut that count? Let's work through it together. Place the interacting qubits next to each other on the chip. That removes both SWAPs. The circuit drops to about three CNOTs. Let's bring everything from this class together.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_10_s3",
    "section": "Counting the Cost",
-   "durationInSeconds": 15
+   "durationInSeconds": 15,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -850,10 +891,14 @@
     "|01⟩ → |01⟩, |11⟩ → |10⟩",
     "Result: (|01⟩ + |10⟩)/√2 = |Ψ⁺⟩"
    ],
-   "narration": "Quick check: what does CNOT do to ket plus on the control, with ket one on the target? Zero one stays zero one, and one one becomes one zero. The result is the Bell state psi plus.",
+   "narration": "Here is your end-of-class challenge. Quick check: what does CNOT do to ket plus on the control, with ket one on the target? Let's check. Zero one stays zero one, and one one becomes one zero. The result is the Bell state psi plus. If you chose something else, compare your reasoning with these steps.",
    "id": "seg_11_s2",
    "section": "Recap",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false,
+   "subheading": "CNOT · (|0⟩ + |1⟩)/√2 ⊗ |1⟩ = ?"
   },
   {
    "type": "outro",

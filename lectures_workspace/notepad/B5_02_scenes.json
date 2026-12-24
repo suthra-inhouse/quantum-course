@@ -15,6 +15,20 @@
    "durationInSeconds": 15
   },
   {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "Toffoli on (1, 0, 1) = ?",
+   "steps": [
+    "ab = 1 × 0 = 0",
+    "Target unchanged: (1, 0, 1)"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "narration": "First, a quick question from our previous class. Quick check: what does a Toffoli do to one, zero, one? Let's check. The product of the controls is one times zero, which is zero. So the target is unchanged, and the output is one, zero, one."
+  },
+  {
    "type": "comparison",
    "beat": "intuition",
    "sources": [
@@ -124,16 +138,19 @@
     "The function falls as x increases",
     "So increase x to go downhill"
    ],
-   "narration": "Pause: at x equal to minus one, should we increase or decrease x to go downhill? The slope there is minus two, which is negative. That means the function falls as x increases. So we should increase x.",
+   "narration": "Before we move on, let me ask you something. At x equal to minus one, should we increase or decrease x to go downhill? Let's work through it together. The slope there is minus two, which is negative. That means the function falls as x increases. So we should increase x. The takeaway: The derivative is the slope at a point. Our next topic: Slopes of Sine and Cosine.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_02_s3",
    "section": "Derivatives as Slopes",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -195,16 +212,19 @@
     "cos 0 = 1",
     "Slope +1: rising"
    ],
-   "narration": "Pause: what is the slope of sine at theta equal to zero? The slope of sine is cosine. Cosine of zero is one. So the slope is plus one, and sine is rising there.",
+   "narration": "Here is a calculation to try. What is the slope of sine at theta equal to zero? Let's check. The slope of sine is cosine. Cosine of zero is one. So the slope is plus one, and sine is rising there. If your answer was different, look for the step where it changed. Keep this in mind: The sign shows the direction of change. Next: Partial Derivatives and the Gradient.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_03_s3",
    "section": "Slopes of Sine and Cosine",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -264,16 +284,19 @@
     "Each entry needs its own runs",
     "So the cost grows with the number of settings"
    ],
-   "narration": "Pause: a quantum program has fifty adjustable settings. What does its gradient cost? The gradient has one entry per setting, so fifty entries. Each entry needs its own runs on the machine. So the cost grows with the number of settings, which is why models stay small today.",
+   "narration": "Let's put that idea to work. a quantum program has fifty adjustable settings. What does its gradient cost? Here is the reasoning. The gradient has one entry per setting, so fifty entries. Each entry needs its own runs on the machine. So the cost grows with the number of settings, which is why models stay small today. The key point: Change one input, fix the rest. Next up: Gradient Descent.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_04_s3",
    "section": "Partial Derivatives and the Gradient",
-   "durationInSeconds": 24
+   "durationInSeconds": 24,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "bar_chart",
@@ -345,16 +368,19 @@
     "It jumped past 0 and landed farther away",
     "Too large: it diverges"
    ],
-   "narration": "Pause: what happens from the same start with eta equal to one point one? One step gives three minus one point one times six, which is minus three point six. It jumped past zero and landed even farther away. That learning rate is too large, and the steps diverge.",
+   "narration": "Before I show you, make a prediction. What happens from the same start with eta equal to one point one? Let's see. One step gives three minus one point one times six, which is minus three point six. It jumped past zero and landed even farther away. That learning rate is too large, and the steps diverge. If you chose something else, compare your reasoning with these steps. So, remember: η too large overshoots; too small is slow. Keep this in mind as we move on to The Parameter-Shift Rule.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_05_s3",
    "section": "Gradient Descent",
-   "durationInSeconds": 25
+   "durationInSeconds": 25,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -416,16 +442,19 @@
     "Shot noise is larger than that change",
     "The big π/2 shifts give an exact, noise-robust slope"
    ],
-   "narration": "Pause: why not just nudge the angle by a tiny amount and compare? A tiny nudge changes the result very little. On real hardware, shot noise is larger than that change. The big shifts of pi over two give an exact slope that stands out above the noise.",
+   "narration": "Explain this to yourself first. Why not just nudge the angle by a tiny amount and compare? Let's work through it together. A tiny nudge changes the result very little. On real hardware, shot noise is larger than that change. The big shifts of pi over two give an exact slope that stands out above the noise. The takeaway: Two runs per parameter; exact; works on hardware. Our next topic: Cost Functions.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_06_s3",
    "section": "The Parameter-Shift Rule",
-   "durationInSeconds": 24
+   "durationInSeconds": 24,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -488,16 +517,19 @@
     "It may find settings that score well",
     "But that are useless for the real task"
    ],
-   "narration": "Pause: what goes wrong if the cost does not match the real goal? The optimiser only ever sees the cost. It may find settings that score very well. But those settings may be useless for the task we actually care about.",
+   "narration": "Let's check that this idea is clear. What goes wrong if the cost does not match the real goal? Let's check. The optimiser only ever sees the cost. It may find settings that score very well. But those settings may be useless for the task we actually care about. Keep this in mind: The cost is a single number to minimise. Next: Local and Global Minima.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_07_s3",
    "section": "Cost Functions",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -561,16 +593,19 @@
     "There the slope is zero, so descent stops",
     "Stuck at cost 0.3, not the best 0.0"
    ],
-   "narration": "Pause: we start at theta equal to zero point five and follow the slope down. Where do we end up? Downhill from there leads into the valley at one. At its bottom the slope is zero, so descent stops. We are stuck at a cost of zero point three, not the best value.",
+   "narration": "Before I show you, make a prediction. we start at theta equal to zero point five and follow the slope down. Where do we end up? Here is the reasoning. Downhill from there leads into the valley at one. At its bottom the slope is zero, so descent stops. We are stuck at a cost of zero point three, not the best value. If your answer was different, look for the step where it changed. The key point: Local minimum vs global minimum. Next up: Choosing an Optimiser.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_08_s3",
    "section": "Local and Global Minima",
-   "durationInSeconds": 26
+   "durationInSeconds": 26,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -634,16 +669,19 @@
     "SPSA: 2 runs per step, tolerates noise",
     "SPSA is the sensible first choice"
    ],
-   "narration": "Pause: you have noisy hardware, two hundred settings and a small budget. Which optimiser? Parameter shift would need four hundred runs per step. SPSA needs two, and tolerates noise. So SPSA is the sensible first choice.",
+   "narration": "Before we move on, let me ask you something. You have noisy hardware, two hundred settings and a small budget. Which optimiser? Let's see. Parameter shift would need four hundred runs per step. SPSA needs two, and tolerates noise. So SPSA is the sensible first choice. So, remember: COBYLA, Nelder–Mead: gradient-free, few parameters. Time to review what we covered.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_09_s3",
    "section": "Choosing an Optimiser",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -690,10 +728,14 @@
     "f'(2) = 2 × 2 = 4",
     "θ = 2 − 0.25 × 4 = 1"
    ],
-   "narration": "Quick check: f is theta squared, theta is two, and eta is a quarter. What is the next theta? The slope at two is four. So the next value is two minus a quarter times four, which is one.",
+   "narration": "Let's finish with a challenge that uses today's ideas. Quick check: f is theta squared, theta is two, and eta is a quarter. What is the next theta? Pause the video if you need more time. Let's work through it together. The slope at two is four. So the next value is two minus a quarter times four, which is one. If you chose something else, compare your reasoning with these steps.",
    "id": "seg_10_s2",
    "section": "Recap",
-   "durationInSeconds": 20
+   "durationInSeconds": 20,
+   "thinkSeconds": 20,
+   "invitePause": true,
+   "refersToVisual": false,
+   "subheading": "f = θ², θ = 2, η = 0.25:  next θ?"
   },
   {
    "type": "outro",

@@ -15,6 +15,20 @@
    "durationInSeconds": 16
   },
   {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "Qiskit '110' (3 qubits) = textbook |?⟩",
+   "steps": [
+    "q0 = 0, q1 = 1, q2 = 1",
+    "Textbook ket: |011⟩"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "narration": "Let us warm up with one question from last class. Quick check: Qiskit prints one one zero for three qubits. What is the textbook ket? Let's check. Reading from the right, qubit zero is zero, and qubits one and two are one. So the textbook ket is zero one one."
+  },
+  {
    "type": "comparison",
    "beat": "intuition",
    "sources": [
@@ -124,16 +138,19 @@
     "Done early, teleportation is quick when needed",
     "Quantum networks aim to provide this as a service"
    ],
-   "narration": "Pause: why share the Bell pair before the state even exists? Distributing entanglement is the slow part. Done early, teleportation is quick when it is finally needed. That is exactly the service quantum networks aim to provide.",
+   "narration": "Try to put this in your own words. Why share the Bell pair before the state even exists? Let's see. Distributing entanglement is the slow part. Done early, teleportation is quick when it is finally needed. That is exactly the service quantum networks aim to provide. So, remember: One Bell pair, distributed in advance. Keep this in mind as we move on to The Original Is Destroyed.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_02_s3",
    "section": "The Resources",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -195,16 +212,19 @@
     "No-cloning forbids it",
     "Teleportation moves the state; it never duplicates it"
    ],
-   "narration": "Pause: could Alice somehow keep a copy for herself? That would leave two copies of an unknown state. No-cloning forbids that. Teleportation moves the state, and never duplicates it.",
+   "narration": "Think about what this circuit does. Could Alice somehow keep a copy for herself? Let's work through it together. That would leave two copies of an unknown state. No-cloning forbids that. Teleportation moves the state, and never duplicates it. If you got that, nicely done. The takeaway: Alice's measurement collapses her qubits; the Bell pair is consumed. Our next topic: No Faster than Light.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_03_s3",
    "section": "The Original Is Destroyed",
-   "durationInSeconds": 15
+   "durationInSeconds": 15,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "bar_chart",
@@ -269,16 +289,19 @@
     "The bits obey relativity",
     "So the claim is false"
    ],
-   "narration": "Pause: a headline calls teleportation instant communication. Is that right? Bob's qubit is useless until the bits arrive. The bits obey relativity. So the claim is false: entanglement is a resource, not a shortcut.",
+   "narration": "Decide for yourself first. a headline calls teleportation instant communication. Is that right? Let's check. Bob's qubit is useless until the bits arrive. The bits obey relativity. So the claim is false: entanglement is a resource, not a shortcut. Keep this in mind: The transfer is limited by the classical bits. Next: The Circuit at a Glance.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_04_s3",
    "section": "No Faster than Light",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "circuit",
@@ -397,16 +420,19 @@
     "Basis change and partial measurement",
     "Dynamic circuits with feed-forward"
    ],
-   "narration": "Pause: which earlier topics does this one circuit combine? Entanglement and Bell states. Basis changes and partial measurement. And dynamic circuits, with classical feed-forward.",
+   "narration": "Let's check that this idea is clear. Which earlier topics does this one circuit combine? Here is the reasoning. Entanglement and Bell states. Basis changes and partial measurement. And dynamic circuits, with classical feed-forward. The key point: Bell pair, rotate, measure, correct. Next up: Step 1: Create the Bell Pair.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_05_s3",
    "section": "The Circuit at a Glance",
-   "durationInSeconds": 13
+   "durationInSeconds": 13,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "code_snippet",
@@ -461,16 +487,19 @@
     "Only Bob's correction table changes",
     "Any Bell pair is a valid resource"
    ],
-   "narration": "Pause: what if Alice and Bob shared a different Bell state, say psi minus? Teleportation still works. Only Bob's correction table changes. Any Bell pair is a valid resource.",
+   "narration": "Think about what this circuit does. What if Alice and Bob shared a different Bell state, say psi minus? Let's see. Teleportation still works. Only Bob's correction table changes. Any Bell pair is a valid resource. If you reached this answer, well done. So, remember: Can be prepared in advance. Keep this in mind as we move on to Step 2: Alice's Rotation.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_06_s3",
    "section": "Step 1: Create the Bell Pair",
-   "durationInSeconds": 15
+   "durationInSeconds": 15,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "code_snippet",
@@ -527,16 +556,19 @@
     "They combine |ψ⟩ with the shared entanglement",
     "Everything after is measurement and correction"
    ],
-   "narration": "Pause: where does the unknown state actually get mixed with the entanglement? In these two gates. They combine psi with Alice's half of the pair. Everything after them is just measurement and correction.",
+   "narration": "Before we move on, let me ask you something. Where does the unknown state actually get mixed with the entanglement? Let's work through it together. In these two gates. They combine psi with Alice's half of the pair. Everything after them is just measurement and correction. If your answer was different, look for the step where it changed. The takeaway: Reverse of Bell creation, so it acts as a Bell measurement. Our next topic: Step 3: Measure and Send.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_07_s3",
    "section": "Step 2: Alice's Rotation",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "measurement",
@@ -612,16 +644,19 @@
     "They reveal nothing about |ψ⟩",
     "Without Bob's qubit, they are useless"
    ],
-   "narration": "Pause: an eavesdropper copies Alice's two bits. What do they learn about the state? All four bit pairs are equally likely. So the bits reveal nothing about psi. Without Bob's qubit, they are useless.",
+   "narration": "Here is a question for you. an eavesdropper copies Alice's two bits. What do they learn about the state? Let's check. All four bit pairs are equally likely. So the bits reveal nothing about psi. Without Bob's qubit, they are useless. Next: Step 4: Bob's Corrections.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_08_s3",
    "section": "Step 3: Measure and Send",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -680,16 +715,19 @@
     "m0 = 1: apply Z",
     "Bob's qubit becomes |ψ⟩"
    ],
-   "narration": "Pause: Alice measures m zero equal to one and m one equal to zero. What does Bob do? Since m one is zero, no X. Since m zero is one, he applies Z. Then his qubit becomes psi.",
+   "narration": "Let's put that idea to work. Alice measures m zero equal to one and m one equal to zero. What does Bob do? Here is the reasoning. Since m one is zero, no X. Since m zero is one, he applies Z. Then his qubit becomes psi. Next up: Checking a Case by Hand.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_09_s3",
    "section": "Step 4: Bob's Corrections",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -755,16 +793,19 @@
     "Compare Bob's state with the input",
     "Fidelity: 1 on a simulator, lower on hardware"
    ],
-   "narration": "Pause: how would you check a teleportation circuit in the lab? Teleport many random input states. Compare Bob's final state with each input. The fidelity should be one on a simulator, and somewhat lower on hardware.",
+   "narration": "Here is a circuit question. How would you check a teleportation circuit in the lab? Let's see. Teleport many random input states. Compare Bob's final state with each input. The fidelity should be one on a simulator, and somewhat lower on hardware. If that matches your answer, great. Keep this in mind as we move on to Teleportation in the Real World.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_10_s3",
    "section": "Checking a Case by Hand",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -829,16 +870,19 @@
     "Two bits per qubit: 200 bits",
     "Entanglement distribution is the bottleneck"
    ],
-   "narration": "Pause: two modules must exchange a hundred qubits by teleportation. What do they need? One Bell pair per qubit, so a hundred pairs. Two bits per qubit, so two hundred classical bits. Distributing the entanglement is the bottleneck.",
+   "narration": "Try this one yourself. two modules must exchange a hundred qubits by teleportation. What do they need? Let's work through it together. One Bell pair per qubit, so a hundred pairs. Two bits per qubit, so two hundred classical bits. Distributing the entanglement is the bottleneck. The takeaway: Fibre, satellite over 1000 km (2017), between processor modules. Let's bring everything from this class together.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_11_s3",
    "section": "Teleportation in the Real World",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -885,10 +929,14 @@
     "m1 = 1 → X",
     "m0 = 1 → then Z"
    ],
-   "narration": "Quick check: Alice measures one and one. What does Bob apply? Since m one is one, he applies X. And since m zero is one, he then applies Z.",
+   "narration": "One last challenge before we finish. Quick check: Alice measures one and one. What does Bob apply? Let's check. Since m one is one, he applies X. And since m zero is one, he then applies Z. If your answer was different, look for the step where it changed.",
    "id": "seg_12_s2",
    "section": "Recap",
-   "durationInSeconds": 15
+   "durationInSeconds": 15,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false,
+   "subheading": "m0 = 1, m1 = 1:  Bob applies ?"
   },
   {
    "type": "outro",

@@ -13,7 +13,7 @@ import { Easing, interpolate, useCurrentFrame, useVideoConfig } from 'remotion';
 import { NotepadLesson, NoteItem } from '../compositions/Notepad';
 import { WATERMARK } from '../brand/watermark';
 import { QUANTUM_BG } from '../brand/quantumBg';
-import { PRESENTER_CARD_FRAMES } from '../brand/presenter';
+import { e1Frame } from '../brand/presenterE1';
 import { FONT, useLocalFonts } from '../styles/fonts';
 import { MC, SceneTime } from './kit';
 import { CheckStage, STAGES } from './stages';
@@ -48,6 +48,11 @@ export interface MasterClassProps {
    * time, so the lip-synced presenter track (face E1) covers the whole video and the title/outro boards show
    * their own content. The full-screen frames are the older face A, so they must stay off for E1 classes. */
   fullStagePresenter?: boolean;
+  /** D5: scenes that show the prominent presenter (from render_masterclass.ts); default = first and last scene */
+  prominentScenes?: boolean[];
+  /** User request 2026-12-24: the prominent presenter while she asks each knowledge-check question and during its
+   * thinking pause (the check segment); she returns to the inset when the answer is revealed. */
+  prominentChecks?: boolean;
 }
 
 const MODE: Record<Mode, { name: string; color: string }> = {
@@ -87,7 +92,9 @@ const stageRect = (layout: Layout, isOpeningOrOutro = false) => {
 
 type Segment = { scene: number; from: number; layout: Layout; stage?: StageSpec; check?: boolean };
 
-export const MasterClass: React.FC<MasterClassProps> = ({ scenes, cues, specs, notes, voiceLevels = [], photo, fullStagePresenter = true }) => {
+export const MasterClass: React.FC<MasterClassProps> = ({ scenes, cues, specs, notes, voiceLevels = [], photo, fullStagePresenter = true, prominentScenes, prominentChecks = false }) => {
+  const isProminent = (i: number) => (prominentScenes ? Boolean(prominentScenes[i]) : i === 0 || i === scenes.length - 1);
+  const segBig = (sg?: { scene: number; check?: boolean }) => Boolean(sg) && (isProminent(sg!.scene) || (prominentChecks && Boolean(sg!.check)));
   useLocalFonts();
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
@@ -95,6 +102,7 @@ export const MasterClass: React.FC<MasterClassProps> = ({ scenes, cues, specs, n
   const plan = useMemo(() => {
     const starts: number[] = [];
     const sceneCues: number[][] = [];
+    const qEndFrame: Array<number | undefined> = [];
     const holdEnd: Array<number | undefined> = [];
     const qCue: number[] = [];
     scenes.forEach((_, i) => {
@@ -103,6 +111,7 @@ export const MasterClass: React.FC<MasterClassProps> = ({ scenes, cues, specs, n
       sceneCues[i] = mine.map((c) => Math.round(c.start * fps));
       const qi = mine.findIndex((c) => (c.pause ?? 0) > 2);
       qCue[i] = Math.max(0, qi);
+      qEndFrame[i] = qi >= 0 ? Math.round(mine[qi].end * fps) : undefined;
       holdEnd[i] = qi >= 0 ? Math.round((mine[qi].end + (mine[qi].pause ?? 0)) * fps) - 6 : undefined;
     });
     const ends = scenes.map((_, i) => (i + 1 < scenes.length ? starts[i + 1] : durationInFrames));
@@ -118,7 +127,7 @@ export const MasterClass: React.FC<MasterClassProps> = ({ scenes, cues, specs, n
     scenes.forEach((s) => {
       if (s.section && sections[sections.length - 1] !== s.section) sections.push(s.section);
     });
-    return { starts, ends, sceneCues, holdEnd, qCue, segs, sections };
+    return { starts, ends, sceneCues, qEndFrame, holdEnd, qCue, segs, sections };
   }, [scenes, cues, specs, fps, durationInFrames]);
 
   let si = 0;
@@ -134,12 +143,11 @@ export const MasterClass: React.FC<MasterClassProps> = ({ scenes, cues, specs, n
   const spec = specs[seg.scene] ?? { mode: 'B' };
   const isRecapCheck = /recap/i.test(String(scene.section ?? '')) && /check|pause|question/i.test(String(scene.heading ?? scene.type ?? ''));
   const mode = MODE[isRecapCheck ? 'F' : spec.mode] ?? MODE.B;
-  const timeOf = (i: number): SceneTime => ({ frame, start: plan.starts[i], end: plan.ends[i], cues: plan.sceneCues[i], holdEnd: plan.holdEnd[i] });
+  const timeOf = (i: number): SceneTime => ({ frame, start: plan.starts[i], end: plan.ends[i], cues: plan.sceneCues[i], qEnd: plan.qEndFrame[i], holdEnd: plan.holdEnd[i] });
 
   const renderStage = (sg: Segment | undefined, opacity: number) => {
     if (!sg || sg.layout === 'notebook' || opacity <= 0.01) return null;
-    const isOpeningOrOutro = sg.scene === 0 || sg.scene === scenes.length - 1;
-    const r = stageRect(sg.layout, isOpeningOrOutro);
+    const r = stageRect(sg.layout, segBig(sg));
     const sc = scenes[sg.scene];
     const t = timeOf(sg.scene);
     let body: React.ReactNode = null;
@@ -165,8 +173,9 @@ export const MasterClass: React.FC<MasterClassProps> = ({ scenes, cues, specs, n
   };
   const level = lvl(frame);
   const chapter = Math.max(1, plan.sections.indexOf(scene.section) + 1);
-  const isChapterOpening = seg.scene === 0 || (seg.scene > 0 && scenes[seg.scene - 1]?.section !== scene.section && seg.scene < 2);
-  const isBookend = seg.scene === 0 || seg.scene === scenes.length - 1;
+  // the hardware background only behind the title (the warm-up recall is a check, not a chapter opening)
+  const isChapterOpening = seg.scene === 0 || (seg.scene === 1 && scenes[0]?.section !== scene.section && scene.id !== 'warmup_recall' && !/warm-up/i.test(String(scene.section ?? '')));
+  const isBookend = segBig(seg);
   const sceneTitle = scene.heading ?? scene.title ?? scene.headline ?? '';
 
   return (
@@ -213,7 +222,7 @@ export const MasterClass: React.FC<MasterClassProps> = ({ scenes, cues, specs, n
 
       {/* Presenter: prominent for intro/outro (left of stage), small inset in reserved bottom-left margin during detailed work (no equalizers, no zoom loop) */}
       {(() => {
-        const prevBookend = (prevSeg?.scene ?? seg.scene) === 0 || (prevSeg?.scene ?? seg.scene) === scenes.length - 1;
+        const prevBookend = segBig(prevSeg ?? seg);
         const p0 = prevBookend ? 1 : 0;
         const p1 = isBookend ? 1 : 0;
         const bp = L(p0, p1);
@@ -223,17 +232,11 @@ export const MasterClass: React.FC<MasterClassProps> = ({ scenes, cues, specs, n
         const py = M(916, 260);
         const size = M(136, 320);
 
-        const lipPhoto =
-          level < 0.035
-            ? PRESENTER_CARD_FRAMES[0]
-            : (level * (0.35 + 0.65 * (Math.sin(frame * 1.6) * 0.5 + 0.5))) > 0.28
-            ? PRESENTER_CARD_FRAMES[3]
-            : (level * (0.35 + 0.65 * (Math.sin(frame * 1.6) * 0.5 + 0.5))) > 0.12
-            ? PRESENTER_CARD_FRAMES[2]
-            : PRESENTER_CARD_FRAMES[1];
+        // D3: face E1 (still + blink); the final video overlays the lip-synced E1 track on this circle
+        const lipPhoto = e1Frame(frame);
         return (
           <div style={{ position: 'absolute', left: px, top: py, width: size, height: size, borderRadius: size / 2, overflow: 'hidden', zIndex: 50, border: `${M(2.5, 4)}px solid ${MC.cyan}${Math.round(0x77 + 0x55 * level).toString(16).padStart(2, '0')}`, boxShadow: `0 12px 32px rgba(0,0,0,0.55), 0 0 ${8 + 16 * level}px ${MC.cyan}33`, background: MC.bg2 }}>
-            <img src={lipPhoto} alt="" style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 24%' }} />
+            <img src={lipPhoto} alt="" style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 50%' }} />
           </div>
         );
       })()}

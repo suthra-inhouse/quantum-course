@@ -15,6 +15,23 @@
    "durationInSeconds": 17
   },
   {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "beat": "check",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "p = 0.5, N = 2,500:  SE = ?",
+   "steps": [
+    "0.25 / 2500 = 0.0001",
+    "√0.0001 = 0.01"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "holdAfter": 1,
+   "holdText": "Before we start, a quick look back at last class. Quick check: with p one half and two thousand five hundred shots, what is the standard error?",
+   "narration": "Before we start, a quick look back at last class. Quick check: with p one half and two thousand five hundred shots, what is the standard error? Here is the reasoning. Zero point two five divided by two thousand five hundred is zero point zero zero zero one. Its square root is zero point zero one. Good. Now let's see what today's class adds."
+  },
+  {
    "type": "comparison",
    "beat": "intuition",
    "sources": [
@@ -124,16 +141,21 @@
     "h is fixed",
     "So doubling f doubles the energy of each quantum"
    ],
-   "narration": "Now, apply Planck's relation: if we double the frequency of electromagnetic radiation, what happens to the energy of each quantum? The energy is h times f. Planck's constant never changes. So doubling the frequency doubles the energy per quantum.",
+   "narration": "Try this one yourself. Now, apply Planck's relation: if we double the frequency of electromagnetic radiation, what happens to the energy of each quantum? Let's work through it together. The energy is h times f. Planck's constant never changes. So doubling the frequency doubles the energy per quantum. Our next topic: The Photoelectric Effect.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_02_s3",
    "section": "Energy Comes in Packets",
-   "durationInSeconds": 20
+   "durationInSeconds": 20,
+   "holdAfter": 1,
+   "holdText": "Try this one yourself. Now, apply Planck's relation: if we double the frequency of electromagnetic radiation, what happens to the energy of each quantum?",
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -197,16 +219,26 @@
     "Each red photon is too weak, however many arrive",
     "Only the dim blue light ejects electrons"
    ],
-   "narration": "Suppose blue light is above a metal's threshold frequency and red light is below it. Which one ejects electrons: dim blue or intense red? Each red photon is too weak, however many arrive. So only the dim blue light ejects electrons.",
+   "narration": "Which of the two is right? Decide first. Suppose blue light is above a metal's threshold frequency and red light is below it. Which one ejects electrons: dim blue or intense red? Let's check. Each red photon is too weak, however many arrive. So only the dim blue light ejects electrons. If that matches your answer, great. Keep this in mind: Electrons are ejected only above a threshold frequency. Next: Discrete Energy Levels.",
    "stageCues": [
     0,
     1,
-    2,
-    3
+    5,
+    6
    ],
    "id": "seg_03_s3",
    "section": "The Photoelectric Effect",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "holdAfter": 3,
+   "holdText": "Which of the two is right? Decide first. Suppose blue light is above a metal's threshold frequency and red light is below it. Which one ejects electrons: dim blue or intense red?",
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false,
+   "options": [
+    "Dim blue light",
+    "Intense red light"
+   ],
+   "correctOption": 0
   },
   {
    "type": "equation_build",
@@ -270,16 +302,21 @@
     "Energy hf, so one exact frequency",
     "Other frequencies cannot move the electron"
    ],
-   "narration": "Why must microwave control pulses be tuned so precisely to the qubit's transition frequency? A jump needs a photon carrying exactly the gap energy. Since energy is h f, that means one exact frequency. Other frequencies cannot make the jump.",
+   "narration": "Say it in your own words before the reveal. Why must microwave control pulses be tuned so precisely to the qubit's transition frequency? Take your time, and pause the video if you need to. Here is the reasoning. A jump needs a photon carrying exactly the gap energy. Since energy is h f, that means one exact frequency. Other frequencies cannot make the jump. The key point: Electrons have only certain energies. Next up: The Double-Slit Experiment.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    4,
+    5,
+    6
    ],
    "id": "seg_04_s3",
    "section": "Discrete Energy Levels",
-   "durationInSeconds": 20
+   "durationInSeconds": 20,
+   "holdAfter": 2,
+   "holdText": "Say it in your own words before the reveal. Why must microwave control pulses be tuned so precisely to the qubit's transition frequency? Take your time, and pause the video if you need to.",
+   "thinkSeconds": 12,
+   "invitePause": true,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -343,16 +380,21 @@
     "No second amplitude to cancel with",
     "The stripes disappear"
    ],
-   "narration": "Anticipate the physical outcome: what happens if detectors record exactly which slit each particle passes through? Then only one path counts for each particle. There is no second amplitude to cancel with. So the stripes disappear.",
+   "narration": "Before I show you, make a prediction. Anticipate the physical outcome: what happens if detectors record exactly which slit each particle passes through? Let's see. Then only one path counts for each particle. There is no second amplitude to cancel with. So the stripes disappear. If you reached this answer, well done. So, remember: Each particle lands as one dot. Keep this in mind as we move on to Superposition Is a Definite State.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_05_s3",
    "section": "The Double-Slit Experiment",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "holdAfter": 1,
+   "holdText": "Before I show you, make a prediction. Anticipate the physical outcome: what happens if detectors record exactly which slit each particle passes through?",
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -415,16 +457,21 @@
     "A mixture is random in every basis",
     "|+⟩ is certain in one basis, so the claim is wrong"
    ],
-   "narration": "Suppose someone claims that a qubit in superposition is really zero or one and we simply don't know yet. Is that claim correct? That description fits a mixture. But a mixture is random in every basis. Ket plus is certain in one basis, so the claim is wrong.",
+   "narration": "Here is a yes-or-no question. Suppose someone claims that a qubit in superposition is really zero or one and we simply don't know yet. Is that claim correct? Let's work through it together. That description fits a mixture. But a mixture is random in every basis. Ket plus is certain in one basis, so the claim is wrong. The takeaway: Wave–particle duality. Our next topic: Amplitudes Can Cancel.",
    "stageCues": [
     0,
     1,
-    2,
-    3
+    4,
+    5
    ],
    "id": "seg_06_s3",
    "section": "Superposition Is a Definite State",
-   "durationInSeconds": 24
+   "durationInSeconds": 24,
+   "holdAfter": 2,
+   "holdText": "Here is a yes-or-no question. Suppose someone claims that a qubit in superposition is really zero or one and we simply don't know yet. Is that claim correct?",
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -482,16 +529,21 @@
     "Classically: ¼ + ¼ = ½",
     "Classical probability can never reach 0 or 1 here"
    ],
-   "narration": "Notice the stark contrast: what would ordinary classical probabilities predict for these two paths? Each path alone has probability a quarter. Adding them classically gives one half. Classical probability can never reach zero or one here: only amplitudes can cancel.",
+   "narration": "Let's put that idea to work. Notice the stark contrast: what would ordinary classical probabilities predict for these two paths? Let's check. Each path alone has probability a quarter. Adding them classically gives one half. Classical probability can never reach zero or one here: only amplitudes can cancel. Keep this in mind: Add amplitudes first, then square. Next: Interference with Matrices.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_07_s3",
    "section": "Amplitudes Can Cancel",
-   "durationInSeconds": 20
+   "durationInSeconds": 20,
+   "holdAfter": 1,
+   "holdText": "Let's put that idea to work. Notice the stark contrast: what would ordinary classical probabilities predict for these two paths?",
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": true
   },
   {
    "type": "equation_build",
@@ -555,16 +607,21 @@
     "The middle step can change one amplitude's sign",
     "The second H recombines them, so they interfere"
    ],
-   "narration": "In what precise physical sense does the Hadamard gate act just like a double-slit interferometer? The first H splits ket zero into two equal amplitudes, like two paths. The middle step can change the sign of one path. The second H recombines them, so they interfere.",
+   "narration": "Time to test the idea. In what precise physical sense does the Hadamard gate act just like a double-slit interferometer? Here is the reasoning. The first H splits ket zero into two equal amplitudes, like two paths. The middle step can change the sign of one path. The second H recombines them, so they interfere. Next up: Measurement Gives One Outcome.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_08_s3",
    "section": "Interference with Matrices",
-   "durationInSeconds": 23
+   "durationInSeconds": 23,
+   "holdAfter": 1,
+   "holdText": "Time to test the idea. In what precise physical sense does the Hadamard gate act just like a double-slit interferometer?",
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "measurement",
@@ -630,16 +687,21 @@
     "Repeat several times",
     "The majority answer is right with near certainty"
    ],
-   "narration": "Suppose an algorithm yields the correct output with probability two thirds. Is that single result useful? A single run may well be wrong. But repeating a few times and taking the majority answer is right with near certainty.",
+   "narration": "Here is a yes-or-no question. Suppose an algorithm yields the correct output with probability two thirds. Is that single result useful? Let's see. A single run may well be wrong. But repeating a few times and taking the majority answer is right with near certainty. So, remember: Afterwards the superposition is gone. Now let's pull the whole class together.",
    "stageCues": [
     0,
     1,
-    2,
-    3
+    4,
+    5
    ],
    "id": "seg_09_s3",
    "section": "Measurement Gives One Outcome",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "holdAfter": 2,
+   "holdText": "Here is a yes-or-no question. Suppose an algorithm yields the correct output with probability two thirds. Is that single result useful?",
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -687,10 +749,16 @@
     "0.5 + 0.5 = 1",
     "P = 1² = 1"
    ],
-   "narration": "Quick check: two paths to a result have amplitudes zero point five and zero point five. What is the probability? Add first, to get one. Then square: the probability is one.",
+   "narration": "Let's finish with a challenge that uses today's ideas. Quick check: two paths to a result have amplitudes zero point five and zero point five. What is the probability? Let's work through it together. Add first, to get one. Then square: the probability is one. If you chose a different answer, let's trace that step together.",
    "id": "seg_10_s2",
    "section": "Recap",
-   "durationInSeconds": 16
+   "durationInSeconds": 16,
+   "holdAfter": 2,
+   "holdText": "Let's finish with a challenge that uses today's ideas. Quick check: two paths to a result have amplitudes zero point five and zero point five. What is the probability?",
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false,
+   "subheading": "Paths with amplitudes 0.5 and 0.5:  P = ?"
   },
   {
    "type": "outro",

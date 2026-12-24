@@ -15,6 +15,20 @@
    "durationInSeconds": 13
   },
   {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "Message 10:  Alice applies ?  Bell state ?",
+   "steps": [
+    "Gate: Z",
+    "(|00⟩ − |11⟩)/√2 = |Φ⁻⟩"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "narration": "Before we start, a quick look back at last class. Quick check: Alice wants to send one zero. Which gate does she apply, and which Bell state results? Let's work through it together. She applies Z. That gives phi minus, zero zero minus one one, over root two."
+  },
+  {
    "type": "comparison",
    "beat": "intuition",
    "sources": [
@@ -124,16 +138,19 @@
     "The ideal result becomes the baseline",
     "Hardware time is spent only on working code"
    ],
-   "narration": "Pause: why always verify on a simulator before using hardware? Bugs show up instantly and for free. The ideal result becomes your baseline. And precious hardware time is spent only on code that works.",
+   "narration": "Let's compare the options. Why always verify on a simulator before using hardware? Let's check. Bugs show up instantly and for free. The ideal result becomes your baseline. And precious hardware time is spent only on code that works. Keep this in mind: Teleportation: fidelity with random states; superdense: success rate. Next: Testing Teleportation with Random States.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_02_s3",
    "section": "The Lab Plan",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "code_snippet",
@@ -191,16 +208,19 @@
     "A buggy phase correction can pass them",
     "Random states test every input"
    ],
-   "narration": "Pause: why not just test ket zero and ket one? They are convenient special cases. A wrong Z correction, for example, would pass them both unnoticed. Random states prove the protocol works for every input.",
+   "narration": "Explain this to yourself first. Why not just test ket zero and ket one? Here is the reasoning. They are convenient special cases. A wrong Z correction, for example, would pass them both unnoticed. Random states prove the protocol works for every input. The key point: Fraction of 0s estimates fidelity. Next up: Reading the Fidelity.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_03_s3",
    "section": "Testing Teleportation with Random States",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "measurement",
@@ -266,16 +286,19 @@
     "Fidelity ≈ 0.87",
     "Average over many random states"
    ],
-   "narration": "Pause: a run gives eight hundred seventy zeros in a thousand shots. What is the fidelity estimate? The fraction of zeros is zero point eight seven. Average this over many random states for a fair result.",
+   "narration": "Let's do a short calculation. a run gives eight hundred seventy zeros in a thousand shots. What is the fidelity estimate? Let's see. The fraction of zeros is zero point eight seven. Average this over many random states for a fair result. If that matches your answer, great. So, remember: Simulator: always 0, fidelity 1. Keep this in mind as we move on to The Deferred-Measurement Version.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_04_s3",
    "section": "Reading the Fidelity",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "circuit",
@@ -370,16 +393,19 @@
     "Deferred adds two-qubit gates",
     "So it may score slightly lower"
    ],
-   "narration": "Pause: on real hardware, which version should score higher? Ideally, both give identical results. But the deferred version adds extra two-qubit gates. So it may score slightly lower.",
+   "narration": "Before I show you, make a prediction. On real hardware, which version should score higher? Let's work through it together. Ideally, both give identical results. But the deferred version adds extra two-qubit gates. So it may score slightly lower. If you reached this answer, well done. The takeaway: Same ideal results, more two-qubit gates. Our next topic: Testing Superdense Coding.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_05_s3",
    "section": "The Deferred-Measurement Version",
-   "durationInSeconds": 14
+   "durationInSeconds": 14,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "matrix",
@@ -466,16 +492,19 @@
     "11 differs from 10 in Bob's B bit",
     "Suspect readout or gate error on that qubit"
    ],
-   "narration": "Pause: suppose the table shows message one zero is often read as one one. What does that suggest? The errors are systematic, not random. One one differs from one zero only in the B bit. So suspect a readout or gate error on that qubit.",
+   "narration": "Let's look for the mistake. suppose the table shows message one zero is often read as one one. What does that suggest? Let's check. The errors are systematic, not random. One one differs from one zero only in the B bit. So suspect a readout or gate error on that qubit. If your answer was different, look for the step where it changed. Keep this in mind: Send all four messages many times. Next: Analysing Hardware Results.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_06_s3",
    "section": "Testing Superdense Coding",
-   "durationInSeconds": 23
+   "durationInSeconds": 23,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -539,16 +568,19 @@
     "Superdense: two qubits, fewer gates",
     "Expect teleportation to lose more"
    ],
-   "narration": "Pause: which protocol do you expect to suffer more on hardware? Teleportation uses three qubits and more two-qubit gates. Superdense coding uses only two qubits and fewer gates. So expect teleportation to lose more.",
+   "narration": "Here is a circuit question. Which protocol do you expect to suffer more on hardware? Here is the reasoning. Teleportation uses three qubits and more two-qubit gates. Superdense coding uses only two qubits and fewer gates. So expect teleportation to lose more. If you got that, nicely done. The key point: Relate differences to CNOT and readout errors. Now let's pull the whole class together.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_07_s3",
    "section": "Analysing Hardware Results",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -594,10 +626,50 @@
     "(97 + 96 + 95 + 95) / 4",
     "≈ 95.75%"
    ],
-   "narration": "Quick check: the confusion matrix diagonal reads ninety-seven, ninety-six, ninety-five and ninety-five percent. What is the overall success rate? Average them. That gives about ninety-five point seven five percent.",
+   "narration": "Here is your end-of-class challenge. The confusion matrix diagonal reads ninety-seven, ninety-six, ninety-five and ninety-five percent. What is the overall success rate? Let's see. Average them. That gives about ninety-five point seven five percent. If you chose something else, compare your reasoning with these steps.",
    "id": "seg_08_s2",
    "section": "Recap",
-   "durationInSeconds": 15
+   "durationInSeconds": 15,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false,
+   "subheading": "Diagonal: 97%, 96%, 95%, 95%.  Success rate?"
+  },
+  {
+   "id": "module_revision",
+   "type": "module_revision",
+   "section": "Module Revision",
+   "heading": "B11 Module Revision",
+   "subheading": "Quantum Protocols",
+   "revisionItems": [
+    {
+     "question": "m0 = 1, m1 = 1:  Bob applies ?",
+     "answer": "m0 = 1 → then Z",
+     "steps": [
+      "m1 = 1 → X",
+      "m0 = 1 → then Z"
+     ]
+    },
+    {
+     "question": "Message 10:  Alice applies ?  Bell state ?",
+     "answer": "(|00⟩ − |11⟩)/√2 = |Φ⁻⟩",
+     "steps": [
+      "Gate: Z",
+      "(|00⟩ − |11⟩)/√2 = |Φ⁻⟩"
+     ]
+    },
+    {
+     "question": "Diagonal: 97%, 96%, 95%, 95%.  Success rate?",
+     "answer": "≈ 95.75%",
+     "steps": [
+      "(97 + 96 + 95 + 95) / 4",
+      "≈ 95.75%"
+     ]
+    }
+   ],
+   "thinkSeconds": 30,
+   "invitePause": true,
+   "narration": "That completes this module. Before the next one, here are 3 revision questions, one from each class. Pause the video and answer them all, then play on to check. Question 1: m0 = 1 → then Z. Question 2: (|00⟩ − |11⟩)/√2 = |Φ⁻⟩. Question 3: ≈ 95.75%."
   },
   {
    "type": "outro",

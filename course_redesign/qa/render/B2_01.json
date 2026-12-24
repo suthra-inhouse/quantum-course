@@ -1,0 +1,134 @@
+{
+ "classId": "B2_01",
+ "checks": [
+  {
+   "check": "media",
+   "ok": true,
+   "detail": "{'duration': 1102.23, 'video': ('h264', 1920, 1080, 30.0), 'audio': ('aac', 48000)}"
+  },
+  {
+   "check": "duration",
+   "ok": true,
+   "detail": "1102.2 s vs cues 1102.2 s"
+  },
+  {
+   "check": "voice = sentence list",
+   "ok": true,
+   "detail": "168 cues, 168 sentences"
+  },
+  {
+   "check": "captions = voice cues",
+   "ok": true,
+   "detail": "168 captions, 168 cues"
+  },
+  {
+   "check": "coverage",
+   "ok": true,
+   "detail": "11 planned interactions; missing []"
+  },
+  {
+   "check": "holds",
+   "ok": true,
+   "detail": "11 holds as planned"
+  },
+  {
+   "check": "question card during hold",
+   "ok": true,
+   "detail": "34 scenes planned; without card []"
+  },
+  {
+   "check": "presenter E1 track",
+   "ok": true,
+   "detail": "1101.13 s vs 1102.2 s"
+  },
+  {
+   "check": "wording",
+   "ok": true,
+   "detail": "banned []; forbidden headings []"
+  }
+ ],
+ "problems": [],
+ "durationSeconds": 1102.2,
+ "interactions": 11,
+ "holds": [
+  {
+   "sceneId": "warmup_recall",
+   "plannedSeconds": 8.0,
+   "measuredSeconds": 8.0,
+   "afterSentence": 1,
+   "question": "Quick check: what is zero point six, zero point eight, tensor one, zero?"
+  },
+  {
+   "sceneId": "seg_02_s3",
+   "plannedSeconds": 20.0,
+   "measuredSeconds": 20.0,
+   "afterSentence": 2,
+   "question": "Take your time, and pause the video if you need to."
+  },
+  {
+   "sceneId": "seg_03_s3",
+   "plannedSeconds": 15.0,
+   "measuredSeconds": 15.0,
+   "afterSentence": 1,
+   "question": "oduct state ket plus ket plus, what is the chance of observing at least one one?"
+  },
+  {
+   "sceneId": "seg_04_s3",
+   "plannedSeconds": 8.0,
+   "measuredSeconds": 8.0,
+   "afterSentence": 2,
+   "question": "Is this a valid state?"
+  },
+  {
+   "sceneId": "seg_05_s3",
+   "plannedSeconds": 10.0,
+   "measuredSeconds": 10,
+   "afterSentence": 4,
+   "question": "When qubits are correlated, how do we update odds once one is known?"
+  },
+  {
+   "sceneId": "seg_06_s3",
+   "plannedSeconds": 10.0,
+   "measuredSeconds": 10.0,
+   "afterSentence": 1,
+   "question": "arable product state: what is the conditional probability for ket plus ket plus?"
+  },
+  {
+   "sceneId": "seg_07_s3",
+   "plannedSeconds": 10.0,
+   "measuredSeconds": 10.0,
+   "afterSentence": 1,
+   "question": "Notice the assigned parity value: what value does the bitstring one-one receive?"
+  },
+  {
+   "sceneId": "seg_08_s3",
+   "plannedSeconds": 20.0,
+   "measuredSeconds": 20.0,
+   "afterSentence": 2,
+   "question": "Take your time, and pause the video if you need to."
+  },
+  {
+   "sceneId": "seg_09_s3",
+   "plannedSeconds": 12.0,
+   "measuredSeconds": 12.0,
+   "afterSentence": 1,
+   "question": " happens to our statistical uncertainty when we collect four times as many runs?"
+  },
+  {
+   "sceneId": "seg_10_s3",
+   "plannedSeconds": 8.0,
+   "measuredSeconds": 8.0,
+   "afterSentence": 1,
+   "question": "ervables Z and X ever be measured simultaneously in the exact same physical run?"
+  },
+  {
+   "sceneId": "seg_11_s2",
+   "plannedSeconds": 25.0,
+   "measuredSeconds": 25.0,
+   "afterSentence": 3,
+   "question": "Take your time, and pause the video if you need to."
+  }
+ ],
+ "stills": "output/redesign_24-12-26/stills/B2_01/ (11 mid-hold frames)",
+ "passed": true
+}

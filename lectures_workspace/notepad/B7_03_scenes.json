@@ -15,6 +15,20 @@
    "durationInSeconds": 15
   },
   {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "Measured S = 1.9 ± 0.05.  Entangled?",
+   "steps": [
+    "1.9 is not above 2",
+    "A classical model could explain it"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "narration": "Before we start, a quick look back at last class. Quick check: a noisy device measures S equal to one point nine. Does that prove entanglement? Let's see. It is not above two. So a classical model could still explain it, and the test is inconclusive."
+  },
+  {
    "type": "comparison",
    "beat": "intuition",
    "sources": [
@@ -121,16 +135,19 @@
     "Overlap ⟨0|+⟩ = 1/√2",
     "No single device copies both"
    ],
-   "narration": "Pause: could one device copy both ket zero and ket plus? These two states are not orthogonal. Their overlap is one over root two. So no single device can copy both of them.",
+   "narration": "Before I show you, make a prediction. Could one device copy both ket zero and ket plus? Let's check. These two states are not orthogonal. Their overlap is one over root two. So no single device can copy both of them. If your answer was different, look for the step where it changed. Keep this in mind: Orthogonal sets can be copied. Next: CNOT as a Would-Be Copier.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_02_s3",
    "section": "The Statement",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "circuit",
@@ -202,16 +219,19 @@
     "The results stay in one joint superposition",
     "We get entanglement, not two copies"
    ],
-   "narration": "Pause: why does ket plus fail when zero and one work? CNOT acts on the zero part and the one part separately. Those results stay together in one joint superposition. So we get entanglement, not two independent copies.",
+   "narration": "Explain this to yourself first. Why does ket plus fail when zero and one work? Here is the reasoning. CNOT acts on the zero part and the one part separately. Those results stay together in one joint superposition. So we get entanglement, not two independent copies. Next up: Proof by Linearity.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_03_s3",
    "section": "CNOT as a Would-Be Copier",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -283,16 +303,19 @@
     "That disturbance can be detected",
     "This is the root of QKD security"
    ],
-   "narration": "Pause: what happens if an eavesdropper tries to copy anyway? The attempt creates entanglement or disturbance instead of a copy. That disturbance can be detected. This is the root of security in quantum key distribution.",
+   "narration": "Let's see if you can predict the result. What happens if an eavesdropper tries to copy anyway? Let's see. The attempt creates entanglement or disturbance instead of a copy. That disturbance can be detected. This is the root of security in quantum key distribution. If you chose something else, compare your reasoning with these steps. So, remember: Copy attempts cause detectable disturbance. Keep this in mind as we move on to Known versus Unknown States.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_04_s3",
    "section": "Proof by Linearity",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -354,16 +377,19 @@
     "So it is an unknown state",
     "No: the eavesdropper is stuck"
    ],
-   "narration": "Pause: a photon arrives from a sender. Could you clone it to study it twice? You were not told its state. So it is an unknown state. No, you cannot, and that is exactly why an eavesdropper is stuck.",
+   "narration": "Time to test the idea. a photon arrives from a sender. Could you clone it to study it twice? Let's work through it together. You were not told its state. So it is an unknown state. No, you cannot, and that is exactly why an eavesdropper is stuck. The takeaway: Known states can be re-prepared; unknown ones cannot be copied. Our next topic: Consequences of No-Cloning.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_05_s3",
    "section": "Known versus Unknown States",
-   "durationInSeconds": 20
+   "durationInSeconds": 20,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -425,16 +451,19 @@
     "Codes spread information across qubits instead",
     "Errors are found by parity checks"
    ],
-   "narration": "Pause: why not protect a qubit by simply storing three copies of it? Copying an unknown state is impossible. Instead, codes spread the information across several qubits. Errors are then found through parity checks.",
+   "narration": "Explain this to yourself first. Why not protect a qubit by simply storing three copies of it? Let's check. Copying an unknown state is impossible. Instead, codes spread the information across several qubits. Errors are then found through parity checks. Keep this in mind: Secures QKD; error correction uses parities; no amplifiers, need repeaters. Next: Measuring One Qubit of Two.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_06_s3",
    "section": "Consequences of No-Cloning",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -497,16 +526,19 @@
     "P(second = 1) = 2/3",
     "P(second = 0) = 1/3"
    ],
-   "narration": "Pause: what if we measure the second qubit instead? The second qubit is one in zero one and in one one. So it reads one with probability two thirds. And it reads zero with probability one third.",
+   "narration": "Grab a pen for this one. What if we measure the second qubit instead? Pause the video if you need more time. Here is the reasoning. The second qubit is one in zero one and in one one. So it reads one with probability two thirds. And it reads zero with probability one third. If your answer was different, look for the step where it changed. Next up: The State Left Behind.",
    "stageCues": [
-    0,
-    1,
     2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_07_s3",
    "section": "Measuring One Qubit of Two",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 20,
+   "invitePause": true,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -570,16 +602,19 @@
     "Not a valid state",
     "Always divide by √P"
    ],
-   "narration": "Pause: what goes wrong if we forget to renormalise? Ket zero plus ket one over root three has squared length two thirds. That is not a valid state. So always divide by the square root of the outcome probability.",
+   "narration": "One quick question before we continue. What goes wrong if we forget to renormalise? Let's see. Ket zero plus ket one over root three has squared length two thirds. That is not a valid state. So always divide by the square root of the outcome probability. Keep this in mind as we move on to Measuring Half a Bell Pair.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_08_s3",
    "section": "The State Left Behind",
-   "durationInSeconds": 20
+   "durationInSeconds": 20,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -642,16 +677,19 @@
     "Second qubit: |1⟩",
     "Ψ states give opposite results"
    ],
-   "narration": "Pause: in psi minus, the first qubit reads zero. What is the second? Only the term zero one matches. So the second qubit is ket one. Psi states always give opposite results.",
+   "narration": "Here is a prediction for you to make. in psi minus, the first qubit reads zero. What is the second? Let's work through it together. Only the term zero one matches. So the second qubit is ket one. Psi states always give opposite results. If you chose something else, compare your reasoning with these steps. The takeaway: Used as a resource in protocols. Our next topic: No Faster-than-Light Signalling.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_09_s3",
    "section": "Measuring Half a Bell Pair",
-   "durationInSeconds": 16
+   "durationInSeconds": 16,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "bar_chart",
@@ -716,16 +754,19 @@
     "Bob still sees random 50/50 bits",
     "No message gets through"
    ],
-   "narration": "Pause: could Alice send Bob a one by measuring her half? She cannot choose her own outcome. Bob still sees random fifty-fifty bits. So no message gets through.",
+   "narration": "Decide for yourself first. Could Alice send Bob a one by measuring her half? Let's check. She cannot choose her own outcome. Bob still sees random fifty-fifty bits. So no message gets through. Keep this in mind: Correlations appear only after classical comparison. Now let's pull the whole class together.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_10_s3",
    "section": "No Faster-than-Light Signalling",
-   "durationInSeconds": 14
+   "durationInSeconds": 14,
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -772,10 +813,50 @@
     "P(first = 1) = 2/3",
     "Second qubit: (|0⟩ + |1⟩)/√2"
    ],
-   "narration": "Quick check: in this state, what is the chance the first qubit reads one, and what is left? Two terms match, so the chance is two thirds. The second qubit is left in ket plus.",
+   "narration": "Here is your end-of-class challenge. Quick check: in this state, what is the chance the first qubit reads one, and what is left? Here is the reasoning. Two terms match, so the chance is two thirds. The second qubit is left in ket plus. If you reached this answer, well done.",
    "id": "seg_11_s2",
    "section": "Recap",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false,
+   "subheading": "(|00⟩ + |10⟩ + |11⟩)/√3:  first = 1?"
+  },
+  {
+   "id": "module_revision",
+   "type": "module_revision",
+   "section": "Module Revision",
+   "heading": "B7 Module Revision",
+   "subheading": "Two-Qubit States & Entanglement",
+   "revisionItems": [
+    {
+     "question": "(|01⟩ − |10⟩)/√2:  product or entangled?",
+     "answer": "ad ≠ bc: entangled",
+     "steps": [
+      "ad = 0, bc = −1/2",
+      "ad ≠ bc: entangled"
+     ]
+    },
+    {
+     "question": "Measured S = 1.9 ± 0.05.  Entangled?",
+     "answer": "A classical model could explain it",
+     "steps": [
+      "1.9 is not above 2",
+      "A classical model could explain it"
+     ]
+    },
+    {
+     "question": "(|00⟩ + |10⟩ + |11⟩)/√3:  first = 1?",
+     "answer": "Second qubit: (|0⟩ + |1⟩)/√2",
+     "steps": [
+      "P(first = 1) = 2/3",
+      "Second qubit: (|0⟩ + |1⟩)/√2"
+     ]
+    }
+   ],
+   "thinkSeconds": 30,
+   "invitePause": true,
+   "narration": "That completes this module. Before the next one, here are 3 revision questions, one from each class. Pause the video and answer them all, then play on to check. Question 1: ad ≠ bc: entangled. Question 2: A classical model could explain it. Question 3: Second qubit: (|0⟩ + |1⟩)/√2."
   },
   {
    "type": "outro",

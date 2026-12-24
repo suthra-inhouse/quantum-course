@@ -433,7 +433,9 @@ async function main() {
   const allStage = (sp: any) => (sp?.check ? sp.check.after?.layout ?? 'stage' : sp?.layout ?? 'notebook') === 'stage';
   const prominentScenes: boolean[] = ep.scenes.map((sc: any, i: number) =>
     i === 0 || i === ep.scenes.length - 1 || (/recap/i.test(String(sc.section ?? '')) && allStage(specs[i])));
-  const inputProps = { scenes: ep.scenes, cues, specs, notes, voiceLevels: voiceLevels(audio, fps), photo, durationInSeconds, fullStagePresenter, prominentScenes };
+  // User request 2026-12-24: the prominent presenter while she asks each check question and during its thinking pause
+  const prominentChecks = process.env.PROMINENT_CHECKS !== '0';
+  const inputProps = { scenes: ep.scenes, cues, specs, notes, voiceLevels: voiceLevels(audio, fps), photo, durationInSeconds, fullStagePresenter, prominentScenes, prominentChecks };
   const serveUrl = await bundle({ entryPoint: path.resolve('src/remotion/index.ts') });
   const composition = await selectComposition({ serveUrl, id: 'MasterClass', inputProps });
   const total = composition.durationInFrames;
@@ -502,12 +504,21 @@ async function main() {
     // scene windows as MasterClass computes them (start = first cue − 8 frames), merged into runs of the same presenter size
     const startOf = (i: number) => (i === 0 ? 0 : (cues.find((c) => c.scene >= i)?.start ?? durationInSeconds) - 8 / 30);
     const runs: Array<{ big: boolean; a: number; b: number }> = [];
+    const pieces: Array<{ big: boolean; a: number; b: number }> = [];
     prominentScenes.forEach((big, i) => {
       const a = startOf(i), b = i + 1 < ep.scenes.length ? startOf(i + 1) : durationInSeconds + 1;
-      const last = runs[runs.length - 1];
-      if (last && last.big === big) last.b = b;
-      else runs.push({ big, a, b });
+      // a check scene's question segment ends where MasterClass ends it: question cue end + its pause − 6 frames
+      const q = cues.find((c: any) => c.scene === i && (c.pause ?? 0) > 2) as any;
+      const h = q ? q.end + q.pause - 6 / 30 : undefined;
+      if (!big && prominentChecks && specs[i]?.check && h !== undefined && h > a && h < b) pieces.push({ big: true, a, b: h }, { big: false, a: h, b });
+      else pieces.push({ big, a, b });
     });
+    for (const pc of pieces) {
+      const last = runs[runs.length - 1];
+      if (last && last.big === pc.big) last.b = pc.b;
+      else runs.push({ ...pc });
+    }
+    console.log(`presenter: ${runs.filter((r) => r.big).length} prominent runs, ${runs.filter((r) => !r.big).length} inset runs`);
     // the circle moves during the first frames of a run: show the overlay only once it has settled
     const when = (big: boolean) => runs.filter((r) => r.big === big).map((r) => `between(t,${(r.a === 0 ? 0 : r.a + settle).toFixed(3)},${r.b.toFixed(3)})`).join('+') || '0';
     const circle = (d: number) => `scale=${d}:${d},format=yuva420p,geq=lum='p(X,Y)':cb='p(X,Y)':cr='p(X,Y)':a='if(lte((X-${d / 2})*(X-${d / 2})+(Y-${d / 2})*(Y-${d / 2}),${d / 2 - 2}*${d / 2 - 2}),255,0)'`;

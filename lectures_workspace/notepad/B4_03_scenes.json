@@ -15,6 +15,23 @@
    "durationInSeconds": 14
   },
   {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "beat": "check",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "⟨1|+⟩ = ?   P(1) = ?",
+   "steps": [
+    "⟨1|+⟩ = 1/√2",
+    "P(1) = (1/√2)² = 0.5"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "holdAfter": 1,
+   "holdText": "First, a quick question from our previous class. Quick check: what is the overlap of ket one with ket plus, and the chance of outcome one?",
+   "narration": "First, a quick question from our previous class. Quick check: what is the overlap of ket one with ket plus, and the chance of outcome one? Let's check. The overlap is one over root two. Squared, that gives a probability of one half. Good. Now let's see what today's class adds."
+  },
+  {
    "type": "comparison",
    "beat": "intuition",
    "sources": [
@@ -120,16 +137,21 @@
     "|0⟩ − |1⟩: relative (−1 on |1⟩ only)",
     "i|0⟩ + i|1⟩: global"
    ],
-   "narration": "Pause: global or relative? Minus ket zero minus ket one has minus one on everything, so it is global. Ket zero minus ket one has minus one only on ket one, so it is relative. And i ket zero plus i ket one is global again.",
+   "narration": "Let's compare the options. Global or relative? Let's see. Minus ket zero minus ket one has minus one on everything, so it is global. Ket zero minus ket one has minus one only on ket one, so it is relative. And i ket zero plus i ket one is global again. So, remember: Global: whole state; relative: between amplitudes. Keep this in mind as we move on to Global Phase Is Unobservable.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_02_s3",
    "section": "Two Kinds of Phase",
-   "durationInSeconds": 23
+   "durationInSeconds": 23,
+   "holdAfter": 1,
+   "holdText": "Let's compare the options. Global or relative?",
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -194,16 +216,21 @@
     "Software often defines operations up to such a factor",
     "Then they behave identically in every computation"
    ],
-   "narration": "Pause: two sources write different matrices for the same operation. Is one wrong? First check whether they differ by one overall phase. Software often defines operations only up to such a factor. If so, they behave identically in every computation.",
+   "narration": "Here is a yes-or-no question. two sources write different matrices for the same operation. Is one wrong? Let's work through it together. First check whether they differ by one overall phase. Software often defines operations only up to such a factor. If so, they behave identically in every computation. Our next topic: Relative Phase Is Physical.",
    "stageCues": [
     0,
     1,
-    2,
-    3
+    4,
+    5
    ],
    "id": "seg_03_s3",
    "section": "Global Phase Is Unobservable",
-   "durationInSeconds": 20
+   "durationInSeconds": 20,
+   "holdAfter": 2,
+   "holdText": "Here is a yes-or-no question. two sources write different matrices for the same operation. Is one wrong?",
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "bloch",
@@ -265,16 +292,21 @@
     "But their overlap is zero",
     "Equal odds do not mean the same state"
    ],
-   "narration": "Pause: if two states give equal probabilities, are they the same state? Ket plus and ket minus both give fifty-fifty in Z. Yet their overlap is zero. So equal odds do not mean the same state.",
+   "narration": "Before we move on, let me ask you something. If two states give equal probabilities, are they the same state? Let's check. Ket plus and ket minus both give fifty-fifty in Z. Yet their overlap is zero. So equal odds do not mean the same state. Next: Phase Gates.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_04_s3",
    "section": "Relative Phase Is Physical",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "holdAfter": 1,
+   "holdText": "Before we move on, let me ask you something. If two states give equal probabilities, are they the same state?",
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": true
   },
   {
    "type": "equation_build",
@@ -342,16 +374,21 @@
     "Z flips the sign of |1⟩",
     "Result: (|0⟩ − |1⟩)/√2 = |−⟩"
    ],
-   "narration": "Pause: what does Z do to ket plus? Ket plus is ket zero plus ket one, over root two. Z flips the sign of the ket one part. So the result is ket minus.",
+   "narration": "Before I show you, make a prediction. What does Z do to ket plus? Here is the reasoning. Ket plus is ket zero plus ket one, over root two. Z flips the sign of the ket one part. So the result is ket minus. If you chose something else, compare your reasoning with these steps. The key point: Z counts unchanged; rotation about Z. Next up: Interference Reveals Phase.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_05_s3",
    "section": "Phase Gates",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "holdAfter": 1,
+   "holdText": "Before I show you, make a prediction. What does Z do to ket plus?",
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -415,16 +452,21 @@
     "H|+⟩ = |0⟩",
     "Result: 0 every time; the |1⟩ parts cancel"
    ],
-   "narration": "Pause: what happens with H then H, and no Z in between? The first H gives ket plus. The second H returns ket zero. So we get zero every time, because the two ket one contributions cancel.",
+   "narration": "Here is a prediction for you to make. What happens with H then H, and no Z in between? Let's see. The first H gives ket plus. The second H returns ket zero. So we get zero every time, because the two ket one contributions cancel. If that matches your answer, great. So, remember: H recombines amplitudes. Keep this in mind as we move on to The Bloch Sphere.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_06_s3",
    "section": "Interference Reveals Phase",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "holdAfter": 1,
+   "holdText": "Here is a prediction for you to make. What happens with H then H, and no Z in between?",
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -480,16 +522,21 @@
     "The state is |1⟩",
     "The south pole"
    ],
-   "narration": "Pause: where does theta equal one hundred eighty degrees put the state? Cos of ninety degrees is zero, and sin is one. So the state is ket one. That is the south pole.",
+   "narration": "Time to test the idea. Where does theta equal one hundred eighty degrees put the state? Let's work through it together. Cos of ninety degrees is zero, and sin is one. So the state is ket one. That is the south pole. If you chose a different answer, let's trace that step together. Our next topic: From Angles to Probabilities.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_07_s3",
    "section": "The Bloch Sphere",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "holdAfter": 1,
+   "holdText": "Time to test the idea. Where does theta equal one hundred eighty degrees put the state?",
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "bloch",
@@ -552,16 +599,21 @@
     "Check: P(0) − P(1) = 0.75 − 0.25 = 0.5",
     "Height and measurement agree"
    ],
-   "narration": "Pause: the height of the point is the Z expectation value, cos theta. What is it here? Cos of sixty degrees is zero point five. And P zero minus P one is also zero point five. Geometry and measurement agree.",
+   "narration": "Here is a calculation to try. the height of the point is the Z expectation value, cos theta. What is it here? Let's check. Cos of sixty degrees is zero point five. And P zero minus P one is also zero point five. Geometry and measurement agree. If you reached this answer, well done. Next: Six Key Points.",
    "stageCues": [
     0,
     1,
-    2,
-    3
+    4,
+    5
    ],
    "id": "seg_08_s3",
    "section": "From Angles to Probabilities",
-   "durationInSeconds": 20
+   "durationInSeconds": 20,
+   "holdAfter": 2,
+   "holdText": "Here is a calculation to try. the height of the point is the Z expectation value, cos theta. What is it here?",
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -625,16 +677,21 @@
     "Equally far from |+⟩ and |−⟩",
     "So + or − with 50/50 odds"
    ],
-   "narration": "Pause: what happens if we measure ket plus i in the X basis? The plus y point is ninety degrees from both ends of the x axis. It is equally far from ket plus and ket minus. So we get plus or minus with equal odds.",
+   "narration": "Here is a prediction for you to make. What happens if we measure ket plus i in the X basis? Here is the reasoning. The plus y point is ninety degrees from both ends of the x axis. It is equally far from ket plus and ket minus. So we get plus or minus with equal odds. If your answer was different, look for the step where it changed. The key point: Opposite points are orthogonal. Next up: Gates Are Rotations.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_09_s3",
    "section": "Six Key Points",
-   "durationInSeconds": 23
+   "durationInSeconds": 23,
+   "holdAfter": 1,
+   "holdText": "Here is a prediction for you to make. What happens if we measure ket plus i in the X basis?",
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -681,7 +738,25 @@
    "narration": "Start at the north pole, ket zero. A quarter turn about the y axis tilts the arrow down onto the plus x axis. Then a quarter turn about the z axis spins it around to plus y, which is ket plus i. Two turns can reach any point.",
    "id": "seg_10_s2",
    "section": "Gates Are Rotations",
-   "durationInSeconds": 24
+   "durationInSeconds": 24,
+   "turns": [
+    {
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "deg": 90
+    },
+    {
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "deg": 90
+    }
+   ]
   },
   {
    "type": "pause_question",
@@ -696,16 +771,21 @@
     "The north pole swings to the south pole",
     "X|0⟩ = |1⟩"
    ],
-   "narration": "Pause: what does X do to ket zero, pictured as a rotation? X is a half turn about the x axis. The north pole swings over to the south pole. So X turns ket zero into ket one, exactly as expected.",
+   "narration": "Let's see if you can predict the result. What does X do to ket zero, pictured as a rotation? Let's see. X is a half turn about the x axis. The north pole swings over to the south pole. So X turns ket zero into ket one, exactly as expected. If you got that, nicely done. Keep this in mind as we move on to Noise Shrinks the Vector.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_10_s3",
    "section": "Gates Are Rotations",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "holdAfter": 1,
+   "holdText": "Let's see if you can predict the result. What does X do to ket zero, pictured as a rotation?",
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -767,16 +847,21 @@
     "Measure ⟨Y⟩ and ⟨Z⟩ the same way",
     "The three values are the coordinates"
    ],
-   "narration": "Pause: how could we find a real qubit's Bloch vector? Estimate the X expectation value from many shots. Do the same for Y and Z. Those three numbers are the coordinates, and their length shows how noisy the qubit is.",
+   "narration": "Before we move on, let me ask you something. How could we find a real qubit's Bloch vector? Let's work through it together. Estimate the X expectation value from many shots. Do the same for Y and Z. Those three numbers are the coordinates, and their length shows how noisy the qubit is. The takeaway: Noise shortens the Bloch vector; the centre is maximally mixed. Time to review what we covered.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_11_s3",
    "section": "Noise Shrinks the Vector",
-   "durationInSeconds": 20
+   "durationInSeconds": 20,
+   "holdAfter": 1,
+   "holdText": "Before we move on, let me ask you something. How could we find a real qubit's Bloch vector?",
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -823,10 +908,16 @@
     "θ/2 = 60°",
     "cos²(60°) = 0.25"
    ],
-   "narration": "Quick check: at theta equal to one hundred twenty degrees, what is the chance of zero? Half the angle is sixty degrees. Cos squared of sixty degrees is zero point two five.",
+   "narration": "One last challenge before we finish. Quick check: at theta equal to one hundred twenty degrees, what is the chance of zero? Let's check. Half the angle is sixty degrees. Cos squared of sixty degrees is zero point two five. If that matches your answer, great.",
    "id": "seg_12_s2",
    "section": "Recap",
-   "durationInSeconds": 16
+   "durationInSeconds": 16,
+   "holdAfter": 1,
+   "holdText": "One last challenge before we finish. Quick check: at theta equal to one hundred twenty degrees, what is the chance of zero?",
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false,
+   "subheading": "θ = 120°:  P(0) = ?"
   },
   {
    "type": "outro",

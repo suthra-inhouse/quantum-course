@@ -15,6 +15,20 @@
    "durationInSeconds": 16
   },
   {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "QuantumCircuit(1); qc.h(0) → probabilities_dict() = ?",
+   "steps": [
+    "Amplitudes 1/√2 and 1/√2",
+    "{'0': 0.5, '1': 0.5}"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "narration": "First, a quick question from our previous class. Quick check: one qubit with a Hadamard. What does probabilities dict return? Let's see. The amplitudes are both one over root two. So the table shows one half for zero, and one half for one."
+  },
+  {
    "type": "comparison",
    "beat": "intuition",
    "sources": [
@@ -127,16 +141,19 @@
     "2⁵ = 32 times more memory",
     "16 GB × 32 ≈ 512 GB"
    ],
-   "narration": "Pause: how much memory do thirty-five qubits need? That is five more qubits than thirty. Two to the five is thirty-two times more memory. Sixteen gigabytes times thirty-two is about five hundred twelve gigabytes.",
+   "narration": "Here is a calculation to try. How much memory do thirty-five qubits need? Let's check. That is five more qubits than thirty. Two to the five is thirty-two times more memory. Sixteen gigabytes times thirty-two is about five hundred twelve gigabytes. If you reached this answer, well done. Next: Shot-Based Sampling.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_02_s3",
    "section": "Statevector Simulation",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "code_snippet",
@@ -195,16 +212,19 @@
     "Bugs in plotting or statistics show up free",
     "Cloud time is saved for the real run"
    ],
-   "narration": "Pause: why test your analysis code on a shot-based simulator first? Its output looks exactly like hardware output. So bugs in plotting or statistics show up for free. And precious cloud time is saved for the real run.",
+   "narration": "Explain this to yourself first. Why test your analysis code on a shot-based simulator first? Here is the reasoning. Its output looks exactly like hardware output. So bugs in plotting or statistics show up for free. And precious cloud time is saved for the real run. The key point: Samples by the Born rule, same format as hardware. Next up: Noisy Simulation.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_03_s3",
    "section": "Shot-Based Sampling",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "code_snippet",
@@ -259,16 +279,19 @@
     "Simplify the circuit first",
     "Or plan error mitigation"
    ],
-   "narration": "Pause: a noisy simulation predicts only forty percent success for your circuit. Should you run it on hardware yet? The hardware will likely do no better. So first simplify the circuit, or plan error mitigation.",
+   "narration": "Let's check that this idea is clear. a noisy simulation predicts only forty percent success for your circuit. Should you run it on hardware yet? Let's see. The hardware will likely do no better. So first simplify the circuit, or plan error mitigation. So, remember: Adds gate, readout and decoherence errors. Keep this in mind as we move on to Stabilizer and MPS Methods.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_04_s3",
    "section": "Noisy Simulation",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -332,16 +355,19 @@
     "H and CX are Clifford gates",
     "Use the stabilizer method"
    ],
-   "narration": "Pause: which method suits a five-hundred-qubit GHZ circuit made of H and C X gates? Statevector is impossible at that size. But H and C X are Clifford gates. So the stabilizer method simulates it easily.",
+   "narration": "One quick question before we continue. Which method suits a five-hundred-qubit GHZ circuit made of H and C X gates? Let's work through it together. Statevector is impossible at that size. But H and C X are Clifford gates. So the stabilizer method simulates it easily. The takeaway: Stabilizer: thousands of qubits, Clifford only. Our next topic: The Cloud Workflow.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_05_s3",
    "section": "Stabilizer and MPS Methods",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -407,16 +433,19 @@
     "Without it, gates may not be native",
     "The submission is rejected or inefficient"
    ],
-   "narration": "Pause: which step do beginners most often skip? Transpiling for the chosen device. Without it, the circuit may use gates the device cannot run. So the submission fails, or runs inefficiently.",
+   "narration": "Weigh these two against each other. Which step do beginners most often skip? Let's check. Transpiling for the chosen device. Without it, the circuit may use gates the device cannot run. So the submission fails, or runs inefficiently. Keep this in mind: Authenticate, choose backend, transpile, submit, queue, retrieve. Next: Authentication and Backends.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_06_s3",
    "section": "The Cloud Workflow",
-   "durationInSeconds": 16
+   "durationInSeconds": 16,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "code_snippet",
@@ -471,16 +500,19 @@
     "Revoke it and create a new one",
     "Move keys out of notebooks"
    ],
-   "narration": "Pause: you just pushed a notebook containing your API key. What should you do? Assume the key is exposed. Revoke it and create a new one. Then move keys out of notebooks for good.",
+   "narration": "Here is a question for you. you just pushed a notebook containing your API key. What should you do? Here is the reasoning. Assume the key is exposed. Revoke it and create a new one. Then move keys out of notebooks for good. The key point: Keep API keys out of Git. Next up: Transpile, Submit, Retrieve.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_07_s3",
    "section": "Authentication and Backends",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "code_snippet",
@@ -535,16 +567,19 @@
     "Use the saved job ID to retrieve it",
     "Without the ID, finding it is much harder"
    ],
-   "narration": "Pause: your notebook closed before the job finished. Is the result lost? No, the job still runs on the provider's side. Use the saved job ID to retrieve it. Without that ID, finding it is much harder.",
+   "narration": "Before I show you, make a prediction. your notebook closed before the job finished. Is the result lost? Let's see. No, the job still runs on the provider's side. Use the saved job ID to retrieve it. Without that ID, finding it is much harder. If your answer was different, look for the step where it changed. So, remember: Transpile for the device, submit via Sampler. Keep this in mind as we move on to Queues, Limits and Costs.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_08_s3",
    "section": "Transpile, Submit, Retrieve",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -608,16 +643,19 @@
     "Batch all 20 circuits into one job",
     "Develop on a simulator first"
    ],
-   "narration": "Pause: an experiment needs twenty circuits with four thousand shots each. How do you keep it cheap? The total is eighty thousand shots. Batch all twenty circuits into one job. And develop everything on a simulator first.",
+   "narration": "Work this one out yourself first. an experiment needs twenty circuits with four thousand shots each. How do you keep it cheap? Let's work through it together. The total is eighty thousand shots. Batch all twenty circuits into one job. And develop everything on a simulator first. If you got that, nicely done. The takeaway: Shared devices mean queues; free tiers limited; paid by task, shot or time. Our next topic: Hardware versus Simulation.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_09_s3",
    "section": "Queues, Limits and Costs",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "bar_chart",
@@ -690,16 +728,19 @@
     "Without it, noise cannot be measured",
     "Readers need both to judge the experiment"
    ],
-   "narration": "Pause: why bother with the simulator if the hardware is the real thing? The ideal result is the reference. Without it, we cannot measure the noise. And readers need both numbers to judge the experiment.",
+   "narration": "Say it in your own words before the reveal. Why bother with the simulator if the hardware is the real thing? Let's check. The ideal result is the reference. Without it, we cannot measure the noise. And readers need both numbers to judge the experiment. Keep this in mind: About 6.6% of shots land on wrong outcomes. Time to review what we covered.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_10_s3",
    "section": "Hardware versus Simulation",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -746,10 +787,14 @@
     "2.5% + 2.0% = 4.5%",
     "4.5% of shots are wrong outcomes"
    ],
-   "narration": "Quick check: a Bell circuit on hardware gives two point five percent zero one and two percent one zero. What is the error? Ideally those never appear. So four point five percent of the shots are wrong outcomes.",
+   "narration": "Here is your end-of-class challenge. Quick check: a Bell circuit on hardware gives two point five percent zero one and two percent one zero. What is the error? Here is the reasoning. Ideally those never appear. So four point five percent of the shots are wrong outcomes. If that matches your answer, great.",
    "id": "seg_11_s2",
    "section": "Recap",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false,
+   "subheading": "Bell on hardware: 01 = 2.5%, 10 = 2.0%.  Error?"
   },
   {
    "type": "outro",

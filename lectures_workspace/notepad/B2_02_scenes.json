@@ -15,6 +15,24 @@
    "durationInSeconds": 18
   },
   {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "beat": "check",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "P(0) = 0.3:  ⟨Z⟩ = ?   Var = ?",
+   "steps": [
+    "P(1) = 1 − 0.3 = 0.7",
+    "⟨Z⟩ = (+1)(0.3) + (−1)(0.7) = −0.4",
+    "Var = 1 − (−0.4)² = 1 − 0.16 = 0.84"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "holdAfter": 2,
+   "holdText": "First, a quick question from our previous class. Quick check: a qubit yields zero thirty percent of the time. What are its expectation value and variance?",
+   "narration": "First, a quick question from our previous class. Quick check: a qubit yields zero thirty percent of the time. What are its expectation value and variance? Let's see. The probability of one is zero point seven, giving an expectation of minus zero point four. The variance is one minus minus zero point four squared, which gives zero point eight four. Good. Now let's see what today's class adds."
+  },
+  {
    "type": "comparison",
    "beat": "intuition",
    "sources": [
@@ -122,16 +140,21 @@
     "Weak evidence moves it only a little",
     "Both prior and data always contribute"
    ],
-   "narration": "Consider how Bayesian updating behaves: does every measurement outcome change our belief by the same amount? No. Strong evidence moves the posterior far from the prior. Weak evidence moves it only a little. But both the prior and the data always contribute.",
+   "narration": "Yes or no: decide before the reveal. Consider how Bayesian updating behaves: does every measurement outcome change our belief by the same amount? Let's check. No. Strong evidence moves the posterior far from the prior. Weak evidence moves it only a little. But both the prior and the data always contribute. Next: Computing the Evidence.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_02_s3",
    "section": "Bayes' Theorem",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "holdAfter": 1,
+   "holdText": "Yes or no: decide before the reveal. Consider how Bayesian updating behaves: does every measurement outcome change our belief by the same amount?",
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": true
   },
   {
    "type": "equation_build",
@@ -198,16 +221,21 @@
     "Divide by P(read 1) = 0.5",
     "Posterior = 0.95"
    ],
-   "narration": "Now, let's compute the posterior: what is the chance the qubit was truly one, given that the readout registered one? Likelihood times prior is zero point four seven five. Divide by the evidence, zero point five. The posterior is zero point nine five.",
+   "narration": "Grab a pen for this one. Now, let's compute the posterior: what is the chance the qubit was truly one, given that the readout registered one? Here is the reasoning. Likelihood times prior is zero point four seven five. Divide by the evidence, zero point five. The posterior is zero point nine five. If your answer was different, look for the step where it changed. Next up: The Base-Rate Trap.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_03_s3",
    "section": "Computing the Evidence",
-   "durationInSeconds": 22
+   "durationInSeconds": 22,
+   "holdAfter": 1,
+   "holdText": "Grab a pen for this one. Now, let's compute the posterior: what is the chance the qubit was truly one, given that the readout registered one?",
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "bar_chart",
@@ -273,16 +301,21 @@
     "Misread: 0.05 × 0.99 ≈ 0.0495",
     "Posterior ≈ 0.0095 / 0.059 ≈ 0.16: probably a misread"
    ],
-   "narration": "Notice what happens when the prior is tiny: what if the true state prior were only one percent? The true route gives zero point zero zero nine five. The misread route gives about zero point zero four nine five. The posterior is only about zero point one six, so the reading is probably a mistake: ignoring this is called base-rate neglect.",
+   "narration": "Time to test the idea. Notice what happens when the prior is tiny: what if the true state prior were only one percent? Let's see. The true route gives zero point zero zero nine five. The misread route gives about zero point zero four nine five. The posterior is only about zero point one six, so the reading is probably a mistake: ignoring this is called base-rate neglect. Keep this in mind as we move on to Updating Again and Again.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_04_s3",
    "section": "The Base-Rate Trap",
-   "durationInSeconds": 30
+   "durationInSeconds": 30,
+   "holdAfter": 1,
+   "holdText": "Time to test the idea. Notice what happens when the prior is tiny: what if the true state prior were only one percent?",
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -347,16 +380,21 @@
     "Misread: 0.05 × 0.32 = 0.016",
     "Posterior ≈ 0.646 / 0.662 ≈ 0.98"
    ],
-   "narration": "Suppose after our first reading our updated belief is zero point six eight, and the device reads one again. What is our new posterior? The true route gives about zero point six four six. The misread route gives zero point zero one six. The new posterior is about zero point nine eight.",
+   "narration": "Try this one yourself. Suppose after our first reading our updated belief is zero point six eight, and the device reads one again. What is our new posterior? Let's work through it together. The true route gives about zero point six four six. The misread route gives zero point zero one six. The new posterior is about zero point nine eight. The takeaway: Today's posterior is tomorrow's prior. Our next topic: Shots and Counts.",
    "stageCues": [
     0,
     1,
-    2,
-    4
+    4,
+    6
    ],
    "id": "seg_05_s3",
    "section": "Updating Again and Again",
-   "durationInSeconds": 26
+   "durationInSeconds": 26,
+   "holdAfter": 2,
+   "holdText": "Try this one yourself. Suppose after our first reading our updated belief is zero point six eight, and the device reads one again. What is our new posterior?",
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "measurement",
@@ -422,16 +460,21 @@
     "Chance alone easily gives 7 of 10",
     "Run more shots before deciding"
    ],
-   "narration": "Suppose we observe seven zeros in ten shots. Should we conclude the true underlying probability is zero point seven? Ten shots are very few. Chance alone easily produces seven out of ten. So run more shots before deciding.",
+   "narration": "Here is a yes-or-no question. Suppose we observe seven zeros in ten shots. Should we conclude the true underlying probability is zero point seven? Let's check. Ten shots are very few. Chance alone easily produces seven out of ten. So run more shots before deciding. Next: Two Kinds of Error.",
    "stageCues": [
     0,
     1,
-    2,
-    3
+    4,
+    5
    ],
    "id": "seg_06_s3",
    "section": "Shots and Counts",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "holdAfter": 2,
+   "holdText": "Here is a yes-or-no question. Suppose we observe seven zeros in ten shots. Should we conclude the true underlying probability is zero point seven?",
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -493,16 +536,21 @@
     "More shots cannot remove it",
     "So it needs correction using known error rates"
    ],
-   "narration": "Which specific kind of physical hardware error does Bayes-style readout error mitigation target? Readout bias is systematic. More shots cannot remove it. So it needs a correction using the device's measured error rates, exactly the Bayesian reasoning we just did.",
+   "narration": "One quick question before we continue. Which specific kind of physical hardware error does Bayes-style readout error mitigation target? Here is the reasoning. Readout bias is systematic. More shots cannot remove it. So it needs a correction using the device's measured error rates, exactly the Bayesian reasoning we just did. The key point: Statistical error shrinks with shots; systematic error does not. Next up: Error Bars.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_07_s3",
    "section": "Two Kinds of Error",
-   "durationInSeconds": 20
+   "durationInSeconds": 20,
+   "holdAfter": 1,
+   "holdText": "One quick question before we continue. Which specific kind of physical hardware error does Bayes-style readout error mitigation target?",
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -562,16 +610,21 @@
     "0.55 lies outside it",
     "So 0.55 is unlikely: report '0.507 ± 0.016'"
    ],
-   "narration": "Look at the computed confidence interval: could the true underlying physical parameter be zero point five five? The interval runs from zero point four seven five to zero point five three nine. Zero point five five lies outside it, so it is unlikely. That is why we always report results with their error bar.",
+   "narration": "Yes or no: decide before the reveal. Look at the computed confidence interval: could the true underlying physical parameter be zero point five five? Let's see. The interval runs from zero point four seven five to zero point five three nine. Zero point five five lies outside it, so it is unlikely. That is why we always report results with their error bar. Keep this in mind as we move on to The Square-Root Law.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_08_s3",
    "section": "Error Bars",
-   "durationInSeconds": 27
+   "durationInSeconds": 27,
+   "holdAfter": 1,
+   "holdText": "Yes or no: decide before the reveal. Look at the computed confidence interval: could the true underlying physical parameter be zero point five five?",
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -635,16 +688,21 @@
     "To halve it, √N must double",
     "So N must grow 4 times"
    ],
-   "narration": "Now, calculate the shot requirement: how many more shots does it take to cut our error bar in half? Error is proportional to one over root N. To halve it, root N must double. So N must grow four times.",
+   "narration": "Work this one out yourself first. Now, calculate the shot requirement: how many more shots does it take to cut our error bar in half? Let's work through it together. Error is proportional to one over root N. To halve it, root N must double. So N must grow four times. If your answer was different, look for the step where it changed. Our next topic: Planning a Shot Budget.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_09_s3",
    "section": "The Square-Root Law",
-   "durationInSeconds": 20
+   "durationInSeconds": 20,
+   "holdAfter": 1,
+   "holdText": "Work this one out yourself first. Now, calculate the shot requirement: how many more shots does it take to cut our error bar in half?",
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -704,16 +762,21 @@
     "Totals multiply quickly",
     "Planning saves real money"
    ],
-   "narration": "Why is it so critical to plan our shot budget carefully before running jobs on real quantum hardware? Cloud providers often charge per shot or per second. Totals multiply very quickly. So planning precision first saves real money.",
+   "narration": "Say it in your own words before the reveal. Why is it so critical to plan our shot budget carefully before running jobs on real quantum hardware? Pause the video if you need more time. Let's check. Cloud providers often charge per shot or per second. Totals multiply very quickly. So planning precision first saves real money. Time to review what we covered.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    4,
+    5,
+    6
    ],
    "id": "seg_10_s3",
    "section": "Planning a Shot Budget",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "holdAfter": 2,
+   "holdText": "Say it in your own words before the reveal. Why is it so critical to plan our shot budget carefully before running jobs on real quantum hardware? Pause the video if you need more time.",
+   "thinkSeconds": 12,
+   "invitePause": true,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -761,10 +824,48 @@
     "0.25 / 2500 = 0.0001",
     "√0.0001 = 0.01"
    ],
-   "narration": "Quick check: with p one half and two thousand five hundred shots, what is the standard error? Zero point two five divided by two thousand five hundred is zero point zero zero zero one. Its square root is zero point zero one.",
+   "narration": "Here is your end-of-class challenge. Quick check: with p one half and two thousand five hundred shots, what is the standard error? Here is the reasoning. Zero point two five divided by two thousand five hundred is zero point zero zero zero one. Its square root is zero point zero one. If you chose something else, compare your reasoning with these steps.",
    "id": "seg_11_s2",
    "section": "Recap",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "holdAfter": 1,
+   "holdText": "Here is your end-of-class challenge. Quick check: with p one half and two thousand five hundred shots, what is the standard error?",
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false,
+   "subheading": "p = 0.5, N = 2,500:  SE = ?"
+  },
+  {
+   "id": "module_revision",
+   "type": "module_revision",
+   "beat": "check",
+   "section": "Module Revision",
+   "heading": "B2 Module Revision",
+   "subheading": "Probability & Statistics for Quantum Computing",
+   "revisionItems": [
+    {
+     "question": "P(0) = 0.3:  ⟨Z⟩ = ?   Var = ?",
+     "answer": "Var = 1 − (−0.4)² = 1 − 0.16 = 0.84",
+     "steps": [
+      "P(1) = 1 − 0.3 = 0.7",
+      "⟨Z⟩ = (+1)(0.3) + (−1)(0.7) = −0.4",
+      "Var = 1 − (−0.4)² = 1 − 0.16 = 0.84"
+     ]
+    },
+    {
+     "question": "p = 0.5, N = 2,500:  SE = ?",
+     "answer": "√0.0001 = 0.01",
+     "steps": [
+      "0.25 / 2500 = 0.0001",
+      "√0.0001 = 0.01"
+     ]
+    }
+   ],
+   "thinkSeconds": 30,
+   "invitePause": true,
+   "holdAfter": 2,
+   "holdText": "That completes this module. Before the next one, here are 2 revision questions, one from each class. Pause the video and answer them all, then play on to check.",
+   "narration": "That completes this module. Before the next one, here are 2 revision questions, one from each class. Pause the video and answer them all, then play on to check. Let's check them one at a time. Question 1. The probability of one is zero point seven, giving an expectation of minus zero point four. The variance is one minus minus zero point four squared, which gives zero point eight four. Question 2. Zero point two five divided by two thousand five hundred is zero point zero zero zero one. Its square root is zero point zero one."
   },
   {
    "type": "outro",

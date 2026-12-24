@@ -15,6 +15,23 @@
    "durationInSeconds": 17
   },
   {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "beat": "check",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "Z then X on |0⟩:  product?  result?",
+   "steps": [
+    "Product: X·Z",
+    "Z|0⟩ = |0⟩, then X|0⟩ = |1⟩"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "holdAfter": 2,
+   "holdText": "Before we start, a quick look back at last class. Quick check: we apply Z and then X to ket zero. Which product is it, and what is the result?",
+   "narration": "Before we start, a quick look back at last class. Quick check: we apply Z and then X to ket zero. Which product is it, and what is the result? Let's work through it together. The product is X times Z. Z leaves ket zero unchanged, and then X turns it into ket one. Good. Now let's see what today's class adds."
+  },
+  {
    "type": "comparison",
    "beat": "intuition",
    "sources": [
@@ -184,16 +201,21 @@
     "Z|+⟩ = [1, −1]/√2 = |−⟩",
     "|−⟩ is not a multiple of |+⟩: no"
    ],
-   "narration": "Now, let's test our understanding: is the state ket plus an eigenvector of Pauli Z? Ket plus is one, one, over root two. Z flips the sign of the second entry, giving ket minus. Ket minus is not a multiple of ket plus, so no, it is not an eigenvector.",
+   "narration": "Yes or no: decide before the reveal. Now, let's test our understanding: is the state ket plus an eigenvector of Pauli Z? Let's see. Ket plus is one, one, over root two. Z flips the sign of the second entry, giving ket minus. Ket minus is not a multiple of ket plus, so no, it is not an eigenvector. Keep this in mind as we move on to Finding Eigenvalues.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_02_s3",
    "section": "Eigenvectors and Eigenvalues",
-   "durationInSeconds": 25
+   "durationInSeconds": 25,
+   "holdAfter": 1,
+   "holdText": "Yes or no: decide before the reveal. Now, let's test our understanding: is the state ket plus an eigenvector of Pauli Z?",
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -252,16 +274,21 @@
     "det = (1 − λ)(−1 − λ) − 0",
     "Zero when λ = 1 or λ = −1"
    ],
-   "narration": "Can you find the eigenvalues of Pauli Z using the exact same characteristic determinant method? Subtracting lambda gives one minus lambda, and minus one minus lambda, on the diagonal. The determinant is their product. It is zero when lambda is one or minus one, matching what we found directly.",
+   "narration": "Work this one out yourself first. Can you find the eigenvalues of Pauli Z using the exact same characteristic determinant method? Let's work through it together. Subtracting lambda gives one minus lambda, and minus one minus lambda, on the diagonal. The determinant is their product. It is zero when lambda is one or minus one, matching what we found directly. If your answer was different, look for the step where it changed. Our next topic: Finding Eigenvectors.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_03_s3",
    "section": "Finding Eigenvalues",
-   "durationInSeconds": 25
+   "durationInSeconds": 25,
+   "holdAfter": 1,
+   "holdText": "Work this one out yourself first. Can you find the eigenvalues of Pauli Z using the exact same characteristic determinant method?",
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -375,16 +402,21 @@
     "So [1, 1] and [5, 5] both work",
     "Only length 1 gives a valid state"
    ],
-   "narration": "Why is it essential that we divide eigenvectors by their total geometric length? Any multiple of an eigenvector is also an eigenvector. So one, one and five, five both work. Only the version with length one is a valid quantum state.",
+   "narration": "Say it in your own words before the reveal. Why is it essential that we divide eigenvectors by their total geometric length? Pause the video if you need more time. Let's check. Any multiple of an eigenvector is also an eigenvector. So one, one and five, five both work. Only the version with length one is a valid quantum state. Next: Eigenvalues Are Measurement Results.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    4,
+    5,
+    6
    ],
    "id": "seg_04_s3",
    "section": "Finding Eigenvectors",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "holdAfter": 2,
+   "holdText": "Say it in your own words before the reveal. Why is it essential that we divide eigenvectors by their total geometric length? Pause the video if you need more time.",
+   "thinkSeconds": 12,
+   "invitePause": true,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -452,16 +484,21 @@
     "P(+1) = |⟨+|+⟩|² = 1",
     "Result: +1, every time"
    ],
-   "narration": "Now, anticipate the experimental result: what happens if we measure observable X on the state ket plus? Ket plus is the eigenvector for plus one. Its overlap with itself is one. So the result is plus one, every single time.",
+   "narration": "Before I show you, make a prediction. Now, anticipate the experimental result: what happens if we measure observable X on the state ket plus? Here is the reasoning. Ket plus is the eigenvector for plus one. Its overlap with itself is one. So the result is plus one, every single time. If you chose something else, compare your reasoning with these steps. The key point: Measuring an observable returns an eigenvalue. Next up: Joining Two Vectors.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_05_s3",
    "section": "Eigenvalues Are Measurement Results",
-   "durationInSeconds": 20
+   "durationInSeconds": 20,
+   "holdAfter": 1,
+   "holdText": "Before I show you, make a prediction. Now, anticipate the experimental result: what happens if we measure observable X on the state ket plus?",
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -536,16 +573,21 @@
     "The third entry is 10",
     "Here the first part is written on the left; some software, in Module B10, prints it on the right"
    ],
-   "narration": "Notice the binary order: which two-qubit state combination does the third vector entry represent? Entries count in binary: zero zero, zero one, one zero, one one. So the third is one zero. Here the first part is written on the left; some software, as we will see in Module B10, prints it on the right instead.",
+   "narration": "One quick question before we continue. Notice the binary order: which two-qubit state combination does the third vector entry represent? Let's see. Entries count in binary: zero zero, zero one, one zero, one one. So the third is one zero. Here the first part is written on the left; some software, as we will see in Module B10, prints it on the right instead. So, remember: Order 00, 01, 10, 11. Keep this in mind as we move on to Products and Non-Products.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_06_s3",
    "section": "Joining Two Vectors",
-   "durationInSeconds": 28
+   "durationInSeconds": 28,
+   "holdAfter": 1,
+   "holdText": "One quick question before we continue. Notice the binary order: which two-qubit state combination does the third vector entry represent?",
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -605,16 +647,21 @@
     "Every entry: 0.707 × 0.707 = 0.5",
     "Yes: it is |+⟩ ⊗ |+⟩"
    ],
-   "narration": "Can we factor this state: is the vector with four equal entries of one half a separable product? Try ket plus for both parts. Every entry becomes zero point seven oh seven squared, which is one half. So yes, it is ket plus tensor ket plus.",
+   "narration": "Decide for yourself first. Can we factor this state: is the vector with four equal entries of one half a separable product? Let's work through it together. Try ket plus for both parts. Every entry becomes zero point seven oh seven squared, which is one half. So yes, it is ket plus tensor ket plus. The takeaway: Product states give independent probabilities. Our next topic: Matrices for Joined Systems.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_07_s3",
    "section": "Products and Non-Products",
-   "durationInSeconds": 23
+   "durationInSeconds": 23,
+   "holdAfter": 1,
+   "holdText": "Decide for yourself first. Can we factor this state: is the vector with four equal entries of one half a separable product?",
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": true
   },
   {
    "type": "math_formula",
@@ -674,16 +721,21 @@
     "1024 × 1024 ≈ 1,000,000 entries",
     "About a million numbers for just 10 parts"
    ],
-   "narration": "Consider the scale of Hilbert space: how many matrix entries are needed to describe just ten qubits? It has two to the ten, ten twenty-four, rows and as many columns. Ten twenty-four squared is about a million. That is a million numbers for just ten parts.",
+   "narration": "Here is a calculation to try. Consider the scale of Hilbert space: how many matrix entries are needed to describe just ten qubits? Let's check. It has two to the ten, ten twenty-four, rows and as many columns. Ten twenty-four squared is about a million. That is a million numbers for just ten parts. If you reached this answer, well done. Now let's pull the whole class together.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_08_s3",
    "section": "Matrices for Joined Systems",
-   "durationInSeconds": 23
+   "durationInSeconds": 23,
+   "holdAfter": 1,
+   "holdText": "Here is a calculation to try. Consider the scale of Hilbert space: how many matrix entries are needed to describe just ten qubits?",
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -729,10 +781,63 @@
     "0.6 × [1, 0] = 0.6, 0",
     "0.8 × [1, 0] = 0.8, 0 → [0.6, 0, 0.8, 0]"
    ],
-   "narration": "Quick check: what is zero point six, zero point eight, tensor one, zero? Zero point six times the second vector gives zero point six, zero. Zero point eight times it gives zero point eight, zero. So the answer is zero point six, zero, zero point eight, zero.",
+   "narration": "One last challenge before we finish. Quick check: what is zero point six, zero point eight, tensor one, zero? Here is the reasoning. Zero point six times the second vector gives zero point six, zero. Zero point eight times it gives zero point eight, zero. So the answer is zero point six, zero, zero point eight, zero. If your answer was different, look for the step where it changed.",
    "id": "seg_09_s2",
    "section": "Recap",
-   "durationInSeconds": 24
+   "durationInSeconds": 24,
+   "holdAfter": 1,
+   "holdText": "One last challenge before we finish. Quick check: what is zero point six, zero point eight, tensor one, zero?",
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false,
+   "subheading": "[0.6, 0.8] ⊗ [1, 0] = ?"
+  },
+  {
+   "id": "module_revision",
+   "type": "module_revision",
+   "beat": "check",
+   "section": "Module Revision",
+   "heading": "B1 Module Revision",
+   "subheading": "The Mathematics of Quantum States",
+   "revisionItems": [
+    {
+     "question": "|3 + 4i| = ?",
+     "answer": "|3 + 4i| = √25 = 5",
+     "steps": [
+      "3² + 4² = 9 + 16 = 25",
+      "|3 + 4i| = √25 = 5"
+     ]
+    },
+    {
+     "question": "Normalise [1, i]",
+     "answer": "Normalised: [1, i]/√2",
+     "steps": [
+      "⟨v|v⟩ = 1·1 + (−i)·i = 1 + 1 = 2",
+      "Normalised: [1, i]/√2"
+     ]
+    },
+    {
+     "question": "Z then X on |0⟩:  product?  result?",
+     "answer": "Z|0⟩ = |0⟩, then X|0⟩ = |1⟩",
+     "steps": [
+      "Product: X·Z",
+      "Z|0⟩ = |0⟩, then X|0⟩ = |1⟩"
+     ]
+    },
+    {
+     "question": "[0.6, 0.8] ⊗ [1, 0] = ?",
+     "answer": "0.8 × [1, 0] = 0.8, 0 → [0.6, 0, 0.8, 0]",
+     "steps": [
+      "0.6 × [1, 0] = 0.6, 0",
+      "0.8 × [1, 0] = 0.8, 0 → [0.6, 0, 0.8, 0]"
+     ]
+    }
+   ],
+   "thinkSeconds": 30,
+   "invitePause": true,
+   "holdAfter": 2,
+   "holdText": "That completes this module. Before the next one, here are 4 revision questions, one from each class. Pause the video and answer them all, then play on to check.",
+   "narration": "That completes this module. Before the next one, here are 4 revision questions, one from each class. Pause the video and answer them all, then play on to check. Let's check them one at a time. Question 1. Square three and four to get nine and sixteen, summing to twenty-five. The square root is five. Question 2. With conjugation, its inner product with itself is one plus minus i times i, which is one plus one, two. So the normalised vector is one, i, over root two. Question 3. The product is X times Z. Z leaves ket zero unchanged, and then X turns it into ket one. Question 4. Zero point six times the second vector gives zero point six, zero. Zero point eight times it gives zero point eight, zero. So the answer is zero point six, zero, zero point eight, zero."
   },
   {
    "type": "outro",

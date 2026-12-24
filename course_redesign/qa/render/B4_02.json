@@ -1,0 +1,134 @@
+{
+ "classId": "B4_02",
+ "checks": [
+  {
+   "check": "media",
+   "ok": true,
+   "detail": "{'duration': 969.5, 'video': ('h264', 1920, 1080, 30.0), 'audio': ('aac', 48000)}"
+  },
+  {
+   "check": "duration",
+   "ok": true,
+   "detail": "969.5 s vs cues 969.5 s"
+  },
+  {
+   "check": "voice = sentence list",
+   "ok": true,
+   "detail": "166 cues, 166 sentences"
+  },
+  {
+   "check": "captions = voice cues",
+   "ok": true,
+   "detail": "166 captions, 166 cues"
+  },
+  {
+   "check": "coverage",
+   "ok": true,
+   "detail": "11 planned interactions; missing []"
+  },
+  {
+   "check": "holds",
+   "ok": true,
+   "detail": "11 holds as planned"
+  },
+  {
+   "check": "question card during hold",
+   "ok": true,
+   "detail": "34 scenes planned; without card []"
+  },
+  {
+   "check": "presenter E1 track",
+   "ok": true,
+   "detail": "968.37 s vs 969.5 s"
+  },
+  {
+   "check": "wording",
+   "ok": true,
+   "detail": "banned []; forbidden headings []"
+  }
+ ],
+ "problems": [],
+ "durationSeconds": 969.5,
+ "interactions": 11,
+ "holds": [
+  {
+   "sceneId": "warmup_recall",
+   "plannedSeconds": 8.0,
+   "measuredSeconds": 8.0,
+   "afterSentence": 1,
+   "question": "Quick check: if alpha is zero point six, how large must beta be?"
+  },
+  {
+   "sceneId": "seg_02_s3",
+   "plannedSeconds": 10.0,
+   "measuredSeconds": 10.0,
+   "afterSentence": 1,
+   "question": " you write zero point eight ket zero, minus zero point six ket one, as a column?"
+  },
+  {
+   "sceneId": "seg_03_s3",
+   "plannedSeconds": 15.0,
+   "measuredSeconds": 15.0,
+   "afterSentence": 1,
+   "question": "Can you compute the length of zero point six, zero point eight i?"
+  },
+  {
+   "sceneId": "seg_04_s3",
+   "plannedSeconds": 15.0,
+   "measuredSeconds": 15.0,
+   "afterSentence": 1,
+   "question": "ero point six ket zero plus zero point eight ket one, what is the chance of one?"
+  },
+  {
+   "sceneId": "seg_05_s3",
+   "plannedSeconds": 8.0,
+   "measuredSeconds": 8.0,
+   "afterSentence": 1,
+   "question": "What does Z, written as ket zero bra zero minus ket one bra one, do?"
+  },
+  {
+   "sceneId": "seg_06_s3",
+   "plannedSeconds": 12.0,
+   "measuredSeconds": 12.0,
+   "afterSentence": 1,
+   "question": "If hardware only reads the Z basis, how can we measure in any other basis?"
+  },
+  {
+   "sceneId": "seg_07_s3",
+   "plannedSeconds": 12.0,
+   "measuredSeconds": 12.0,
+   "afterSentence": 1,
+   "question": "How could we tell ket plus from ket minus?"
+  },
+  {
+   "sceneId": "seg_08_s3",
+   "plannedSeconds": 12.0,
+   "measuredSeconds": 12.0,
+   "afterSentence": 2,
+   "question": "Take your time, and pause the video if you need to."
+  },
+  {
+   "sceneId": "seg_09_s3",
+   "plannedSeconds": 12.0,
+   "measuredSeconds": 12.0,
+   "afterSentence": 1,
+   "question": "Is ket zero a superposition?"
+  },
+  {
+   "sceneId": "seg_10_s3",
+   "plannedSeconds": 12.0,
+   "measuredSeconds": 12.0,
+   "afterSentence": 1,
+   "question": "An eavesdropper measures ket zero in the X basis. What happens?"
+  },
+  {
+   "sceneId": "seg_11_s2",
+   "plannedSeconds": 20.0,
+   "measuredSeconds": 20.0,
+   "afterSentence": 2,
+   "question": "Take your time, and pause the video if you need to."
+  }
+ ],
+ "stills": "output/redesign_24-12-26/stills/B4_02/ (11 mid-hold frames)",
+ "passed": true
+}

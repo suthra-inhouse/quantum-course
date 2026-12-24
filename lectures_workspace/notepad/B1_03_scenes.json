@@ -15,6 +15,23 @@
    "durationInSeconds": 17
   },
   {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "beat": "check",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "Normalise [1, i]",
+   "steps": [
+    "⟨v|v⟩ = 1·1 + (−i)·i = 1 + 1 = 2",
+    "Normalised: [1, i]/√2"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "holdAfter": 1,
+   "holdText": "First, a quick question from our previous class. Can you normalise the vector one, i?",
+   "narration": "First, a quick question from our previous class. Can you normalise the vector one, i? Here is the reasoning. With conjugation, its inner product with itself is one plus minus i times i, which is one plus one, two. So the normalised vector is one, i, over root two. Good. Now let's see what today's class adds."
+  },
+  {
    "type": "comparison",
    "beat": "intuition",
    "sources": [
@@ -158,16 +175,21 @@
     "In quantum computing such matrices are called gates",
     "3 qubits: 2³ = 8 entries, so an 8 × 8 matrix"
    ],
-   "narration": "Now, check what happens when Pauli X acts on ket one, and how large is a matrix acting on three qubits? X on ket one gives one on top and zero below, which is ket zero. In quantum computing, a matrix that acts on a state is called a gate. Three qubits have eight entries, so their gates are eight by eight.",
+   "narration": "Work this one out yourself first. Now, check what happens when Pauli X acts on ket one, and how large is a matrix acting on three qubits? Take your time, and pause the video if you need to. Let's work through it together. X on ket one gives one on top and zero below, which is ket zero. In quantum computing, a matrix that acts on a state is called a gate. Three qubits have eight entries, so their gates are eight by eight. If you chose something else, compare your reasoning with these steps. Our next topic: Columns Tell the Story.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    4,
+    5,
+    6
    ],
    "id": "seg_02_s3",
    "section": "Matrix Times Vector",
-   "durationInSeconds": 31
+   "durationInSeconds": 31,
+   "holdAfter": 2,
+   "holdText": "Work this one out yourself first. Now, check what happens when Pauli X acts on ket one, and how large is a matrix acting on three qubits? Take your time, and pause the video if you need to.",
+   "thinkSeconds": 20,
+   "invitePause": true,
+   "refersToVisual": false
   },
   {
    "type": "matrix_plane",
@@ -281,16 +303,21 @@
     "[1, −1]/√2",
     "That is |−⟩"
    ],
-   "narration": "Look closely at the matrix: what does the Hadamard gate H do when applied to ket one? Just read its second column. That is one, minus one, over root two. So H sends ket one to ket minus.",
+   "narration": "Before we move on, let me ask you something. Look closely at the matrix: what does the Hadamard gate H do when applied to ket one? Let's check. Just read its second column. That is one, minus one, over root two. So H sends ket one to ket minus. Keep this in mind: Matrices act linearly. Next: Order Matters.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_03_s3",
    "section": "Columns Tell the Story",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "holdAfter": 1,
+   "holdText": "Before we move on, let me ask you something. Look closely at the matrix: what does the Hadamard gate H do when applied to ket one?",
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -436,16 +463,21 @@
     "Scaling in either order gives the same result",
     "No: diagonal matrices commute"
    ],
-   "narration": "Consider the sequence of operations: does it matter whether we apply Z before S, or after? Both are diagonal, so each only scales ket zero and ket one. Scaling in either order gives the same result. So no, diagonal matrices commute.",
+   "narration": "Decide for yourself first. Consider the sequence of operations: does it matter whether we apply Z before S, or after? Here is the reasoning. Both are diagonal, so each only scales ket zero and ket one. Scaling in either order gives the same result. So no, diagonal matrices commute. Next up: The Conjugate Transpose.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_04_s3",
    "section": "Order Matters",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "holdAfter": 1,
+   "holdText": "Decide for yourself first. Consider the sequence of operations: does it matter whether we apply Z before S, or after?",
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "matrix",
@@ -514,16 +546,21 @@
     "Its inverse is (S·X)† = X†·S†",
     "So apply S† first, then X"
    ],
-   "narration": "Now, how would you undo the combined sequence of applying X followed by S? The combined operation is S times X. Its dagger is X dagger times S dagger. So apply S dagger first, and then X.",
+   "narration": "Let's put that idea to work. Now, how would you undo the combined sequence of applying X followed by S? Let's see. The combined operation is S times X. Its dagger is X dagger times S dagger. So apply S dagger first, and then X. So, remember: Swap rows and columns, then conjugate. Keep this in mind as we move on to Unitary Matrices.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_05_s3",
    "section": "The Conjugate Transpose",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "holdAfter": 1,
+   "holdText": "Let's put that idea to work. Now, how would you undo the combined sequence of applying X followed by S?",
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -582,16 +619,21 @@
     "Each has length 1; their overlap is (1 − 1)/2 = 0",
     "Orthonormal columns, so H is unitary"
    ],
-   "narration": "Let's verify this together by eye: is the Hadamard matrix H truly unitary? Look at its columns, one, one and one, minus one, each over root two. Each has length one, and their overlap is one minus one, over two, which is zero. Orthonormal columns, so yes, H is unitary.",
+   "narration": "Here is a yes-or-no question. Let's verify this together by eye: is the Hadamard matrix H truly unitary? Let's work through it together. Look at its columns, one, one and one, minus one, each over root two. Each has length one, and their overlap is one minus one, over two, which is zero. Orthonormal columns, so yes, H is unitary. Our next topic: Unitaries Keep Length.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_06_s3",
    "section": "Unitary Matrices",
-   "durationInSeconds": 25
+   "durationInSeconds": 25,
+   "holdAfter": 1,
+   "holdText": "Here is a yes-or-no question. Let's verify this together by eye: is the Hadamard matrix H truly unitary?",
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": true
   },
   {
    "type": "matrix_plane",
@@ -684,16 +726,21 @@
     "That would change their overlap",
     "So no: unitaries are always reversible"
    ],
-   "narration": "Think about this fundamental principle: could a unitary operation ever erase a bit of quantum information? Erasing would send two different states to the same state. That would change their overlap, which unitaries never do. So no: unitary operations are always reversible.",
+   "narration": "Decide for yourself first. Think about this fundamental principle: could a unitary operation ever erase a bit of quantum information? Let's check. Erasing would send two different states to the same state. That would change their overlap, which unitaries never do. So no: unitary operations are always reversible. Keep this in mind: Lengths and overlaps are preserved. Next: Hermitian Matrices.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_07_s3",
    "section": "Unitaries Keep Length",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "holdAfter": 1,
+   "holdText": "Decide for yourself first. Think about this fundamental principle: could a unitary operation ever erase a bit of quantum information?",
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": true
   },
   {
    "type": "matrix",
@@ -763,16 +810,21 @@
     "S† = [[1, 0], [0, −i]]",
     "S† ≠ S: unitary, but not Hermitian"
    ],
-   "narration": "Now, let's test another matrix: is the phase gate S Hermitian? S has one and i on its diagonal. Its dagger has one and minus i. They differ, so S is unitary, but not Hermitian.",
+   "narration": "Yes or no: decide before the reveal. Now, let's test another matrix: is the phase gate S Hermitian? Here is the reasoning. S has one and i on its diagonal. Its dagger has one and minus i. They differ, so S is unitary, but not Hermitian. The key point: Hermitian matrices represent measurable quantities: observables. Next up: The Pauli Matrices Do Both.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_08_s3",
    "section": "Hermitian Matrices",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "holdAfter": 1,
+   "holdText": "Yes or no: decide before the reveal. Now, let's test another matrix: is the phase gate S Hermitian?",
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "matrix",
@@ -840,16 +892,21 @@
     "a, b, c, d are real numbers",
     "So I, X, Y, Z describe every one-qubit observable"
    ],
-   "narration": "Why are these specific four matrices so foundational across all of quantum computing? Every two by two Hermitian matrix is a times I, plus b X, plus c Y, plus d Z. Here a, b, c and d are real numbers. So the identity and the three Paulis describe every one-qubit observable.",
+   "narration": "Explain this to yourself first. Why are these specific four matrices so foundational across all of quantum computing? Pause the video if you need more time. Let's see. Every two by two Hermitian matrix is a times I, plus b X, plus c Y, plus d Z. Here a, b, c and d are real numbers. So the identity and the three Paulis describe every one-qubit observable. So, remember: X, Y, Z are unitary and Hermitian. Time to review what we covered.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    4,
+    5,
+    6
    ],
    "id": "seg_09_s3",
    "section": "The Pauli Matrices Do Both",
-   "durationInSeconds": 26
+   "durationInSeconds": 26,
+   "holdAfter": 2,
+   "holdText": "Explain this to yourself first. Why are these specific four matrices so foundational across all of quantum computing? Pause the video if you need more time.",
+   "thinkSeconds": 12,
+   "invitePause": true,
+   "refersToVisual": true
   },
   {
    "type": "equation_build",
@@ -897,10 +954,16 @@
     "Product: X·Z",
     "Z|0⟩ = |0⟩, then X|0⟩ = |1⟩"
    ],
-   "narration": "Quick check: we apply Z and then X to ket zero. Which product is it, and what is the result? The product is X times Z. Z leaves ket zero unchanged, and then X turns it into ket one.",
+   "narration": "Let's finish with a challenge that uses today's ideas. Quick check: we apply Z and then X to ket zero. Which product is it, and what is the result? Let's work through it together. The product is X times Z. Z leaves ket zero unchanged, and then X turns it into ket one. If you chose a different answer, let's trace that step together.",
    "id": "seg_10_s2",
    "section": "Recap",
-   "durationInSeconds": 20
+   "durationInSeconds": 20,
+   "holdAfter": 2,
+   "holdText": "Let's finish with a challenge that uses today's ideas. Quick check: we apply Z and then X to ket zero. Which product is it, and what is the result?",
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false,
+   "subheading": "Z then X on |0⟩:  product?  result?"
   },
   {
    "type": "outro",

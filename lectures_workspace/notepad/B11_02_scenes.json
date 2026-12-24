@@ -15,6 +15,20 @@
    "durationInSeconds": 15
   },
   {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "m0 = 1, m1 = 1:  Bob applies ?",
+   "steps": [
+    "m1 = 1 → X",
+    "m0 = 1 → then Z"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "narration": "First, a quick question from our previous class. Quick check: Alice measures one and one. What does Bob apply? Let's check. Since m one is one, he applies X. And since m zero is one, he then applies Z."
+  },
+  {
    "type": "comparison",
    "beat": "intuition",
    "sources": [
@@ -126,16 +140,19 @@
     "No classical communication has happened",
     "So no: the message is still only with Alice"
    ],
-   "narration": "Pause: once the pair is shared, has any information about the message moved? The pair was shared before the message existed. No classical communication has happened. So no, the message is still only with Alice.",
+   "narration": "Let's check that this idea is clear. Once the pair is shared, has any information about the message moved? Here is the reasoning. The pair was shared before the message existed. No classical communication has happened. So no, the message is still only with Alice. Next up: Encoding Two Bits.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_02_s3",
    "section": "Shared Entanglement First",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -217,16 +234,19 @@
     "A gate on one half changes that joint state",
     "Four gates reach four orthogonal Bell states"
    ],
-   "narration": "Pause: how can a gate on Alice's qubit alone change the state of the pair? The pair is described only as a whole. A gate on one half changes that joint state. So four local gates reach four orthogonal Bell states.",
+   "narration": "One quick question before we continue. How can a gate on Alice's qubit alone change the state of the pair? Let's see. The pair is described only as a whole. A gate on one half changes that joint state. So four local gates reach four orthogonal Bell states. So, remember: 00: I, 01: X, 10: Z, 11: ZX, each giving a different Bell state. Keep this in mind as we move on to Bob's Bell Measurement.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_03_s3",
    "section": "Encoding Two Bits",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "circuit",
@@ -307,16 +327,19 @@
     "The reverse of Bell-state creation",
     "Also Alice's step in teleportation"
    ],
-   "narration": "Pause: where have we seen Bob's circuit before? It is the Bell measurement. The reverse of Bell-state creation. And it is exactly the measurement Alice makes in teleportation.",
+   "narration": "Before we move on, let me ask you something. Where have we seen Bob's circuit before? Let's work through it together. It is the Bell measurement. The reverse of Bell-state creation. And it is exactly the measurement Alice makes in teleportation. The takeaway: Each Bell state maps to its bit pair. Our next topic: Running It in Qiskit.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_04_s3",
    "section": "Bob's Bell Measurement",
-   "durationInSeconds": 14
+   "durationInSeconds": 14,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "code_snippet",
@@ -380,16 +403,19 @@
     "Qiskit prints qubit 0 on the right",
     "Printed string: '10'"
    ],
-   "narration": "Pause: Alice sends zero one, meaning A reads zero and B reads one. What does Qiskit print? A is qubit zero and B is qubit one. Qiskit prints qubit zero on the right. So the printed string is one zero, so read carefully.",
+   "narration": "Read the code carefully. Alice sends zero one, meaning A reads zero and B reads one. What does Qiskit print? Let's check. A is qubit zero and B is qubit one. Qiskit prints qubit zero on the right. So the printed string is one zero, so read carefully. If you got that, nicely done. Keep this in mind: Encode, send, decode, measure. Next: Why Entanglement Is Essential.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_05_s3",
    "section": "Running It in Qiskit",
-   "durationInSeconds": 22
+   "durationInSeconds": 22,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -451,16 +477,19 @@
     "Pairs must be distributed beforehand",
     "Entanglement is a resource that is spent"
    ],
-   "narration": "Pause: someone claims superdense coding doubles any channel for free. What is wrong? Each message consumes one Bell pair. Those pairs must be distributed beforehand. Entanglement is a resource, and it is spent.",
+   "narration": "Let's put that idea to work. someone claims superdense coding doubles any channel for free. What is wrong? Here is the reasoning. Each message consumes one Bell pair. Those pairs must be distributed beforehand. Entanglement is a resource, and it is spent. The key point: One qubit alone carries at most one bit. Next up: Entanglement Swapping.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_06_s3",
    "section": "Why Entanglement Is Essential",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -522,16 +551,19 @@
     "Quantum signals cannot be amplified",
     "Swapping builds long links from short ones"
    ],
-   "narration": "Pause: why not simply send a photon all the way from A to C? Photons are lost in long fibres. And quantum signals cannot be amplified like classical ones. Swapping builds a long link from short ones instead.",
+   "narration": "Say it in your own words before the reveal. Why not simply send a photon all the way from A to C? Let's see. Photons are lost in long fibres. And quantum signals cannot be amplified like classical ones. Swapping builds a long link from short ones instead. So, remember: Two pairs A–B1 and B2–C; Bell measure B1, B2; A and C end entangled. Keep this in mind as we move on to The Starting Resources.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_07_s3",
    "section": "Entanglement Swapping",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "circuit",
@@ -610,16 +642,19 @@
     "Its qubits must wait without decohering",
     "That is why quantum memories are needed"
    ],
-   "narration": "Pause: what if one short link succeeds long before the other? Its qubits must wait without decohering. That requires storing entanglement. That is why quantum memories are needed.",
+   "narration": "Before I show you, make a prediction. What if one short link succeeds long before the other? Let's work through it together. Its qubits must wait without decohering. That requires storing entanglement. That is why quantum memories are needed. If you reached this answer, well done. The takeaway: Two independent sources; one qubit of each to the middle. Our next topic: The Middle Station.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_08_s3",
    "section": "The Starting Resources",
-   "durationInSeconds": 14
+   "durationInSeconds": 14,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "circuit",
@@ -697,16 +732,19 @@
     "A and C stay far apart",
     "Yet they end up entangled"
    ],
-   "narration": "Pause: did the middle station touch A or C? No, only B one and B two. A and C stay far apart. Yet they end up entangled.",
+   "narration": "Here is a yes-or-no question. Did the middle station touch A or C? Let's check. No, only B one and B two. A and C stay far apart. Yet they end up entangled. Keep this in mind: The same circuit as teleportation's Bell measurement. Next: A and C Entangled.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_09_s3",
    "section": "The Middle Station",
-   "durationInSeconds": 14
+   "durationInSeconds": 14,
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -768,16 +806,19 @@
     "But in an unknown one of four Bell states",
     "Protocols needing Φ⁺ would fail"
    ],
-   "narration": "Pause: what if C ignores the bits? A and C are still entangled. But they hold an unknown one of the four Bell states. So any protocol expecting phi plus would fail.",
+   "narration": "Let's see if you can predict the result. What if C ignores the bits? Here is the reasoning. A and C are still entangled. But they hold an unknown one of the four Bell states. So any protocol expecting phi plus would fail. If you got that, nicely done. The key point: A and C in one of four Bell states; a Pauli fix makes Φ⁺. Next up: Chaining for Long Distances.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_10_s3",
    "section": "A and C Entangled",
-   "durationInSeconds": 16
+   "durationInSeconds": 16,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -841,16 +882,19 @@
     "One swap at each internal node",
     "3 swaps join the end-to-end pair"
    ],
-   "narration": "Pause: a long link is split into four segments. How many swaps are needed? Four segments meet at three internal nodes. Each node performs one swap. So three swaps produce the end-to-end pair.",
+   "narration": "Let's do a short calculation. a long link is split into four segments. How many swaps are needed? Let's see. Four segments meet at three internal nodes. Each node performs one swap. So three swaps produce the end-to-end pair. If you chose something else, compare your reasoning with these steps. So, remember: Needs quantum memories and purification. Time to review what we covered.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_11_s3",
    "section": "Chaining for Long Distances",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -896,10 +940,14 @@
     "Gate: Z",
     "(|00⟩ − |11⟩)/√2 = |Φ⁻⟩"
    ],
-   "narration": "Quick check: Alice wants to send one zero. Which gate does she apply, and which Bell state results? She applies Z. That gives phi minus, zero zero minus one one, over root two.",
+   "narration": "One last challenge before we finish. Quick check: Alice wants to send one zero. Which gate does she apply, and which Bell state results? Let's work through it together. She applies Z. That gives phi minus, zero zero minus one one, over root two. If that matches your answer, great.",
    "id": "seg_12_s2",
    "section": "Recap",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false,
+   "subheading": "Message 10:  Alice applies ?  Bell state ?"
   },
   {
    "type": "outro",

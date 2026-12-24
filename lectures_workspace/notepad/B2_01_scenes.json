@@ -15,6 +15,23 @@
    "durationInSeconds": 15
   },
   {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "beat": "check",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "[0.6, 0.8] ⊗ [1, 0] = ?",
+   "steps": [
+    "0.6 × [1, 0] = 0.6, 0",
+    "0.8 × [1, 0] = 0.8, 0 → [0.6, 0, 0.8, 0]"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "holdAfter": 1,
+   "holdText": "Let us warm up with one question from last class. Quick check: what is zero point six, zero point eight, tensor one, zero?",
+   "narration": "Let us warm up with one question from last class. Quick check: what is zero point six, zero point eight, tensor one, zero? Here is the reasoning. Zero point six times the second vector gives zero point six, zero. Zero point eight times it gives zero point eight, zero. So the answer is zero point six, zero, zero point eight, zero. Good. Now let's see what today's class adds."
+  },
+  {
    "type": "comparison",
    "beat": "intuition",
    "sources": [
@@ -131,15 +148,20 @@
     "P(even) = P(2) + P(4) + P(6)",
     "1/6 + 1/6 + 1/6 = 3/6 = 1/2"
    ],
-   "narration": "Now, let's calculate a foundational check: what is the probability of rolling an even number on a fair die? An event's probability is the sum of its outcomes' probabilities. That gives one sixth, three times, which equals one half. Next, we see how to combine different events.",
+   "narration": "Grab a pen for this one. Now, let's calculate a foundational check: what is the probability of rolling an even number on a fair die? Take your time, and pause the video if you need to. Here is the reasoning. An event's probability is the sum of its outcomes' probabilities. That gives one sixth, three times, which equals one half. Next, we see how to combine different events. If you chose something else, compare your reasoning with these steps. The key point: Probability: 0 impossible, 1 certain. Next up: Combining Events.",
    "stageCues": [
     0,
-    1,
-    2
+    4,
+    5
    ],
    "id": "seg_02_s3",
    "section": "Sample Spaces and Events",
-   "durationInSeconds": 24
+   "durationInSeconds": 24,
+   "holdAfter": 2,
+   "holdText": "Grab a pen for this one. Now, let's calculate a foundational check: what is the probability of rolling an even number on a fair die? Take your time, and pause the video if you need to.",
+   "thinkSeconds": 20,
+   "invitePause": true,
+   "refersToVisual": false
   },
   {
    "type": "bar_chart",
@@ -209,16 +231,21 @@
     "P(at least one 1) = 1 − 0.25",
     "= 0.75"
    ],
-   "narration": "Notice the key question: for the product state ket plus ket plus, what is the chance of observing at least one one? At least one one is the complement of zero-zero. The outcome zero-zero has probability one quarter. So the answer is one minus a quarter, which is three quarters. Next, notice the universal rule that keeps our odds physically meaningful.",
+   "narration": "Let's do a short calculation. Notice the key question: for the product state ket plus ket plus, what is the chance of observing at least one one? Let's see. At least one one is the complement of zero-zero. The outcome zero-zero has probability one quarter. So the answer is one minus a quarter, which is three quarters. Next, notice the universal rule that keeps our odds physically meaningful. If that matches your answer, great. Keep this in mind as we move on to Probabilities Sum to 1.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_03_s3",
    "section": "Combining Events",
-   "durationInSeconds": 30
+   "durationInSeconds": 30,
+   "holdAfter": 1,
+   "holdText": "Let's do a short calculation. Notice the key question: for the product state ket plus ket plus, what is the chance of observing at least one one?",
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -273,15 +300,20 @@
     "Total sum = 0.92, which is not 1",
     "Invalid state: normalisation failed"
    ],
-   "narration": "Suppose an experimental run yields amplitudes of zero point six, zero point six, zero point four, and zero point two. Is this a valid state? Squaring them gives zero point three six twice, zero point one six, and zero point zero four. Their sum is zero point nine two, not one, so normalisation failed. Next, we test whether separate measurements influence each other.",
+   "narration": "Decide for yourself first. Suppose an experimental run yields amplitudes of zero point six, zero point six, zero point four, and zero point two. Is this a valid state? Let's work through it together. Squaring them gives zero point three six twice, zero point one six, and zero point zero four. Their sum is zero point nine two, not one, so normalisation failed. Next, we test whether separate measurements influence each other. The takeaway: All outcomes add to 1. Our next topic: Independence.",
    "stageCues": [
     0,
     1,
-    2
+    4
    ],
    "id": "seg_04_s3",
    "section": "Probabilities Sum to 1",
-   "durationInSeconds": 31
+   "durationInSeconds": 31,
+   "holdAfter": 2,
+   "holdText": "Decide for yourself first. Suppose an experimental run yields amplitudes of zero point six, zero point six, zero point four, and zero point two. Is this a valid state?",
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": true
   },
   {
    "type": "comparison",
@@ -345,15 +377,20 @@
     "Classical control crosstalk can correlate qubits",
     "Must test statistical significance rigorously"
    ],
-   "narration": "Notice this subtle question: do correlated hardware readings by themselves prove a quantum link? Not necessarily. Classical crosstalk between qubits can also correlate them. When qubits are correlated, how do we update odds once one is known? Next, we meet conditional probability.",
+   "narration": "Here is a question for you. Notice this subtle question: do correlated hardware readings by themselves prove a quantum link? Not necessarily. Classical crosstalk between qubits can also correlate them. When qubits are correlated, how do we update odds once one is known? Let's check. Next, we meet conditional probability. Keep this in mind: Product states pass; linked pairs fail. Next: Conditional Probability.",
    "stageCues": [
     0,
-    1,
-    2
+    6,
+    7
    ],
    "id": "seg_05_s3",
    "section": "Independence",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "holdAfter": 4,
+   "holdText": "Here is a question for you. Notice this subtle question: do correlated hardware readings by themselves prove a quantum link? Not necessarily. Classical crosstalk between qubits can also correlate them. When qubits are correlated, how do we update odds once one is known?",
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -407,15 +444,20 @@
     "Prior probability: P(first reads 0) = 0.5",
     "Conditional: 0.25 / 0.5 = 0.5 (unchanged)"
    ],
-   "narration": "Now, compare that with a separable product state: what is the conditional probability for ket plus ket plus? The outcome zero-zero has probability one quarter, while the first qubit reads zero half the time. Dividing one quarter by one half leaves one half, showing the first measurement taught us nothing. Next, we attach real numbers to outcomes using random variables.",
+   "narration": "Let's put that idea to work. Now, compare that with a separable product state: what is the conditional probability for ket plus ket plus? Here is the reasoning. The outcome zero-zero has probability one quarter, while the first qubit reads zero half the time. Dividing one quarter by one half leaves one half, showing the first measurement taught us nothing. Next, we attach real numbers to outcomes using random variables. The key point: Readout errors are conditional probabilities. Next up: Random Variables.",
    "stageCues": [
     0,
-    1,
-    2
+    3,
+    4
    ],
    "id": "seg_06_s3",
    "section": "Conditional Probability",
-   "durationInSeconds": 30
+   "durationInSeconds": 30,
+   "holdAfter": 1,
+   "holdText": "Let's put that idea to work. Now, compare that with a separable product state: what is the conditional probability for ket plus ket plus?",
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -481,15 +523,20 @@
     "(−1) × (−1) = +1",
     "Two 1s: even parity confirmed"
    ],
-   "narration": "Notice the assigned parity value: what value does the bitstring one-one receive? Each one contributes minus one. Minus one times minus one is plus one, confirming even parity. Next, we find the long-run average using the expectation value.",
+   "narration": "Time to test the idea. Notice the assigned parity value: what value does the bitstring one-one receive? Let's see. Each one contributes minus one. Minus one times minus one is plus one, confirming even parity. Next, we find the long-run average using the expectation value. Keep this in mind as we move on to Expectation Value.",
    "stageCues": [
     0,
-    1,
-    2
+    3,
+    4
    ],
    "id": "seg_07_s3",
    "section": "Random Variables",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "holdAfter": 1,
+   "holdText": "Time to test the idea. Notice the assigned parity value: what value does the bitstring one-one receive?",
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "measurement",
@@ -552,15 +599,20 @@
     "Sum: (1 + 2 + 3 + 4 + 5 + 6) / 6 = 21/6",
     "Expected value = 3.5 (never observed on a single roll)"
    ],
-   "narration": "Here is a concrete check: what is the true expectation value of rolling a fair six-sided die? Sum one through six to get twenty-one, and divide by six. The answer is three point five, a value no single roll can show. Next, we measure spread with variance.",
+   "narration": "Work this one out yourself first. Here is a concrete check: what is the true expectation value of rolling a fair six-sided die? Take your time, and pause the video if you need to. Let's work through it together. Sum one through six to get twenty-one, and divide by six. The answer is three point five, a value no single roll can show. Next, we measure spread with variance. If you chose something else, compare your reasoning with these steps. Our next topic: Variance and Spread.",
    "stageCues": [
     0,
-    1,
-    2
+    4,
+    5
    ],
    "id": "seg_08_s3",
    "section": "Expectation Value",
-   "durationInSeconds": 24
+   "durationInSeconds": 24,
+   "holdAfter": 2,
+   "holdText": "Work this one out yourself first. Here is a concrete check: what is the true expectation value of rolling a fair six-sided die? Take your time, and pause the video if you need to.",
+   "thinkSeconds": 20,
+   "invitePause": true,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -614,15 +666,20 @@
     "Four times N: √(4N) = 2√N",
     "Uncertainty is cut exactly in half"
    ],
-   "narration": "Predict how precision improves: what happens to our statistical uncertainty when we collect four times as many runs? Uncertainty scales as one over the square root of N. The square root of four is two, so quadrupling runs cuts error in half. Next, we see how expectation values add.",
+   "narration": "Here is a prediction for you to make. Predict how precision improves: what happens to our statistical uncertainty when we collect four times as many runs? Let's check. Uncertainty scales as one over the square root of N. The square root of four is two, so quadrupling runs cuts error in half. Next, we see how expectation values add. If that matches your answer, great. Next: Averages of Sums.",
    "stageCues": [
     0,
-    1,
-    2
+    3,
+    4
    ],
    "id": "seg_09_s3",
    "section": "Variance and Spread",
-   "durationInSeconds": 25
+   "durationInSeconds": 25,
+   "holdAfter": 1,
+   "holdText": "Here is a prediction for you to make. Predict how precision improves: what happens to our statistical uncertainty when we collect four times as many runs?",
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -686,15 +743,20 @@
     "Measure each term in its own dedicated batch of runs",
     "Linearity safely recombines the sampled averages"
    ],
-   "narration": "Can observables Z and X ever be measured simultaneously in the exact same physical run? No, because Pauli Z and X do not commute, requiring different detector settings. Each term gets its own batch of runs, and linearity safely combines their averages.",
+   "narration": "Decide for yourself first. Can observables Z and X ever be measured simultaneously in the exact same physical run? Here is the reasoning. No, because Pauli Z and X do not commute, requiring different detector settings. Each term gets its own batch of runs, and linearity safely combines their averages. The key point: Different terms may need different measurements. Let's bring everything from this class together.",
    "stageCues": [
     0,
-    1,
-    2
+    3,
+    4
    ],
    "id": "seg_10_s3",
    "section": "Averages of Sums",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "holdAfter": 1,
+   "holdText": "Decide for yourself first. Can observables Z and X ever be measured simultaneously in the exact same physical run?",
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -742,10 +804,16 @@
     "⟨Z⟩ = (+1)(0.3) + (−1)(0.7) = −0.4",
     "Var = 1 − (−0.4)² = 1 − 0.16 = 0.84"
    ],
-   "narration": "Quick check: a qubit yields zero thirty percent of the time. What are its expectation value and variance? The probability of one is zero point seven, giving an expectation of minus zero point four. The variance is one minus minus zero point four squared, which gives zero point eight four.",
+   "narration": "Here is your end-of-class challenge. Quick check: a qubit yields zero thirty percent of the time. What are its expectation value and variance? Take your time, and pause the video if you need to. Let's see. The probability of one is zero point seven, giving an expectation of minus zero point four. The variance is one minus minus zero point four squared, which gives zero point eight four. If you reached this answer, well done.",
    "id": "seg_11_s2",
    "section": "Recap",
-   "durationInSeconds": 25
+   "durationInSeconds": 25,
+   "holdAfter": 3,
+   "holdText": "Here is your end-of-class challenge. Quick check: a qubit yields zero thirty percent of the time. What are its expectation value and variance? Take your time, and pause the video if you need to.",
+   "thinkSeconds": 25,
+   "invitePause": true,
+   "refersToVisual": false,
+   "subheading": "P(0) = 0.3:  ⟨Z⟩ = ?   Var = ?"
   },
   {
    "type": "outro",

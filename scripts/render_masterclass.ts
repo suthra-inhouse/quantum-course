@@ -115,7 +115,10 @@ export function autoMasterSpecs(scenes: any[], moduleId = ''): MasterSceneSpec[]
     const hasGeo = Boolean((s.arrows && s.arrows.length > 0) || (s.vmarks && s.vmarks.length > 0));
     if (t === 'title' || i === 0) return { mode: 'A', layout: 'stage', stage: { kind: 'title' } };
     if (t === 'outro' || i === scenes.length - 1) return { mode: 'G', layout: 'stage', stage: { kind: 'outro' } };
-    if (t.includes('pause') || t.includes('check') || t.includes('question')) {
+    if (t === 'module_revision') {
+      return { mode: 'F', check: { after: { layout: 'stage', stage: { kind: 'moduleRevision' } } } };
+    }
+    if (t.includes('pause') || t.includes('check') || t.includes('question') || String(s.beat ?? '').toLowerCase() === 'check' || /^quick check/i.test(String(s.heading ?? ''))) {
       return { mode: 'F', check: { after: { layout: 'stage', stage: inferPracticalStage(s, moduleId) } } };
     }
     if (moduleId === 'B2' && (label.includes('conditional') || label.includes('sample space'))) {
@@ -213,17 +216,17 @@ const nonEmpty = (v: unknown) => Array.isArray(v) ? v.length > 0 : typeof v === 
 export function stageHasSceneData(stage: MasterSceneSpec['stage'] | undefined, s: any): boolean {
   if (!stage) return true;
   switch (stage.kind) {
-    case 'title': case 'outro': return true;
+    case 'title': case 'outro': case 'moduleRevision': return true;
     // a step list alone reads better handwritten on the notebook page (as in the approved B5_02); cards need points or columns
-    case 'cards': return ['leftPoints', 'rightPoints', 'points'].some((k) => nonEmpty(s[k]));
-    case 'geometry': return nonEmpty(s.arrows) || nonEmpty(s.vmarks);
-    case 'probability': return nonEmpty(s.bars);
-    case 'bars': return nonEmpty(s.bars) || nonEmpty(s.outcomes);
-    case 'circuit': return nonEmpty(s.gates); // only circuits from the lesson's own gate list (no hard-coded circuits)
+    case 'cards': return ['leftPoints', 'rightPoints', 'points'].some((k) => nonEmpty(s[k])) || nonEmpty((stage as any).glyphs) || nonEmpty((stage as any).captions);
+    case 'geometry': return nonEmpty(s.arrows) || nonEmpty(s.vmarks) || nonEmpty((stage as any).arrows) || nonEmpty((stage as any).vmarks);
+    case 'probability': return nonEmpty(s.bars) || nonEmpty((stage as any).bars);
+    case 'bars': return nonEmpty(s.bars) || nonEmpty(s.outcomes) || nonEmpty((stage as any).bars);
+    case 'circuit': return nonEmpty(s.gates) || nonEmpty((stage as any).gates); // only circuits from the lesson's own gate list (no hard-coded circuits)
     // 2026-12-14 (judge findings QJ-01…06): a drawing needs the scene's own data. A Bloch sphere needs the scene's
     // state angles (no state guessed from heading words); the fixed "leakage" energy diagram and the qubit-doubling
     // diagram appear only on scenes that are about those topics.
-    case 'bloch': return s.thetaDeg != null || s.fromThetaDeg != null;
+    case 'bloch': return s.thetaDeg != null || s.fromThetaDeg != null || (stage as any).thetaDeg != null;
     case 'levels': {
       if (nonEmpty((stage as any).states) || nonEmpty(s.states)) return true;
       const lbl = `${s.heading ?? ''} ${s.subheading ?? ''}`.toLowerCase();
@@ -233,7 +236,7 @@ export function stageHasSceneData(stage: MasterSceneSpec['stage'] | undefined, s
       const lbl = `${s.heading ?? ''} ${s.subheading ?? ''}`.toLowerCase();
       return /doubl|dimension|entries needed|basis states|description size|2\^n|2ⁿ|how many amplitudes|hadamards/.test(lbl);
     }
-    case 'matrixDisplay': return nonEmpty(s.rows);
+    case 'matrixDisplay': return nonEmpty(s.rows) || nonEmpty((stage as any).rows);
     case 'mathFormula': return ['formula', 'points', 'steps', 'explanation', 'answer'].some((k) => nonEmpty(s[k]));
     case 'codeCard': return nonEmpty(s.code);
     case 'measurement': return nonEmpty(s.outcomes);
@@ -350,7 +353,7 @@ async function main() {
   if (!fs.existsSync(epFile)) throw new Error(`Neither storyboard nor episode file found for ${classId}`);
   const ep = JSON.parse(fs.readFileSync(epFile, 'utf8'));
 
-  const rawSpecs =
+  const baseSpecs =
     classId === 'B1_01' ? B1_01_SPECS
     : classId === 'B1_02' ? B1_02_SPECS
     : classId === 'B1_03' ? B1_03_SPECS
@@ -363,6 +366,35 @@ async function main() {
     : classId === 'B9_03' ? B9_03_SPECS
     : autoMasterSpecs(ep.scenes, classId.split('_')[0]);
   const handPlan = /^(B1_0[1-4]|B2_01|B3_03|B7_02|B8_03|B9_01|B9_03)$/.test(classId);
+  // If warmup_recall or module_revision was inserted into a hand-planned class, align rawSpecs by inserting matching check specs
+  const rawSpecs = handPlan && baseSpecs.length !== ep.scenes.length
+    ? (() => {
+        const aligned: MasterSceneSpec[] = [];
+        let bi = 0;
+        for (const sc of ep.scenes) {
+          if (sc.id === 'warmup_recall') {
+            aligned.push({ mode: 'F', check: { after: { layout: 'stage', stage: { kind: 'mathFormula' } } } });
+          } else if (sc.id === 'module_revision') {
+            aligned.push({ mode: 'F', check: { after: { layout: 'stage', stage: { kind: 'moduleRevision' } } } });
+          } else {
+            aligned.push(baseSpecs[bi++] ?? { mode: 'A', layout: 'stage', stage: { kind: 'cards' } });
+          }
+        }
+        return aligned;
+      })()
+    : baseSpecs;
+  // A3/A4: every check scene gets the question card during its hold. A hand-planned spec without `check` (recap
+  // Quick checks) keeps its layout as the answer layout, so nothing of the answer shows before the hold ends.
+  const isCheckSc = (sc: any) => {
+    const t = String(sc?.type ?? '').toLowerCase();
+    return t.includes('pause') || t.includes('check') || t.includes('question') || t === 'module_revision' ||
+      String(sc?.beat ?? '').toLowerCase() === 'check' || /^quick check/i.test(String(sc?.heading ?? ''));
+  };
+  rawSpecs.forEach((sp, i) => {
+    const sc = ep.scenes[i];
+    if (!sp || sp.check || i === 0 || i === ep.scenes.length - 1 || !isCheckSc(sc)) return;
+    rawSpecs[i] = { mode: 'F', check: { after: { layout: (sp.layout ?? 'stage') as any, stage: sp.stage ?? { kind: 'mathFormula' } } } } as MasterSceneSpec;
+  });
   const guarded = applyDataGuard(enforcePracticalVisualPolicy(rawSpecs, ep.scenes, classId.split('_')[0]), handPlan ? rawSpecs : null, ep.scenes, (m) => console.warn(m));
   const specs =
     process.env.NOTEPAD_EVERY_SCENE === '1'
@@ -396,7 +428,14 @@ async function main() {
   const durationInSeconds = cues[cues.length - 1].end + 2;
   // Full-screen title/outro presenter uses the older face A; keep it off so face E1 stays in the circle throughout.
   const fullStagePresenter = process.env.PRESENTER_FULL_STAGE === '1';
-  const inputProps = { scenes: ep.scenes, cues, specs, notes, voiceLevels: voiceLevels(audio, fps), photo, durationInSeconds, fullStagePresenter };
+  // D5 (2026-12-23): the prominent presenter (320 px circle, stage at the right) on the first and last scenes and on
+  // Recap scenes whose layouts are all stage layouts (a notebook page needs the full board, so it keeps the inset).
+  const allStage = (sp: any) => (sp?.check ? sp.check.after?.layout ?? 'stage' : sp?.layout ?? 'notebook') === 'stage';
+  const prominentScenes: boolean[] = ep.scenes.map((sc: any, i: number) =>
+    i === 0 || i === ep.scenes.length - 1 || (/recap/i.test(String(sc.section ?? '')) && allStage(specs[i])));
+  // User request 2026-12-24: the prominent presenter while she asks each check question and during its thinking pause
+  const prominentChecks = process.env.PROMINENT_CHECKS !== '0';
+  const inputProps = { scenes: ep.scenes, cues, specs, notes, voiceLevels: voiceLevels(audio, fps), photo, durationInSeconds, fullStagePresenter, prominentScenes, prominentChecks };
   const serveUrl = await bundle({ entryPoint: path.resolve('src/remotion/index.ts') });
   const composition = await selectComposition({ serveUrl, id: 'MasterClass', inputProps });
   const total = composition.durationInFrames;
@@ -452,12 +491,40 @@ async function main() {
       if (pct !== last) console.log(`render ${pct}%`), (last = pct);
     },
   });
-  const presenterVid = path.resolve('output/lipsync_work/E1', `${classId}_presenter.mp4`);
+  const presenterVid = path.resolve(process.env.PRESENTER_DIR || 'output/lipsync_work/E1', `${classId}_presenter.mp4`);
+  if (!fs.existsSync(presenterVid) && process.env.SKIP_PRESENTER_OVERLAY !== '1') {
+    throw new Error(`no E1 lip-sync track ${presenterVid}: run the E1 lip-sync for ${classId} first (D3), or set SKIP_PRESENTER_OVERLAY=1 for a preview only`);
+  }
   if (fs.existsSync(presenterVid) && process.env.SKIP_PRESENTER_OVERLAY !== '1') {
-    // Match the new bottom-left 136x136 presenter inset during detailed teaching scenes (scenes 1..N-2)
-    const tLecStart = (cues.find((c) => c.scene >= 1)?.start ?? 8).toFixed(3);
-    const tOutroStart = (cues.find((c) => c.scene >= ep.scenes.length - 1)?.start ?? (durationInSeconds - 20)).toFixed(3);
-    const filter = `[1:v]scale=136:136,format=yuva420p,geq=lum='p(X,Y)':a='if(lte((X-68)*(X-68)+(Y-68)*(Y-68),66*66),255,0)'[pres];[0:v][pres]overlay=28:916:enable='between(t,${tLecStart},${tOutroStart})'[vout]`;
+    // D3 (2026-12-23): face E1 on every frame. The lip-synced E1 track fills the 136 px inset during scenes 1..N-2
+    // and the 320 px circle (x 128, y 260) on the prominent scenes (D5), once the circle has settled (TRANS = 7 frames).
+    const presDur = Number((spawnSync(ffmpegInstaller.path, ['-i', presenterVid], { encoding: 'utf8' }).stderr.match(/Duration: (\d+):(\d+):([\d.]+)/) ?? []).slice(1).reduce((a, x) => a * 60 + Number(x), 0));
+    if (Math.abs(presDur - durationInSeconds) > 4) throw new Error(`presenter track ${presenterVid} is ${presDur.toFixed(1)} s but the audio is ${durationInSeconds.toFixed(1)} s: regenerate the E1 lip-sync for this class first`);
+    const settle = 0.3;
+    // scene windows as MasterClass computes them (start = first cue − 8 frames), merged into runs of the same presenter size
+    const startOf = (i: number) => (i === 0 ? 0 : (cues.find((c) => c.scene >= i)?.start ?? durationInSeconds) - 8 / 30);
+    const runs: Array<{ big: boolean; a: number; b: number }> = [];
+    const pieces: Array<{ big: boolean; a: number; b: number }> = [];
+    prominentScenes.forEach((big, i) => {
+      const a = startOf(i), b = i + 1 < ep.scenes.length ? startOf(i + 1) : durationInSeconds + 1;
+      // a check scene's question segment ends where MasterClass ends it: question cue end + its pause − 6 frames
+      const q = cues.find((c: any) => c.scene === i && (c.pause ?? 0) > 2) as any;
+      const h = q ? q.end + q.pause - 6 / 30 : undefined;
+      if (!big && prominentChecks && specs[i]?.check && h !== undefined && h > a && h < b) pieces.push({ big: true, a, b: h }, { big: false, a: h, b });
+      else pieces.push({ big, a, b });
+    });
+    for (const pc of pieces) {
+      const last = runs[runs.length - 1];
+      if (last && last.big === pc.big) last.b = pc.b;
+      else runs.push({ ...pc });
+    }
+    console.log(`presenter: ${runs.filter((r) => r.big).length} prominent runs, ${runs.filter((r) => !r.big).length} inset runs`);
+    // the circle moves during the first frames of a run: show the overlay only once it has settled
+    const when = (big: boolean) => runs.filter((r) => r.big === big).map((r) => `between(t,${(r.a === 0 ? 0 : r.a + settle).toFixed(3)},${r.b.toFixed(3)})`).join('+') || '0';
+    const circle = (d: number) => `scale=${d}:${d},format=yuva420p,geq=lum='p(X,Y)':cb='p(X,Y)':cr='p(X,Y)':a='if(lte((X-${d / 2})*(X-${d / 2})+(Y-${d / 2})*(Y-${d / 2}),${d / 2 - 2}*${d / 2 - 2}),255,0)'`;
+    const filter = `[1:v]split=2[pa][pb];[pa]${circle(136)}[ins];[pb]${circle(312)}[big];` +
+      `[0:v][ins]overlay=28:916:enable='${when(false)}'[v1];` +
+      `[v1][big]overlay=132:264:enable='${when(true)}'[vout]`;
     ff(['-i', silent, '-i', presenterVid, '-i', audio, '-filter_complex', filter, '-map', '[vout]', '-map', '2:a', '-c:v', 'libx264', '-crf', '18', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11', '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out]);
   } else {
     ff(['-i', silent, '-i', audio, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11', '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out]);
@@ -472,4 +539,4 @@ async function main() {
   fs.writeFileSync(out.replace(/\.mp4$/, '.srt'), cues.map((c, i) => `${i + 1}\n${srtTime(c.start)} --> ${srtTime(c.end)}\n${c.text}\n`).join('\n'));
   console.log('Saved:', out);
 }
-main().catch((e) => { console.error(e); process.exit(1); });
+main().then(() => process.exit(0)).catch((e) => { console.error(e); process.exit(1); });

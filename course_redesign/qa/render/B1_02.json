@@ -1,0 +1,134 @@
+{
+ "classId": "B1_02",
+ "checks": [
+  {
+   "check": "media",
+   "ok": true,
+   "detail": "{'duration': 1061.9, 'video': ('h264', 1920, 1080, 30.0), 'audio': ('aac', 48000)}"
+  },
+  {
+   "check": "duration",
+   "ok": true,
+   "detail": "1061.9 s vs cues 1061.9 s"
+  },
+  {
+   "check": "voice = sentence list",
+   "ok": true,
+   "detail": "180 cues, 180 sentences"
+  },
+  {
+   "check": "captions = voice cues",
+   "ok": true,
+   "detail": "180 captions, 180 cues"
+  },
+  {
+   "check": "coverage",
+   "ok": true,
+   "detail": "11 planned interactions; missing []"
+  },
+  {
+   "check": "holds",
+   "ok": true,
+   "detail": "11 holds as planned"
+  },
+  {
+   "check": "question card during hold",
+   "ok": true,
+   "detail": "35 scenes planned; without card []"
+  },
+  {
+   "check": "presenter E1 track",
+   "ok": true,
+   "detail": "1060.8 s vs 1061.9 s"
+  },
+  {
+   "check": "wording",
+   "ok": true,
+   "detail": "banned []; forbidden headings []"
+  }
+ ],
+ "problems": [],
+ "durationSeconds": 1061.9,
+ "interactions": 11,
+ "holds": [
+  {
+   "sceneId": "warmup_recall",
+   "plannedSeconds": 8.0,
+   "measuredSeconds": 8.0,
+   "afterSentence": 1,
+   "question": "Quick check: what is the size of three plus four i?"
+  },
+  {
+   "sceneId": "seg_02_s3",
+   "plannedSeconds": 15.0,
+   "measuredSeconds": 15.0,
+   "afterSentence": 2,
+   "question": "What is i times the vector one, i?"
+  },
+  {
+   "sceneId": "seg_03_s3",
+   "plannedSeconds": 10.0,
+   "measuredSeconds": 10.0,
+   "afterSentence": 1,
+   "question": "d you write the column vector zero point eight, minus zero point six using kets?"
+  },
+  {
+   "sceneId": "seg_04_s3",
+   "plannedSeconds": 8.0,
+   "measuredSeconds": 8.0,
+   "afterSentence": 1,
+   "question": " consider this key conceptual question: is superposition mysterious mathematics?"
+  },
+  {
+   "sceneId": "seg_05_s3",
+   "plannedSeconds": 8.0,
+   "measuredSeconds": 8.0,
+   "afterSentence": 1,
+   "question": "ere is a crucial check: are the vectors one, one and two, two truly independent?"
+  },
+  {
+   "sceneId": "seg_06_s3",
+   "plannedSeconds": 10.0,
+   "measuredSeconds": 10.0,
+   "afterSentence": 1,
+   "question": "Notice how quickly dimension grows: what are the basis labels for three qubits?"
+  },
+  {
+   "sceneId": "seg_07_s3",
+   "plannedSeconds": 15.0,
+   "measuredSeconds": 15.0,
+   "afterSentence": 1,
+   "question": "hat happens when we reverse the order and compute the inner product of b with a."
+  },
+  {
+   "sceneId": "seg_08_s3",
+   "plannedSeconds": 15.0,
+   "measuredSeconds": 15.0,
+   "afterSentence": 1,
+   "question": "ly this directly: how would you normalise the vector three, four to unit length?"
+  },
+  {
+   "sceneId": "seg_09_s3",
+   "plannedSeconds": 12.0,
+   "measuredSeconds": 12.0,
+   "afterSentence": 2,
+   "question": "Take your time, and pause the video if you need to."
+  },
+  {
+   "sceneId": "seg_10_s3",
+   "plannedSeconds": 12.0,
+   "measuredSeconds": 12.0,
+   "afterSentence": 1,
+   "question": "t happens if we measure ket plus in the basis of ket plus and ket minus instead."
+  },
+  {
+   "sceneId": "seg_11_s2",
+   "plannedSeconds": 15.0,
+   "measuredSeconds": 15.0,
+   "afterSentence": 1,
+   "question": "Quick check: normalise the vector one, i."
+  }
+ ],
+ "stills": "output/masterclass_review/B1_02_sceneNN_<pct>.png (11 mid-hold frames)",
+ "passed": true
+}

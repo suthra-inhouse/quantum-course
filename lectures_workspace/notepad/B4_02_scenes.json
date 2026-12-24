@@ -15,6 +15,23 @@
    "durationInSeconds": 14
   },
   {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "beat": "check",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "α = 0.6:  |β| = ?",
+   "steps": [
+    "|β|² = 1 − 0.36 = 0.64",
+    "|β| = 0.8"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "holdAfter": 1,
+   "holdText": "Let us warm up with one question from last class. Quick check: if alpha is zero point six, how large must beta be?",
+   "narration": "Let us warm up with one question from last class. Quick check: if alpha is zero point six, how large must beta be? Let's see. Its square must be one minus zero point three six, which is zero point six four. So the size of beta is zero point eight. Good. Now let's see what today's class adds."
+  },
+  {
    "type": "comparison",
    "beat": "intuition",
    "sources": [
@@ -123,16 +140,21 @@
     "Bottom entry: amplitude of |1⟩ = −0.6",
     "Column: [0.8, −0.6]ᵀ"
    ],
-   "narration": "Pause: how do you write zero point eight ket zero, minus zero point six ket one, as a column? The top entry is the amplitude of zero, zero point eight. The bottom entry is minus zero point six. So the column is zero point eight, minus zero point six.",
+   "narration": "Let's put that idea to work. How do you write zero point eight ket zero, minus zero point six ket one, as a column? Let's work through it together. The top entry is the amplitude of zero, zero point eight. The bottom entry is minus zero point six. So the column is zero point eight, minus zero point six. If you chose something else, compare your reasoning with these steps. The takeaway: A ket names a column vector; labels can be numbers, symbols or bit-strings. Our next topic: Bras Are Conjugate Rows.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_02_s3",
    "section": "Kets Are Column Vectors",
-   "durationInSeconds": 25
+   "durationInSeconds": 25,
+   "holdAfter": 1,
+   "holdText": "Let's put that idea to work. How do you write zero point eight ket zero, minus zero point six ket one, as a column?",
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -192,16 +214,21 @@
     "Multiply pairwise: 0.6·0.6 + (−0.8i)(0.8i)",
     "= 0.36 + 0.64 = 1 ✓"
    ],
-   "narration": "Pause: can you compute the length of zero point six, zero point eight i? First write its bra, conjugating each entry, so zero point eight i becomes minus zero point eight i. Multiply pairwise: zero point six squared, plus minus zero point eight i times zero point eight i. That is zero point three six plus zero point six four, exactly one.",
+   "narration": "Here is a calculation to try. Can you compute the length of zero point six, zero point eight i? Let's check. First write its bra, conjugating each entry, so zero point eight i becomes minus zero point eight i. Multiply pairwise: zero point six squared, plus minus zero point eight i times zero point eight i. That is zero point three six plus zero point six four, exactly one. If that matches your answer, great. Next: Inner Products.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_03_s3",
    "section": "Bras Are Conjugate Rows",
-   "durationInSeconds": 31
+   "durationInSeconds": 31,
+   "holdAfter": 1,
+   "holdText": "Here is a calculation to try. Can you compute the length of zero point six, zero point eight i?",
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -260,16 +287,21 @@
     "P(1) = 0.8² = 0.64",
     "Fidelity uses the same overlap"
    ],
-   "narration": "Pause: for zero point six ket zero plus zero point eight ket one, what is the chance of one? The overlap with ket one is zero point eight. Squared, that is zero point six four. Hardware fidelity scores use exactly this kind of overlap.",
+   "narration": "Grab a pen for this one. For zero point six ket zero plus zero point eight ket one, what is the chance of one? Here is the reasoning. The overlap with ket one is zero point eight. Squared, that is zero point six four. Hardware fidelity scores use exactly this kind of overlap. If you chose a different answer, let's trace that step together. The key point: Zero overlap means orthogonal. Next up: Outer Products and Operators.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_04_s3",
    "section": "Inner Products",
-   "durationInSeconds": 22
+   "durationInSeconds": 22,
+   "holdAfter": 1,
+   "holdText": "Grab a pen for this one. For zero point six ket zero plus zero point eight ket one, what is the chance of one?",
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "matrix",
@@ -340,16 +372,21 @@
     "|1⟩ becomes −|1⟩",
     "Summing all projectors gives I"
    ],
-   "narration": "Pause: what does Z, written as ket zero bra zero minus ket one bra one, do? It keeps ket zero unchanged. It flips the sign of ket one. And summing the projectors without the minus sign gives the identity.",
+   "narration": "Let's check that this idea is clear. What does Z, written as ket zero bra zero minus ket one bra one, do? Let's see. It keeps ket zero unchanged. It flips the sign of ket one. And summing the projectors without the minus sign gives the identity. If you reached this answer, well done. Keep this in mind as we move on to The Z Basis.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_05_s3",
    "section": "Outer Products and Operators",
-   "durationInSeconds": 20
+   "durationInSeconds": 20,
+   "holdAfter": 1,
+   "holdText": "Let's check that this idea is clear. What does Z, written as ket zero bra zero minus ket one bra one, do?",
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -414,16 +451,21 @@
     "So rotate the wanted basis onto Z with gates",
     "Then measure as usual"
    ],
-   "narration": "Pause: if hardware only reads the Z basis, how can we measure in any other basis? We first rotate the basis we want onto Z, using gates. Then we measure as usual.",
+   "narration": "Here is a prediction for you to make. If hardware only reads the Z basis, how can we measure in any other basis? Let's work through it together. We first rotate the basis we want onto Z, using gates. Then we measure as usual. If your answer was different, look for the step where it changed. The takeaway: Hardware measures only in Z; other bases need gates first. Our next topic: The X Basis.",
    "stageCues": [
     0,
-    1,
-    1,
-    2
+    3,
+    3,
+    4
    ],
    "id": "seg_06_s3",
    "section": "The Z Basis",
-   "durationInSeconds": 16
+   "durationInSeconds": 16,
+   "holdAfter": 1,
+   "holdText": "Here is a prediction for you to make. If hardware only reads the Z basis, how can we measure in any other basis?",
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -485,16 +527,21 @@
     "H|−⟩ = |1⟩",
     "So H, then measure, reads the X basis"
    ],
-   "narration": "Pause: how could we tell ket plus from ket minus? A Hadamard gate turns ket plus into ket zero. It turns ket minus into ket one. So applying H and then measuring reads the X basis.",
+   "narration": "Let's see if you can predict the result. How could we tell ket plus from ket minus? Let's check. A Hadamard gate turns ket plus into ket zero. It turns ket minus into ket one. So applying H and then measuring reads the X basis. If you got that, nicely done. Next: The Y Basis.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_07_s3",
    "section": "The X Basis",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "holdAfter": 1,
+   "holdText": "Let's see if you can predict the result. How could we tell ket plus from ket minus?",
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -555,16 +602,21 @@
     "X, Y and Z together fix the full state",
     "This is state tomography"
    ],
-   "narration": "Pause: why would anyone measure in all three bases? Each basis gives only one view of the qubit. X, Y and Z results together pin down the full one-qubit state. This procedure is called state tomography.",
+   "narration": "Try to put this in your own words. Why would anyone measure in all three bases? Take your time, and pause the video if you need to. Here is the reasoning. Each basis gives only one view of the qubit. X, Y and Z results together pin down the full one-qubit state. This procedure is called state tomography. Next up: Superposition Depends on the Basis.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    4,
+    5,
+    6
    ],
    "id": "seg_08_s3",
    "section": "The Y Basis",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "holdAfter": 2,
+   "holdText": "Try to put this in your own words. Why would anyone measure in all three bases? Take your time, and pause the video if you need to.",
+   "thinkSeconds": 12,
+   "invitePause": true,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -630,16 +682,21 @@
     "In the X basis: yes, half + and half −",
     "Superposition is relative to a basis"
    ],
-   "narration": "Pause: is ket zero a superposition? In the Z basis, no, it is a definite state. In the X basis, yes, it is an equal mix of plus and minus. So superposition is a relationship between a state and a basis.",
+   "narration": "Let's put that idea to work. Is ket zero a superposition? Let's see. In the Z basis, no, it is a definite state. In the X basis, yes, it is an equal mix of plus and minus. So superposition is a relationship between a state and a basis. Keep this in mind as we move on to Why Bases Matter.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_09_s3",
    "section": "Superposition Depends on the Basis",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "holdAfter": 1,
+   "holdText": "Let's put that idea to work. Is ket zero a superposition?",
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -702,16 +759,21 @@
     "They learn nothing about the bit",
     "Their measurement disturbs the qubit"
    ],
-   "narration": "Pause: an eavesdropper measures ket zero in the X basis. What happens? They get plus or minus at random. So they learn nothing useful about the bit. And their measurement disturbs the qubit, which can reveal them.",
+   "narration": "Let's see if you can predict the result. An eavesdropper measures ket zero in the X basis. What happens? Let's work through it together. They get plus or minus at random. So they learn nothing useful about the bit. And their measurement disturbs the qubit, which can reveal them. If you chose a different answer, let's trace that step together. The takeaway: Certain in one basis means random in a complementary one. Let's bring everything from this class together.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_10_s3",
    "section": "Why Bases Matter",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "holdAfter": 1,
+   "holdText": "Let's see if you can predict the result. An eavesdropper measures ket zero in the X basis. What happens?",
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -758,10 +820,16 @@
     "⟨1|+⟩ = 1/√2",
     "P(1) = (1/√2)² = 0.5"
    ],
-   "narration": "Quick check: what is the overlap of ket one with ket plus, and the chance of outcome one? The overlap is one over root two. Squared, that gives a probability of one half.",
+   "narration": "Here is your end-of-class challenge. Quick check: what is the overlap of ket one with ket plus, and the chance of outcome one? Take your time, and pause the video if you need to. Let's check. The overlap is one over root two. Squared, that gives a probability of one half. If you reached this answer, well done.",
    "id": "seg_11_s2",
    "section": "Recap",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "holdAfter": 2,
+   "holdText": "Here is your end-of-class challenge. Quick check: what is the overlap of ket one with ket plus, and the chance of outcome one? Take your time, and pause the video if you need to.",
+   "thinkSeconds": 20,
+   "invitePause": true,
+   "refersToVisual": false,
+   "subheading": "⟨1|+⟩ = ?   P(1) = ?"
   },
   {
    "type": "outro",

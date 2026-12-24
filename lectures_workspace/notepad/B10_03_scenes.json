@@ -15,6 +15,20 @@
    "durationInSeconds": 14
   },
   {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "Bell on hardware: 01 = 2.5%, 10 = 2.0%.  Error?",
+   "steps": [
+    "2.5% + 2.0% = 4.5%",
+    "4.5% of shots are wrong outcomes"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "narration": "Before we start, a quick look back at last class. Quick check: a Bell circuit on hardware gives two point five percent zero one and two percent one zero. What is the error? Here is the reasoning. Ideally those never appear. So four point five percent of the shots are wrong outcomes."
+  },
+  {
    "type": "comparison",
    "beat": "intuition",
    "sources": [
@@ -121,16 +135,19 @@
     "Declarations give the sizes",
     "The gate list holds the real content"
    ],
-   "narration": "Pause: in a long OpenQASM file, where should your eyes go first? The header lines are boilerplate that rarely changes. The declarations tell you the sizes. The gate list that follows holds the real content.",
+   "narration": "Read the code carefully. In a long OpenQASM file, where should your eyes go first? Let's work through it together. The header lines are boilerplate that rarely changes. The declarations tell you the sizes. The gate list that follows holds the real content. If you chose something else, compare your reasoning with these steps. The takeaway: Version header, include, qubit and bit declarations. Our next topic: Gates and Measurement.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_02_s3",
    "section": "Structure of a Program",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "code_snippet",
@@ -205,16 +222,19 @@
     "c[1] = measure q[1];",
     "One operation per line, ending in ;"
    ],
-   "narration": "Pause: how would you write X on qubit one, then measure only qubit one? The first line is x q one. The second is c one equals measure q one. Each operation sits on its own line, ending in a semicolon.",
+   "narration": "Before we move on, let me ask you something. How would you write X on qubit one, then measure only qubit one? Let's check. The first line is x q one. The second is c one equals measure q one. Each operation sits on its own line, ending in a semicolon. If that matches your answer, great. Keep this in mind: One gate per line, angles in parentheses. Next: Classical Control in OpenQASM 3.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_03_s3",
    "section": "Gates and Measurement",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "code_snippet",
@@ -268,16 +288,19 @@
     "That is feed-forward",
     "Error-correction circuits need version 3"
    ],
-   "narration": "Pause: which applications genuinely need OpenQASM three? In error correction, the corrections depend on measured syndromes. That is feed-forward. So error-correction circuits need version three's classical control.",
+   "narration": "Here is some code to think about. Which applications genuinely need OpenQASM three? Here is the reasoning. In error correction, the corrections depend on measured syndromes. That is feed-forward. So error-correction circuits need version three's classical control. If you reached this answer, well done. The key point: if statements, loops and subroutines. Next up: Import and Export.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_04_s3",
    "section": "Classical Control in OpenQASM 3",
-   "durationInSeconds": 14
+   "durationInSeconds": 14,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "code_snippet",
@@ -333,16 +356,19 @@
     "Read the gate list",
     "See the native gates, line by line"
    ],
-   "narration": "Pause: how could you see exactly which gates a transpiled circuit contains? Export it with dumps. Read the gate list. Every native gate appears there, line by line.",
+   "narration": "Read the code carefully. How could you see exactly which gates a transpiled circuit contains? Let's see. Export it with dumps. Read the gate list. Every native gate appears there, line by line. If your answer was different, look for the step where it changed. So, remember: qasm3.dumps and qasm3.loads. Keep this in mind as we move on to Histograms of Counts.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_05_s3",
    "section": "Import and Export",
-   "durationInSeconds": 14
+   "durationInSeconds": 14,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "code_snippet",
@@ -396,16 +422,19 @@
     "Those bars are errors",
     "The side-by-side view shows the gap at a glance"
    ],
-   "narration": "Pause: in a Bell experiment, small bars for zero one and one zero appear only in the hardware series. What are they? The ideal counts contain no such outcomes. So those bars are errors, and the side-by-side view shows the gap at a glance.",
+   "narration": "Time to test the idea. in a Bell experiment, small bars for zero one and one zero appear only in the hardware series. What are they? Let's work through it together. The ideal counts contain no such outcomes. So those bars are errors, and the side-by-side view shows the gap at a glance. If you got that, nicely done. The takeaway: Histograms are the standard view. Our next topic: State Visualisations.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_06_s3",
    "section": "Histograms of Counts",
-   "durationInSeconds": 22
+   "durationInSeconds": 22,
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "code_snippet",
@@ -460,16 +489,19 @@
     "The full state needs tomography",
     "So these plots are design-stage tools"
    ],
-   "narration": "Pause: why can't we draw a Bloch sphere straight from a hardware run? Counts give only Z-basis statistics. The full state would need tomography. So these plots are debugging tools for the design stage.",
+   "narration": "Say it in your own words before the reveal. Why can't we draw a Bloch sphere straight from a hardware run? Let's check. Counts give only Z-basis statistics. The full state would need tomography. So these plots are debugging tools for the design stage. Keep this in mind: Simulation only. Next: Bit Ordering, Again.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_07_s3",
    "section": "State Visualisations",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "code_snippet",
@@ -524,16 +556,19 @@
     "Textbook order: q0 q1 q2",
     "So the textbook ket is |110⟩"
    ],
-   "narration": "Pause: Qiskit prints zero one one for three qubits. What are the qubit values? Reading from the right, qubit zero is one, qubit one is one, and qubit two is zero. So in textbook order, it is ket one one zero.",
+   "narration": "Read the code carefully. Qiskit prints zero one one for three qubits. What are the qubit values? Here is the reasoning. Reading from the right, qubit zero is one, qubit one is one, and qubit two is zero. So in textbook order, it is ket one one zero. If that matches your answer, great. The key point: Qubit 0 is the rightmost character. Next up: Honest Reporting.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_08_s3",
    "section": "Bit Ordering, Again",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -597,16 +632,19 @@
     "Which device, and when?",
     "What are the error bars and the baseline?"
    ],
-   "narration": "Pause: a report says, our circuit achieved ninety-two percent fidelity. What is missing? How many shots were used? Which device, and when? And what are the error bars, and the baseline for comparison?",
+   "narration": "One quick question before we continue. a report says, our circuit achieved ninety-two percent fidelity. What is missing? Let's see. How many shots were used? Which device, and when? And what are the error bars, and the baseline for comparison? So, remember: State shots, backend, date, error bars. Keep this in mind as we move on to From Notebook to Portfolio.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_09_s3",
    "section": "Honest Reporting",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -670,16 +708,19 @@
     "Circuit, backend, shots, date",
     "Histogram with error bars and the wrong outcomes"
    ],
-   "narration": "Pause: what would you put in the README of your Bell-state lab? The requirements file and how to run it. The circuit, backend, shots and date. And the histogram with error bars, noting the share of wrong outcomes.",
+   "narration": "Before we move on, let me ask you something. What would you put in the README of your Bell-state lab? Let's work through it together. The requirements file and how to run it. The circuit, backend, shots and date. And the histogram with error bars, noting the share of wrong outcomes. The takeaway: Circuit, backend, shots, uncertainties, and limits of the data. Now let's pull the whole class together.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_10_s3",
    "section": "From Notebook to Portfolio",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -726,10 +767,50 @@
     "q0 = 0, q1 = 1, q2 = 1",
     "Textbook ket: |011⟩"
    ],
-   "narration": "Quick check: Qiskit prints one one zero for three qubits. What is the textbook ket? Reading from the right, qubit zero is zero, and qubits one and two are one. So the textbook ket is zero one one.",
+   "narration": "Here is your end-of-class challenge. Quick check: Qiskit prints one one zero for three qubits. What is the textbook ket? Let's check. Reading from the right, qubit zero is zero, and qubits one and two are one. So the textbook ket is zero one one. If you got that, nicely done.",
    "id": "seg_11_s2",
    "section": "Recap",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false,
+   "subheading": "Qiskit '110' (3 qubits) = textbook |?⟩"
+  },
+  {
+   "id": "module_revision",
+   "type": "module_revision",
+   "section": "Module Revision",
+   "heading": "B10 Module Revision",
+   "subheading": "Quantum Programming with Qiskit & Cloud Platforms",
+   "revisionItems": [
+    {
+     "question": "QuantumCircuit(1); qc.h(0) → probabilities_dict() = ?",
+     "answer": "{'0': 0.5, '1': 0.5}",
+     "steps": [
+      "Amplitudes 1/√2 and 1/√2",
+      "{'0': 0.5, '1': 0.5}"
+     ]
+    },
+    {
+     "question": "Bell on hardware: 01 = 2.5%, 10 = 2.0%.  Error?",
+     "answer": "4.5% of shots are wrong outcomes",
+     "steps": [
+      "2.5% + 2.0% = 4.5%",
+      "4.5% of shots are wrong outcomes"
+     ]
+    },
+    {
+     "question": "Qiskit '110' (3 qubits) = textbook |?⟩",
+     "answer": "Textbook ket: |011⟩",
+     "steps": [
+      "q0 = 0, q1 = 1, q2 = 1",
+      "Textbook ket: |011⟩"
+     ]
+    }
+   ],
+   "thinkSeconds": 30,
+   "invitePause": true,
+   "narration": "That completes this module. Before the next one, here are 3 revision questions, one from each class. Pause the video and answer them all, then play on to check. Question 1: {'0': 0.5, '1': 0.5}. Question 2: 4.5% of shots are wrong outcomes. Question 3: Textbook ket: |011⟩."
   },
   {
    "type": "outro",

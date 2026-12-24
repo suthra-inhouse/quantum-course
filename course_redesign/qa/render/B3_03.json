@@ -1,0 +1,134 @@
+{
+ "classId": "B3_03",
+ "checks": [
+  {
+   "check": "media",
+   "ok": true,
+   "detail": "{'duration': 1009.73, 'video': ('h264', 1920, 1080, 30.0), 'audio': ('aac', 48000)}"
+  },
+  {
+   "check": "duration",
+   "ok": true,
+   "detail": "1009.7 s vs cues 1009.7 s"
+  },
+  {
+   "check": "voice = sentence list",
+   "ok": true,
+   "detail": "163 cues, 163 sentences"
+  },
+  {
+   "check": "captions = voice cues",
+   "ok": true,
+   "detail": "163 captions, 163 cues"
+  },
+  {
+   "check": "coverage",
+   "ok": true,
+   "detail": "11 planned interactions; missing []"
+  },
+  {
+   "check": "holds",
+   "ok": true,
+   "detail": "11 holds as planned"
+  },
+  {
+   "check": "question card during hold",
+   "ok": true,
+   "detail": "32 scenes planned; without card []"
+  },
+  {
+   "check": "presenter E1 track",
+   "ok": true,
+   "detail": "1008.63 s vs 1009.7 s"
+  },
+  {
+   "check": "wording",
+   "ok": true,
+   "detail": "banned []; forbidden headings []"
+  }
+ ],
+ "problems": [],
+ "durationSeconds": 1009.7,
+ "interactions": 11,
+ "holds": [
+  {
+   "sceneId": "warmup_recall",
+   "plannedSeconds": 8.0,
+   "measuredSeconds": 8.0,
+   "afterSentence": 2,
+   "question": "What will the next measurement give?"
+  },
+  {
+   "sceneId": "seg_02_s3",
+   "plannedSeconds": 12.0,
+   "measuredSeconds": 12.0,
+   "afterSentence": 2,
+   "question": "What does an immediate second measurement in the same basis produce?"
+  },
+  {
+   "sceneId": "seg_03_s3",
+   "plannedSeconds": 8.0,
+   "measuredSeconds": 8.0,
+   "afterSentence": 1,
+   "question": "possess simultaneously definite values for both Pauli X and Pauli Z observables?"
+  },
+  {
+   "sceneId": "seg_04_s3",
+   "plannedSeconds": 10.0,
+   "measuredSeconds": 10.0,
+   "afterSentence": 1,
+   "question": "x and the Y expectation value is zero, how large can the X expectation value be?"
+  },
+  {
+   "sceneId": "seg_05_s3",
+   "plannedSeconds": 12.0,
+   "measuredSeconds": 12.0,
+   "afterSentence": 2,
+   "question": "Pause the video if you need more time."
+  },
+  {
+   "sceneId": "seg_06_s3",
+   "plannedSeconds": 10.0,
+   "measuredSeconds": 10.0,
+   "afterSentence": 1,
+   "question": "abilities does a system require to function as a viable quantum processor qubit?"
+  },
+  {
+   "sceneId": "seg_07_s3",
+   "plannedSeconds": 12.0,
+   "measuredSeconds": 12.0,
+   "afterSentence": 1,
+   "question": "e spin along z, then along x, and then along z again, what happens to the state?"
+  },
+  {
+   "sceneId": "seg_08_s3",
+   "plannedSeconds": 12.0,
+   "measuredSeconds": 12.0,
+   "afterSentence": 1,
+   "question": "t implementation would you select to transmit quantum information across cities?"
+  },
+  {
+   "sceneId": "seg_09_s3",
+   "plannedSeconds": 12.0,
+   "measuredSeconds": 12.0,
+   "afterSentence": 2,
+   "question": "Pause the video if you need more time."
+  },
+  {
+   "sceneId": "seg_10_s2",
+   "plannedSeconds": 10.0,
+   "measuredSeconds": 10.0,
+   "afterSentence": 2,
+   "question": "How large can the X average be?"
+  },
+  {
+   "sceneId": "module_revision",
+   "plannedSeconds": 30.0,
+   "measuredSeconds": 30.0,
+   "afterSentence": 2,
+   "question": "Pause the video and answer them all, then play on to check."
+  }
+ ],
+ "stills": "output/redesign_24-12-26/stills/B3_03/ (11 mid-hold frames)",
+ "passed": true
+}

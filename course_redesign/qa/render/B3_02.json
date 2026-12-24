@@ -1,0 +1,134 @@
+{
+ "classId": "B3_02",
+ "checks": [
+  {
+   "check": "media",
+   "ok": true,
+   "detail": "{'duration': 1016.0, 'video': ('h264', 1920, 1080, 30.0), 'audio': ('aac', 48000)}"
+  },
+  {
+   "check": "duration",
+   "ok": true,
+   "detail": "1016.0 s vs cues 1016.0 s"
+  },
+  {
+   "check": "voice = sentence list",
+   "ok": true,
+   "detail": "169 cues, 169 sentences"
+  },
+  {
+   "check": "captions = voice cues",
+   "ok": true,
+   "detail": "169 captions, 169 cues"
+  },
+  {
+   "check": "coverage",
+   "ok": true,
+   "detail": "11 planned interactions; missing []"
+  },
+  {
+   "check": "holds",
+   "ok": true,
+   "detail": "11 holds as planned"
+  },
+  {
+   "check": "question card during hold",
+   "ok": true,
+   "detail": "34 scenes planned; without card []"
+  },
+  {
+   "check": "presenter E1 track",
+   "ok": true,
+   "detail": "1014.9 s vs 1016.0 s"
+  },
+  {
+   "check": "wording",
+   "ok": true,
+   "detail": "banned []; forbidden headings []"
+  }
+ ],
+ "problems": [],
+ "durationSeconds": 1016.0,
+ "interactions": 11,
+ "holds": [
+  {
+   "sceneId": "warmup_recall",
+   "plannedSeconds": 8.0,
+   "measuredSeconds": 8.0,
+   "afterSentence": 2,
+   "question": "What is the probability?"
+  },
+  {
+   "sceneId": "seg_02_s3",
+   "plannedSeconds": 8.0,
+   "measuredSeconds": 8.0,
+   "afterSentence": 1,
+   "question": " vector: is the column zero point six, zero point eight i a valid quantum state?"
+  },
+  {
+   "sceneId": "seg_03_s3",
+   "plannedSeconds": 12.0,
+   "measuredSeconds": 12.0,
+   "afterSentence": 2,
+   "question": "Take your time, and pause the video if you need to."
+  },
+  {
+   "sceneId": "seg_04_s3",
+   "plannedSeconds": 12.0,
+   "measuredSeconds": 12.0,
+   "afterSentence": 2,
+   "question": "What happens if we measure the qubit again immediately?"
+  },
+  {
+   "sceneId": "seg_05_s3",
+   "plannedSeconds": 15.0,
+   "measuredSeconds": 15.0,
+   "afterSentence": 1,
+   "question": "t Hilbert space dimension: what is the total dimension of three combined qubits?"
+  },
+  {
+   "sceneId": "seg_06_s3",
+   "plannedSeconds": 10.0,
+   "measuredSeconds": 10.0,
+   "afterSentence": 1,
+   "question": "entally required to predict the exact future state of any closed quantum system?"
+  },
+  {
+   "sceneId": "seg_07_s3",
+   "plannedSeconds": 10.0,
+   "measuredSeconds": 10.0,
+   "afterSentence": 1,
+   "question": "ysical qubit's energy, what discrete numerical results can our detector observe?"
+  },
+  {
+   "sceneId": "seg_08_s3",
+   "plannedSeconds": 10.0,
+   "measuredSeconds": 10.0,
+   "afterSentence": 1,
+   "question": "s much of quantum engineering and hardware design really fighting to accomplish?"
+  },
+  {
+   "sceneId": "seg_09_s3",
+   "plannedSeconds": 12.0,
+   "measuredSeconds": 12.0,
+   "afterSentence": 1,
+   "question": "ns to our quantum gate if a microwave control pulse lasts five percent too long?"
+  },
+  {
+   "sceneId": "seg_10_s3",
+   "plannedSeconds": 12.0,
+   "measuredSeconds": 12.0,
+   "afterSentence": 2,
+   "question": "What will we measure afterwards?"
+  },
+  {
+   "sceneId": "seg_11_s2",
+   "plannedSeconds": 10.0,
+   "measuredSeconds": 10.0,
+   "afterSentence": 2,
+   "question": "What will the next measurement give?"
+  }
+ ],
+ "stills": "output/redesign_24-12-26/stills/B3_02/ (11 mid-hold frames)",
+ "passed": true
+}

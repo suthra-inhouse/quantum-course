@@ -7,12 +7,29 @@
    "type": "title",
    "beat": "hook",
    "title": "Classical Bits vs Qubits",
-   "subtitle": "Where the foundations come together",
+   "subtitle": "Where Modules B1 to B3 come together",
    "badge": "Beginner · Module B4",
    "narration": "In Modules B1 to B3 you met complex numbers, vectors, probabilities and two-level systems. Today they come together in one idea: the qubit, the heart of the whole course.",
    "id": "seg_01_s1",
-   "section": "From Prerequisites to Qubits",
+   "section": "From Modules B1–B3 to Qubits",
    "durationInSeconds": 15
+  },
+  {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "beat": "check",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "⟨Z⟩ = 0.8, ⟨Y⟩ = 0:  largest ⟨X⟩?",
+   "steps": [
+    "⟨X⟩² ≤ 1 − 0.64 = 0.36",
+    "⟨X⟩ ≤ 0.6"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "holdAfter": 2,
+   "holdText": "Before we start, a quick look back at last class. Quick check: the Z average is zero point eight and the Y average is zero. How large can the X average be?",
+   "narration": "Before we start, a quick look back at last class. Quick check: the Z average is zero point eight and the Y average is zero. How large can the X average be? Here is the reasoning. Its square is at most one minus zero point six four, zero point three six. So it is at most zero point six. Good. Now let's see what today's class adds."
   },
   {
    "type": "comparison",
@@ -35,7 +52,7 @@
    ],
    "narration": "From Modules B one to B three, you know unit vectors and amplitudes, and from here on they define the qubit precisely. You know the Born rule and collapse, which lead to gates, entanglement and protocols. And you know two-level systems, which lead, by the end of the level, to the first quantum algorithms.",
    "id": "seg_01_s2",
-   "section": "From Prerequisites to Qubits",
+   "section": "From Modules B1–B3 to Qubits",
    "durationInSeconds": 27
   },
   {
@@ -63,7 +80,7 @@
     3
    ],
    "id": "seg_01_s3",
-   "section": "From Prerequisites to Qubits",
+   "section": "From Modules B1–B3 to Qubits",
    "durationInSeconds": 23
   },
   {
@@ -129,16 +146,21 @@
     "'Reads 1 about 64% of the time': a qubit",
     "'Reading leaves it in |1⟩': a qubit"
    ],
-   "narration": "Pause: bit or qubit? Something that always reads one, unchanged by reading, is a classical bit. Something that reads one about sixty-four percent of the time is a qubit. And something that is left in ket one after reading is also a qubit.",
+   "narration": "Let's compare the options. Bit or qubit? Let's check. Something that always reads one, unchanged by reading, is a classical bit. Something that reads one about sixty-four percent of the time is a qubit. And something that is left in ket one after reading is also a qubit. Keep this in mind: A bit is exactly 0 or 1. Next: The Normalisation Rule.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_02_s3",
    "section": "Bit versus Qubit",
-   "durationInSeconds": 22
+   "durationInSeconds": 22,
+   "holdAfter": 1,
+   "holdText": "Let's compare the options. Bit or qubit?",
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -198,17 +220,22 @@
     "Result: [0.6, 0.8]",
     "Check: 0.36 + 0.64 = 1"
    ],
-   "narration": "Pause: how would you repair the vector three, four? First find its length, the square root of nine plus sixteen, which is five. Divide each entry by five. That gives zero point six and zero point eight. Their squares add to one, so it is now valid.",
+   "narration": "Let's look for the mistake. How would you repair the vector three, four? Here is the reasoning. First find its length, the square root of nine plus sixteen, which is five. Divide each entry by five. That gives zero point six and zero point eight. Their squares add to one, so it is now valid. If your answer was different, look for the step where it changed. Next up: Infinitely Many States, One Bit Out.",
    "stageCues": [
     0,
-    1,
-    2,
     3,
-    4
+    4,
+    5,
+    6
    ],
    "id": "seg_03_s3",
    "section": "The Normalisation Rule",
-   "durationInSeconds": 24
+   "durationInSeconds": 24,
+   "holdAfter": 1,
+   "holdText": "Let's look for the mistake. How would you repair the vector three, four?",
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -270,16 +297,21 @@
     "But each reading returns just one bit",
     "So the number can never be read back"
    ],
-   "narration": "Pause: could we store a very long number inside one qubit's amplitudes, and read it later? The amplitudes could encode it in principle. But each reading returns just one bit, and changes the state. So the number can never be read back.",
+   "narration": "Decide for yourself first. Could we store a very long number inside one qubit's amplitudes, and read it later? Let's see. The amplitudes could encode it in principle. But each reading returns just one bit, and changes the state. So the number can never be read back. So, remember: A continuum of possible states. Keep this in mind as we move on to Exponential Description Size.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_04_s3",
    "section": "Infinitely Many States, One Bit Out",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "holdAfter": 1,
+   "holdText": "Decide for yourself first. Could we store a very long number inside one qubit's amplitudes, and read it later?",
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -341,16 +373,21 @@
     "Bits per run: 10",
     "A huge description, a small output"
    ],
-   "narration": "Pause: ten qubits need how many amplitudes, and give how many bits per run? They need two to the ten, ten twenty-four amplitudes. But each run gives only ten bits. A huge description, with a small output.",
+   "narration": "Work this one out yourself first. Ten qubits need how many amplitudes, and give how many bits per run? Let's work through it together. They need two to the ten, ten twenty-four amplitudes. But each run gives only ten bits. A huge description, with a small output. If you chose something else, compare your reasoning with these steps. Our next topic: Reading Disturbs the Qubit.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_05_s3",
    "section": "Exponential Description Size",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "holdAfter": 1,
+   "holdText": "Work this one out yourself first. Ten qubits need how many amplitudes, and give how many bits per run?",
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -414,16 +451,21 @@
     "Looking would collapse the state",
     "So you rely on counts from repeated runs"
    ],
-   "narration": "Pause: why is debugging on real quantum hardware so hard? You cannot print the amplitudes in the middle of a computation. Looking would collapse the state. So you rely on counts from many repeated runs.",
+   "narration": "Explain this to yourself first. Why is debugging on real quantum hardware so hard? Pause the video if you need more time. Let's check. You cannot print the amplitudes in the middle of a computation. Looking would collapse the state. So you rely on counts from many repeated runs. Keep this in mind: Simulators can show amplitudes; hardware cannot. Next: Where the Power Comes From.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    4,
+    5,
+    6
    ],
    "id": "seg_06_s3",
    "section": "Reading Disturbs the Qubit",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "holdAfter": 2,
+   "holdText": "Explain this to yourself first. Why is debugging on real quantum hardware so hard? Pause the video if you need more time.",
+   "thinkSeconds": 12,
+   "invitePause": true,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -487,16 +529,21 @@
     "But a run gives only 50 bits",
     "So the claim is wrong: we cannot read them all"
    ],
-   "narration": "Pause: a headline says a fifty-qubit computer stores two to the fifty answers we can read. Is it right? Fifty qubits are described by two to the fifty amplitudes. But each run gives only fifty bits. So the claim is wrong.",
+   "narration": "Decide for yourself first. a headline says a fifty-qubit computer stores two to the fifty answers we can read. Is it right? Here is the reasoning. Fifty qubits are described by two to the fifty amplitudes. But each run gives only fifty bits. So the claim is wrong. The key point: Not storage: amplitudes combine and interfere before measurement. Now let's pull the whole class together.",
    "stageCues": [
     0,
     1,
-    2,
-    3
+    4,
+    5
    ],
    "id": "seg_07_s3",
    "section": "Where the Power Comes From",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "holdAfter": 2,
+   "holdText": "Decide for yourself first. a headline says a fifty-qubit computer stores two to the fifty answers we can read. Is it right?",
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -542,10 +589,16 @@
     "|β|² = 1 − 0.36 = 0.64",
     "|β| = 0.8"
    ],
-   "narration": "Quick check: if alpha is zero point six, how large must beta be? Its square must be one minus zero point three six, which is zero point six four. So the size of beta is zero point eight.",
+   "narration": "Here is your end-of-class challenge. Quick check: if alpha is zero point six, how large must beta be? Let's see. Its square must be one minus zero point three six, which is zero point six four. So the size of beta is zero point eight. If you reached this answer, well done.",
    "id": "seg_08_s2",
    "section": "Recap",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "holdAfter": 1,
+   "holdText": "Here is your end-of-class challenge. Quick check: if alpha is zero point six, how large must beta be?",
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false,
+   "subheading": "α = 0.6:  |β| = ?"
   },
   {
    "type": "outro",

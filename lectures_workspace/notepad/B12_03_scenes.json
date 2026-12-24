@@ -15,6 +15,20 @@
    "durationInSeconds": 13
   },
   {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "DJ, n = 3: measured 010.  Constant or balanced?",
+   "steps": [
+    "010 is not all zeros",
+    "So f is balanced"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "narration": "Before we start, a quick look back at last class. Quick check: a Deutsch–Jozsa run on three bits measures zero one zero. Is f constant or balanced? Let's work through it together. A constant function would give all zeros with certainty. So f must be balanced."
+  },
+  {
    "type": "comparison",
    "beat": "intuition",
    "sources": [
@@ -131,16 +145,19 @@
     "0⊕1, 1⊕1, 1⊕0 = 101",
     "f(011) = f(101)"
    ],
-   "narration": "Pause: with s equal to one one zero, which input shares its output with zero one one? XOR zero one one with one one zero. Bit by bit that gives one zero one. So f of zero one one equals f of one zero one.",
+   "narration": "Time to test the idea. With s equal to one one zero, which input shares its output with zero one one? Here is the reasoning. XOR zero one one with one one zero. Bit by bit that gives one zero one. So f of zero one one equals f of one zero one. Next up: The Quantum Circuit.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_02_s3",
    "section": "The Hidden XOR Period",
-   "durationInSeconds": 23
+   "durationInSeconds": 23,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "circuit",
@@ -263,16 +280,19 @@
     "x₂ is unchanged by s = 110",
     "So f(x) = f(x ⊕ 110) for every x"
    ],
-   "narration": "Pause: does this oracle really have period one one zero? Flipping both x zero and x one keeps their XOR the same. And x two is not touched by s. So f of x equals f of x XOR one one zero, for every x.",
+   "narration": "Here is a yes-or-no question. Does this oracle really have period one one zero? Let's see. Flipping both x zero and x one keeps their XOR the same. And x two is not touched by s. So f of x equals f of x XOR one one zero, for every x. So, remember: H on the first register, oracle into the second, H again, measure the first. Keep this in mind as we move on to Each Run Gives an Equation.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_03_s3",
    "section": "The Quantum Circuit",
-   "durationInSeconds": 23
+   "durationInSeconds": 23,
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "measurement",
@@ -349,16 +369,19 @@
     "= 1, not 0",
     "So 010 never appears"
    ],
-   "narration": "Pause: with s equal to one one zero, can the string zero one zero ever appear? Compute y dot s: zero times one, plus one times one, plus zero times zero. That is one, not zero. So zero one zero never appears.",
+   "narration": "Let's see if you can predict the result. With s equal to one one zero, can the string zero one zero ever appear? Let's work through it together. Compute y dot s: zero times one, plus one times one, plus zero times zero. That is one, not zero. So zero one zero never appears. If you chose something else, compare your reasoning with these steps. Our next topic: Classical Post-Processing.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_04_s3",
    "section": "Each Run Gives an Equation",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -422,16 +445,19 @@
     "It gives no information",
     "Just run again"
    ],
-   "narration": "Pause: what if a run returns all zeros? Zero dot s is zero for every possible s. So that run gives no information. We simply run again, which is why we need a few extra runs.",
+   "narration": "One quick question before we continue. What if a run returns all zeros? Let's check. Zero dot s is zero for every possible s. So that run gives no information. We simply run again, which is why we need a few extra runs. Keep this in mind: About n independent equations, Gaussian elimination mod 2. Next: Quantum versus Classical Queries.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_05_s3",
    "section": "Classical Post-Processing",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -492,16 +518,19 @@
     "≈ 1,000,000,000",
     "Quantum: about 60 runs"
    ],
-   "narration": "Pause: for sixty bits, roughly how many classical queries are needed? Two to the sixty over two is two to the thirty. That is about a billion. The quantum algorithm needs only about sixty runs.",
+   "narration": "Grab a pen for this one. For sixty bits, roughly how many classical queries are needed? Here is the reasoning. Two to the sixty over two is two to the thirty. That is about a billion. The quantum algorithm needs only about sixty runs. If you reached this answer, well done. Next up: The Universal Recipe.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_06_s3",
    "section": "Quantum versus Classical Queries",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -568,16 +597,19 @@
     "CX block: the oracle",
     "Second H layer and measure: interference and readout"
    ],
-   "narration": "Pause: in Simon's circuit, can you name each stage? The first Hadamard layer creates superposition. The CX block is the oracle. The second Hadamard layer and the measurement are the interference and the readout.",
+   "narration": "Here is a question for you. In Simon's circuit, can you name each stage? Let's see. The first Hadamard layer creates superposition. The CX block is the oracle. The second Hadamard layer and the measurement are the interference and the readout. Keep this in mind as we move on to Query Speedups under Promises.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_07_s3",
    "section": "The Universal Recipe",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -643,16 +675,19 @@
     "Total time may exceed a classical method",
     "Query counts alone can mislead"
    ],
-   "narration": "Pause: an algorithm needs one query, but each query costs a million gates. Is it fast? One query is still a million gates of work. The total time may exceed a classical method. So query counts alone can mislead.",
+   "narration": "Let's compare the options. an algorithm needs one query, but each query costs a million gates. Is it fast? Let's work through it together. One query is still a million gates of work. The total time may exceed a classical method. So query counts alone can mislead. The takeaway: Real cost includes the oracle. Our next topic: The Path to Shor and Grover.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_08_s3",
    "section": "Query Speedups under Promises",
-   "durationInSeconds": 20
+   "durationInSeconds": 20,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -717,16 +752,19 @@
     "Shor finds a period under multiplication",
     "Swap Hadamards for a QFT and the idea carries over"
    ],
-   "narration": "Pause: Shor's algorithm finds the period of modular exponentiation. Which Beginner algorithm does that echo? Simon finds a hidden period under XOR. Shor finds one under multiplication. Replace the Hadamards with a Q F T, and the idea carries over.",
+   "narration": "Time to test the idea. Shor's algorithm finds the period of modular exponentiation. Which Beginner algorithm does that echo? Let's check. Simon finds a hidden period under XOR. Shor finds one under multiplication. Replace the Hadamards with a Q F T, and the idea carries over. Next: Evaluating Advantage Claims.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_09_s3",
    "section": "The Path to Shor and Grover",
-   "durationInSeconds": 20
+   "durationInSeconds": 20,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -792,16 +830,19 @@
     "Measured in queries or real time?",
     "On what problem size, and under what promise?"
    ],
-   "narration": "Pause: a company claims its quantum method is a thousand times faster. What do you ask? Faster than which classical method? Measured in queries, or in real time? And on what problem size, under what promise?",
+   "narration": "Try this one yourself. a company claims its quantum method is a thousand times faster. What do you ask? Here is the reasoning. Faster than which classical method? Measured in queries, or in real time? And on what problem size, under what promise? The key point: Queries or runtime? Promise? Best classical baseline? Realistic size?. Now let's pull the whole class together.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_10_s3",
    "section": "Evaluating Advantage Claims",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -848,10 +889,14 @@
     "100 → s₀ = 0;  011 → s₁ ⊕ s₂ = 0",
     "s₁ = s₂ = 1 → s = 011"
    ],
-   "narration": "Quick check: two runs gave zero one one and one zero zero. What is s? One zero zero says s zero is zero. Zero one one says s one equals s two. Since s is non-zero, s is zero one one.",
+   "narration": "Here is your end-of-class challenge. Quick check: two runs gave zero one one and one zero zero. What is s? Let's see. One zero zero says s zero is zero. Zero one one says s one equals s two. Since s is non-zero, s is zero one one. If you reached this answer, well done.",
    "id": "seg_11_s2",
    "section": "Recap",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false,
+   "subheading": "Runs: y = 011 and y = 100.  s = ? (n = 3)"
   },
   {
    "type": "outro",

@@ -1,0 +1,15 @@
+[
+ {
+  "classId": "B4_04",
+  "base": "_render_v23/lectures_workspace/notepad/B4_04_scenes.json",
+  "checks": 7,
+  "skipped": [
+   "seg_02_s3:summary_needs_spoken_form",
+   "seg_03_s3:misconception_needs_review",
+   "seg_04_s3:misconception_needs_review",
+   "seg_05_s3:misconception_needs_review",
+   "seg_05_s3:summary_needs_spoken_form",
+   "seg_08_s2:summary_needs_spoken_form"
+  ]
+ }
+]

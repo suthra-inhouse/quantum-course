@@ -15,6 +15,20 @@
    "durationInSeconds": 16
   },
   {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "H·X·H |+⟩ = ?",
+   "steps": [
+    "H·X·H = Z",
+    "Z|+⟩ = |−⟩"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "narration": "First, a quick question from our previous class. Quick check: what is H X H applied to ket plus? Let's see. First, H X H equals Z. And Z turns ket plus into ket minus."
+  },
+  {
    "type": "comparison",
    "beat": "intuition",
    "sources": [
@@ -120,16 +134,19 @@
     "A later H turns phase into probability",
     "QFT and phase estimation rely on them"
    ],
-   "narration": "Pause: if phase gates leave Z counts unchanged, why use them? They still rotate the state about z. A later Hadamard turns that phase into different probabilities. The quantum Fourier transform and phase estimation rely on exactly this.",
+   "narration": "Let's put that idea to work. If phase gates leave Z counts unchanged, why use them? Let's check. They still rotate the state about z. A later Hadamard turns that phase into different probabilities. The quantum Fourier transform and phase estimation rely on exactly this. Keep this in mind: Rotate about z; Z counts unchanged. Next: The S Gate.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_02_s3",
    "section": "What Phase Gates Do",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "matrix",
@@ -197,16 +214,19 @@
     "S maps X to Y under conjugation",
     "Yes: S is Clifford, so its circuits stay easy to simulate"
    ],
-   "narration": "Pause: is S a Clifford gate? Clifford gates map Pauli operators to Pauli operators. S maps X to Y in this way. So yes, S is a Clifford gate, and circuits built from it stay classically simulable.",
+   "narration": "Weigh these two against each other. Is S a Clifford gate? Here is the reasoning. Clifford gates map Pauli operators to Pauli operators. S maps X to Y in this way. So yes, S is a Clifford gate, and circuits built from it stay classically simulable. Next up: The T Gate.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_03_s3",
    "section": "The S Gate",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "matrix",
@@ -275,16 +295,19 @@
     "Total: 270°",
     "270° ÷ 45° = 6 T gates"
    ],
-   "narration": "Pause: how many T gates equal S followed by Z? S is ninety degrees and Z is one hundred eighty. Together that is two hundred seventy degrees. Dividing by forty-five gives six T gates.",
+   "narration": "Let's do a short calculation. How many T gates equal S followed by Z? Let's see. S is ninety degrees and Z is one hundred eighty. Together that is two hundred seventy degrees. Dividing by forty-five gives six T gates. If your answer was different, look for the step where it changed. Keep this in mind as we move on to Undoing Phase Gates.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_04_s3",
    "section": "The T Gate",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -338,16 +361,19 @@
     "Apply S†, then H",
     "Then measure in Z"
    ],
-   "narration": "Pause: where have we already used S dagger? In measuring the Y basis. We apply S dagger, and then H. Then we measure in Z as usual.",
+   "narration": "Let's check that this idea is clear. Where have we already used S dagger? Let's work through it together. In measuring the Y basis. We apply S dagger, and then H. Then we measure in Z as usual. Our next topic: T and Universality.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_05_s3",
    "section": "Undoing Phase Gates",
-   "durationInSeconds": 14
+   "durationInSeconds": 14,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -409,16 +435,19 @@
     "B needs ten times more",
     "Prefer circuit A"
    ],
-   "narration": "Pause: two circuits do the same task, one with forty T gates and one with four hundred. Which do you prefer? T gates dominate the cost. Circuit B needs ten times more of them. So circuit A is the better choice.",
+   "narration": "Weigh these two against each other. two circuits do the same task, one with forty T gates and one with four hundred. Which do you prefer? Let's check. T gates dominate the cost. Circuit B needs ten times more of them. So circuit A is the better choice. Keep this in mind: Clifford-only circuits are classically simulable. Next: Rotation Gates.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_06_s3",
    "section": "T and Universality",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -475,16 +504,19 @@
     "A classical computer optimises them",
     "The circuit becomes a trainable model"
    ],
-   "narration": "Pause: why do algorithms like V Q E and Q A O A rely on rotation gates? Their angles can be tuned. A classical computer optimises those angles. So a fixed circuit becomes a trainable model.",
+   "narration": "Say it in your own words before the reveal. Why do algorithms like V Q E and Q A O A rely on rotation gates? Here is the reasoning. Their angles can be tuned. A classical computer optimises those angles. So a fixed circuit becomes a trainable model. The key point: The angle is a continuous parameter. Next up: Ry Sets Probabilities.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_07_s3",
    "section": "Rotation Gates",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "bloch",
@@ -538,16 +570,19 @@
     "Ry(π/2)|0⟩ = |+⟩",
     "Ry(π)|0⟩ = |1⟩"
    ],
-   "narration": "Pause: what do angles zero, pi over two and pi give? An angle of zero leaves ket zero. Pi over two tilts it to ket plus. And pi tilts it all the way to ket one.",
+   "narration": "Before I show you, make a prediction. What do angles zero, pi over two and pi give? Let's see. An angle of zero leaves ket zero. Pi over two tilts it to ket plus. And pi tilts it all the way to ket one. If you reached this answer, well done. Keep this in mind as we move on to Rz Sets Phase.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_08_s3",
    "section": "Ry Sets Probabilities",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -611,16 +646,19 @@
     "Z counts are unchanged",
     "It matters only before a basis change"
    ],
-   "narration": "Pause: what does a Z measurement show right after R z? R z changes only the phase. So the Z counts are unchanged. It matters only when a basis change or interference follows.",
+   "narration": "Here is a prediction for you to make. What does a Z measurement show right after R z? Let's work through it together. R z changes only the phase. So the Z counts are unchanged. It matters only when a basis change or interference follows. If your answer was different, look for the step where it changed. The takeaway: Often virtual and free on hardware. Our next topic: Rx Rotates About x.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_09_s3",
    "section": "Rz Sets Phase",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "bloch",
@@ -682,16 +720,19 @@
     "Its size: 1/√2",
     "P(1) = 0.5"
    ],
-   "narration": "Pause: after R x of pi over two on ket zero, what is the chance of one? The ket one amplitude is minus i times sin of pi over four. Its size is one over root two. So the probability is one half.",
+   "narration": "Here is a calculation to try. After R x of pi over two on ket zero, what is the chance of one? Let's check. The ket one amplitude is minus i times sin of pi over four. Its size is one over root two. So the probability is one half. If you got that, nicely done. Keep this in mind: Native driven rotation on hardware. Next: Angles as Trainable Weights.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_10_s3",
    "section": "Rx Rotates About x",
-   "durationInSeconds": 22
+   "durationInSeconds": 22,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "code_snippet",
@@ -749,16 +790,19 @@
     "Each new angle just plugs in",
     "Optimisation loops run much faster"
    ],
-   "narration": "Pause: why bind new values instead of building a new circuit each time? The circuit is compiled only once. Each new angle simply plugs in. So optimisation loops with thousands of runs go much faster.",
+   "narration": "Try to put this in your own words. Why bind new values instead of building a new circuit each time? Here is the reasoning. The circuit is compiled only once. Each new angle simply plugs in. So optimisation loops with thousands of runs go much faster. The key point: Angles become parameters tuned by a classical optimiser. Time to review what we covered.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_11_s3",
    "section": "Angles as Trainable Weights",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -805,10 +849,14 @@
     "sin²(θ/2) = 0.5 → θ/2 = π/4",
     "θ = π/2"
    ],
-   "narration": "Quick check: which R y angle gives a fifty percent chance of one? We need sin squared of half theta to be one half, so half theta is pi over four. Therefore theta is pi over two.",
+   "narration": "One last challenge before we finish. Quick check: which R y angle gives a fifty percent chance of one? Let's see. We need sin squared of half theta to be one half, so half theta is pi over four. Therefore theta is pi over two. If that matches your answer, great.",
    "id": "seg_12_s2",
    "section": "Recap",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false,
+   "subheading": "Ry(θ)|0⟩ with P(1) = 0.5:  θ = ?"
   },
   {
    "type": "outro",

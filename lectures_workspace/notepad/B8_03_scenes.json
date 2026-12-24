@@ -15,6 +15,20 @@
    "durationInSeconds": 14
   },
   {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "00: 400, 01: 100, 10: 100, 11: 400.  ⟨Z⊗Z⟩ = ?",
+   "steps": [
+    "Even: 800, odd: 200",
+    "(800 − 200)/1000 = 0.6"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "narration": "Before we start, a quick look back at last class. Quick check: counts of four hundred, one hundred, one hundred and four hundred. What is Z Z? Let's check. Even parity gives eight hundred, odd gives two hundred. So Z Z is six hundred over a thousand, zero point six."
+  },
+  {
    "type": "comparison",
    "beat": "intuition",
    "sources": [
@@ -132,16 +146,19 @@
     "|110⟩: both controls 1, becomes |111⟩",
     "Result: (|100⟩ + |111⟩)/√2"
    ],
-   "narration": "Pause: what does a Toffoli do to one zero zero plus one one zero, over root two? In one zero zero, the second control is zero, so nothing changes. In one one zero, both controls are one, so it becomes one one one. The result is one zero zero plus one one one.",
+   "narration": "Let's put that idea to work. What does a Toffoli do to one zero zero plus one one zero, over root two? Here is the reasoning. In one zero zero, the second control is zero, so nothing changes. In one one zero, both controls are one, so it becomes one one one. The result is one zero zero plus one one one. The key point: Flips the target only if both controls are 1. Next up: A Reversible AND.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_02_s3",
    "section": "The Toffoli Gate",
-   "durationInSeconds": 26
+   "durationInSeconds": 26,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -200,16 +217,19 @@
     "X on both inputs, Toffoli, X on the target",
     "Then undo the input X gates"
    ],
-   "narration": "Pause: how could we build OR using a Toffoli? A OR b equals NOT of, NOT a AND NOT b. So apply X to both inputs, apply the Toffoli, then X on the target. Finally undo the input X gates. This is why Toffolis can build any Boolean function.",
+   "narration": "Time to test the idea. How could we build OR using a Toffoli? Let's see. A OR b equals NOT of, NOT a AND NOT b. So apply X to both inputs, apply the Toffoli, then X on the target. Finally undo the input X gates. This is why Toffolis can build any Boolean function. Keep this in mind as we move on to What a Toffoli Costs.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_03_s3",
    "section": "A Reversible AND",
-   "durationInSeconds": 25
+   "durationInSeconds": 25,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "bar_chart",
@@ -278,16 +298,19 @@
     "T-count: 10 × 7 = 70",
     "Far more than the circuit diagram suggests"
    ],
-   "narration": "Pause: an oracle contains ten Toffoli gates. What does it really cost? Ten times six gives sixty CNOTs. Ten times seven gives a T-count of seventy. That is far more than the tidy circuit diagram suggests.",
+   "narration": "Work this one out yourself first. an oracle contains ten Toffoli gates. What does it really cost? Let's work through it together. Ten times six gives sixty CNOTs. Ten times seven gives a T-count of seventy. That is far more than the tidy circuit diagram suggests. If you got that, nicely done. Our next topic: Multi-Controlled Gates.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_04_s3",
    "section": "What a Toffoli Costs",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -352,16 +375,19 @@
     "Reduce controls if the logic allows",
     "Reuse ancillas to cut depth"
    ],
-   "narration": "Pause: your oracle needs a gate with six controls. What would you advise? Remember that cost grows with every control. Reduce the number of controls if the logic allows. And reuse ancilla qubits to cut the depth.",
+   "narration": "Let's check that this idea is clear. your oracle needs a gate with six controls. What would you advise? Let's check. Remember that cost grows with every control. Reduce the number of controls if the logic allows. And reuse ancilla qubits to cut the depth. Keep this in mind: MCX flips the target when all controls are 1. Next: Eigenstates of the Target Gate.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_05_s3",
    "section": "Multi-Controlled Gates",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -421,16 +447,19 @@
     "|1⟩ is not a multiple of |0⟩",
     "No: X changes the state itself"
    ],
-   "narration": "Pause: is ket zero an eigenstate of X? X turns ket zero into ket one. Ket one is not just ket zero times a phase. So no, X changes the state itself, and no kickback happens.",
+   "narration": "Here is a prediction for you to make. Is ket zero an eigenstate of X? Here is the reasoning. X turns ket zero into ket one. Ket one is not just ket zero times a phase. So no, X changes the state itself, and no kickback happens. If that matches your answer, great. Next up: The Phase Moves to the Control.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_06_s3",
    "section": "Eigenstates of the Target Gate",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -489,16 +518,19 @@
     "Control becomes (|0⟩ + e^(iπ/4)|1⟩)/√2",
     "Target stays |1⟩"
    ],
-   "narration": "Pause: what happens with controlled-T, the target in ket one and the control in ket plus? T multiplies ket one by e to the i pi over four. So the control picks up that relative phase. The target stays ket one.",
+   "narration": "Let's see if you can predict the result. What happens with controlled-T, the target in ket one and the control in ket plus? Let's see. T multiplies ket one by e to the i pi over four. So the control picks up that relative phase. The target stays ket one. If you reached this answer, well done. So, remember: The target is unchanged.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_07_s3",
    "section": "The Phase Moves to the Control",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "circuit",
@@ -588,16 +620,19 @@
     "The control changed from |+⟩ to |−⟩",
     "In the X basis, control and target swap roles"
    ],
-   "narration": "Pause: which qubit did the CNOT actually change? The target stayed ket minus. The control changed from ket plus to ket minus. In the X basis, control and target swap their roles.",
+   "narration": "Try to put this in your own words. Which qubit did the CNOT actually change? Let's work through it together. The target stayed ket minus. The control changed from ket plus to ket minus. In the X basis, control and target swap their roles. Our next topic: Reading Out the Phase.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_08_s3",
    "section": "CNOT with Target |−⟩",
-   "durationInSeconds": 16
+   "durationInSeconds": 16,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -663,16 +698,19 @@
     "Use many controlled-U gates",
     "Then an inverse QFT: phase estimation"
    ],
-   "narration": "Pause: what if the phase is neither zero nor pi? A Hadamard alone then gives only a biased coin. Instead we use many controlled-U gates. And then an inverse Q F T, which is phase estimation.",
+   "narration": "Let's put that idea to work. What if the phase is neither zero nor pi? Let's check. A Hadamard alone then gives only a biased coin. Instead we use many controlled-U gates. And then an inverse Q F T, which is phase estimation. Next: Why Kickback Matters.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_09_s3",
    "section": "Reading Out the Phase",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -736,16 +774,19 @@
     "An X-based oracle then gives ±1 phases",
     "Kickback writes the answer on the input qubits"
    ],
-   "narration": "Pause: why does Deutsch–Jozsa prepare its helper qubit in ket minus? Ket minus is an eigenstate of X. So an X-based oracle produces plus or minus one phases. Kickback then writes the answer onto the input qubits.",
+   "narration": "Here is a circuit question. Why does Deutsch–Jozsa prepare its helper qubit in ket minus? Here is the reasoning. Ket minus is an eigenstate of X. So an X-based oracle produces plus or minus one phases. Kickback then writes the answer onto the input qubits. If you chose something else, compare your reasoning with these steps. The key point: Behind Deutsch–Jozsa, Bernstein–Vazirani, phase estimation and Shor. Now let's pull the whole class together.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_10_s3",
    "section": "Why Kickback Matters",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -792,10 +833,50 @@
     "Eigenvalue +1: no sign kicked back",
     "Control stays |+⟩, so H gives 0"
    ],
-   "narration": "Quick check: now the target is ket plus instead of ket minus. What does the control read? X leaves ket plus unchanged, with eigenvalue plus one. So no sign is kicked back, and the control reads zero.",
+   "narration": "Here is your end-of-class challenge. Quick check: now the target is ket plus instead of ket minus. What does the control read? Let's see. X leaves ket plus unchanged, with eigenvalue plus one. So no sign is kicked back, and the control reads zero. If that matches your answer, great.",
    "id": "seg_11_s2",
    "section": "Recap",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false,
+   "subheading": "|+⟩|+⟩ → CNOT → H on control → ?"
+  },
+  {
+   "id": "module_revision",
+   "type": "module_revision",
+   "section": "Module Revision",
+   "heading": "B8 Module Revision",
+   "subheading": "Two-Qubit Gates, Observables & Multi-Qubit States",
+   "revisionItems": [
+    {
+     "question": "CNOT · (|0⟩ + |1⟩)/√2 ⊗ |1⟩ = ?",
+     "answer": "Result: (|01⟩ + |10⟩)/√2 = |Ψ⁺⟩",
+     "steps": [
+      "|01⟩ → |01⟩, |11⟩ → |10⟩",
+      "Result: (|01⟩ + |10⟩)/√2 = |Ψ⁺⟩"
+     ]
+    },
+    {
+     "question": "00: 400, 01: 100, 10: 100, 11: 400.  ⟨Z⊗Z⟩ = ?",
+     "answer": "(800 − 200)/1000 = 0.6",
+     "steps": [
+      "Even: 800, odd: 200",
+      "(800 − 200)/1000 = 0.6"
+     ]
+    },
+    {
+     "question": "|+⟩|+⟩ → CNOT → H on control → ?",
+     "answer": "Control stays |+⟩, so H gives 0",
+     "steps": [
+      "Eigenvalue +1: no sign kicked back",
+      "Control stays |+⟩, so H gives 0"
+     ]
+    }
+   ],
+   "thinkSeconds": 30,
+   "invitePause": true,
+   "narration": "That completes this module. Before the next one, here are 3 revision questions, one from each class. Pause the video and answer them all, then play on to check. Question 1: Result: (|01⟩ + |10⟩)/√2 = |Ψ⁺⟩. Question 2: (800 − 200)/1000 = 0.6. Question 3: Control stays |+⟩, so H gives 0."
   },
   {
    "type": "outro",

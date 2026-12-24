@@ -1,0 +1,127 @@
+{
+ "classId": "B3_01",
+ "checks": [
+  {
+   "check": "media",
+   "ok": true,
+   "detail": "{'duration': 895.77, 'video': ('h264', 1920, 1080, 30.0), 'audio': ('aac', 48000)}"
+  },
+  {
+   "check": "duration",
+   "ok": true,
+   "detail": "895.8 s vs cues 895.8 s"
+  },
+  {
+   "check": "voice = sentence list",
+   "ok": true,
+   "detail": "149 cues, 149 sentences"
+  },
+  {
+   "check": "captions = voice cues",
+   "ok": true,
+   "detail": "149 captions, 149 cues"
+  },
+  {
+   "check": "coverage",
+   "ok": true,
+   "detail": "10 planned interactions; missing []"
+  },
+  {
+   "check": "holds",
+   "ok": true,
+   "detail": "10 holds as planned"
+  },
+  {
+   "check": "question card during hold",
+   "ok": true,
+   "detail": "31 scenes planned; without card []"
+  },
+  {
+   "check": "presenter E1 track",
+   "ok": true,
+   "detail": "894.63 s vs 895.8 s"
+  },
+  {
+   "check": "wording",
+   "ok": true,
+   "detail": "banned []; forbidden headings []"
+  }
+ ],
+ "problems": [],
+ "durationSeconds": 895.8,
+ "interactions": 10,
+ "holds": [
+  {
+   "sceneId": "warmup_recall",
+   "plannedSeconds": 8.0,
+   "measuredSeconds": 8.0,
+   "afterSentence": 1,
+   "question": "with p one half and two thousand five hundred shots, what is the standard error?"
+  },
+  {
+   "sceneId": "seg_02_s3",
+   "plannedSeconds": 10.0,
+   "measuredSeconds": 10.0,
+   "afterSentence": 1,
+   "question": "quency of electromagnetic radiation, what happens to the energy of each quantum?"
+  },
+  {
+   "sceneId": "seg_03_s3",
+   "plannedSeconds": 10.0,
+   "measuredSeconds": 10.0,
+   "afterSentence": 3,
+   "question": "Which one ejects electrons: dim blue or intense red?"
+  },
+  {
+   "sceneId": "seg_04_s3",
+   "plannedSeconds": 12.0,
+   "measuredSeconds": 12.0,
+   "afterSentence": 2,
+   "question": "Take your time, and pause the video if you need to."
+  },
+  {
+   "sceneId": "seg_05_s3",
+   "plannedSeconds": 12.0,
+   "measuredSeconds": 12.0,
+   "afterSentence": 1,
+   "question": "hat happens if detectors record exactly which slit each particle passes through?"
+  },
+  {
+   "sceneId": "seg_06_s3",
+   "plannedSeconds": 8.0,
+   "measuredSeconds": 8.0,
+   "afterSentence": 2,
+   "question": "Is that claim correct?"
+  },
+  {
+   "sceneId": "seg_07_s3",
+   "plannedSeconds": 10.0,
+   "measuredSeconds": 10.0,
+   "afterSentence": 1,
+   "question": "ntrast: what would ordinary classical probabilities predict for these two paths?"
+  },
+  {
+   "sceneId": "seg_08_s3",
+   "plannedSeconds": 10.0,
+   "measuredSeconds": 10.0,
+   "afterSentence": 1,
+   "question": "hysical sense does the Hadamard gate act just like a double-slit interferometer?"
+  },
+  {
+   "sceneId": "seg_09_s3",
+   "plannedSeconds": 8.0,
+   "measuredSeconds": 8.0,
+   "afterSentence": 2,
+   "question": "Is that single result useful?"
+  },
+  {
+   "sceneId": "seg_10_s2",
+   "plannedSeconds": 15.0,
+   "measuredSeconds": 15.0,
+   "afterSentence": 2,
+   "question": "What is the probability?"
+  }
+ ],
+ "stills": "output/redesign_24-12-26/stills/B3_01/ (10 mid-hold frames)",
+ "passed": true
+}

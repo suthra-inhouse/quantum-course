@@ -15,6 +15,20 @@
    "durationInSeconds": 17
   },
   {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "100 two-qubit gates, ε = 1%:  P ≈ ?",
+   "steps": [
+    "0.99¹⁰⁰",
+    "≈ 0.37"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "narration": "Before we start, a quick look back at last class. Quick check: a hundred two-qubit gates, each with one percent error. What is the rough success probability? Let's check. Zero point nine nine to the hundred. That is only about thirty-seven percent."
+  },
+  {
    "type": "comparison",
    "beat": "intuition",
    "sources": [
@@ -126,16 +140,19 @@
     "Lowest energy = lowest cost",
     "Ground state = cheapest route"
    ],
-   "narration": "Pause: if each candidate is a delivery route, what does the ground state represent? The energy of each state equals that route's cost. The lowest energy is the lowest cost. So the ground state is the cheapest route.",
+   "narration": "Try this one yourself. If each candidate is a delivery route, what does the ground state represent? Let's see. The energy of each state equals that route's cost. The lowest energy is the lowest cost. So the ground state is the cheapest route. If that matches your answer, great. So, remember: Build H with energies C(x). Keep this in mind as we move on to The Ising Model.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_02_s3",
    "section": "Ground States Encode Answers",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -194,16 +211,19 @@
     "QUBO maps directly onto Ising",
     "Then onto annealers or QAOA"
    ],
-   "narration": "Pause: how does a real business problem reach a quantum device? It is first written as a binary optimisation, a QUBO. QUBO maps directly onto an Ising model. That model then runs on annealers, or inspires QAOA.",
+   "narration": "Let's check that this idea is clear. How does a real business problem reach a quantum device? Let's work through it together. It is first written as a binary optimisation, a QUBO. QUBO maps directly onto an Ising model. That model then runs on annealers, or inspires QAOA. The takeaway: J > 0: spins differ; J < 0: spins align.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_03_s3",
    "section": "The Ising Model",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -268,16 +288,19 @@
     "Aligned spins have energy −1",
     "Ground states: |00⟩ and |11⟩"
    ],
-   "narration": "Pause: flip the sign, so H is minus Z one Z two. Which states are lowest now? The coupling is negative, so spins prefer to align. Aligned spins have energy minus one. So the ground states are zero zero and one one.",
+   "narration": "Let's see if you can predict the result. flip the sign, so H is minus Z one Z two. Which states are lowest now? Let's check. The coupling is negative, so spins prefer to align. Aligned spins have energy minus one. So the ground states are zero zero and one one. If your answer was different, look for the step where it changed. Keep this in mind: Encodes 'put two items in different groups'. Next: Adiabatic Evolution.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_04_s3",
    "section": "Worked Example: H = Z₁Z₂",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -336,16 +359,19 @@
     "The final state is not the ground state",
     "We get a wrong or suboptimal answer"
    ],
-   "narration": "Pause: what happens if we turn the dial too quickly? The system may jump into a higher-energy state. Then the final state is not the ground state. And the measured answer is wrong, or merely suboptimal.",
+   "narration": "Before I show you, make a prediction. What happens if we turn the dial too quickly? Here is the reasoning. The system may jump into a higher-energy state. Then the final state is not the ground state. And the measured answer is wrong, or merely suboptimal. If you got that, nicely done. Next up: The Energy Gap.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_05_s3",
    "section": "Adiabatic Evolution",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -403,16 +429,19 @@
     "Halving Δ multiplies 1/Δ² by 4",
     "Four times longer: no magic NP-hard solver"
    ],
-   "narration": "Pause: if the minimum gap halves, what happens to the run time? It scales like one over delta squared. Halving delta multiplies that by four. So the run takes four times longer, which is why annealing is no magic NP-hard solver.",
+   "narration": "Let's do a short calculation. If the minimum gap halves, what happens to the run time? Let's see. It scales like one over delta squared. Halving delta multiplies that by four. So the run takes four times longer, which is why annealing is no magic NP-hard solver. If you chose something else, compare your reasoning with these steps. So, remember: Tiny gaps make hard instances; not a general NP-hard solver. Keep this in mind as we move on to Quantum Parallelism.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_06_s3",
    "section": "The Energy Gap",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -471,16 +500,19 @@
     "But the values are hidden in amplitudes",
     "Reading them is the hard part"
    ],
-   "narration": "Pause: did that one call really compute all four answers? In a sense yes, f was evaluated on every input. But the values are hidden inside amplitudes. Getting them out is the hard part.",
+   "narration": "Work this one out yourself first. Did that one call really compute all four answers? Let's work through it together. In a sense yes, f was evaluated on every input. But the values are hidden inside amplitudes. Getting them out is the hard part. If that matches your answer, great. The takeaway: Results sit in amplitudes. Our next topic: Measurement Reveals One Pair.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_07_s3",
    "section": "Quantum Parallelism",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "measurement",
@@ -554,16 +586,19 @@
     "But measurement returns one random input",
     "Without interference: no better than guessing"
    ],
-   "narration": "Pause: an article says a quantum computer checks a million passwords at once. What is missing? One call does touch every input. But measurement returns just one random input. Without interference, that is no better than guessing.",
+   "narration": "Time to test the idea. an article says a quantum computer checks a million passwords at once. What is missing? Let's check. One call does touch every input. But measurement returns just one random input. Without interference, that is no better than guessing. Keep this in mind: Measuring gives one random x and f(x). Next: Interference Extracts Global Properties.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_08_s3",
    "section": "Measurement Reveals One Pair",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -625,16 +660,19 @@
     "More gates, such as Hadamards or a QFT",
     "Then measure the global property"
    ],
-   "narration": "Pause: in a real algorithm, what comes right after the oracle call? Not an immediate measurement. Instead, more gates, such as Hadamards or a Q F T, make amplitudes interfere. Only then do we measure the global property.",
+   "narration": "Try this one yourself. In a real algorithm, what comes right after the oracle call? Here is the reasoning. Not an immediate measurement. Instead, more gates, such as Hadamards or a Q F T, make amplitudes interfere. Only then do we measure the global property. Next up: The Right Mental Model.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_09_s3",
    "section": "Interference Extracts Global Properties",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -698,16 +736,19 @@
     "What global property does it reveal?",
     "No clear answer: be sceptical"
    ],
-   "narration": "Pause: someone proposes a new quantum application. What two questions should you ask? Where is the interference? And what global property does it reveal? If there is no clear answer, be sceptical.",
+   "narration": "Let's check that this idea is clear. someone proposes a new quantum application. What two questions should you ask? Let's see. Where is the interference? And what global property does it reveal? If there is no clear answer, be sceptical. Now let's pull the whole class together.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_10_s3",
    "section": "The Right Mental Model",
-   "durationInSeconds": 16
+   "durationInSeconds": 16,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -753,10 +794,50 @@
     "|10⟩: energy −1 + 1 = 0",
     "|01⟩: energy −1 − 1 = −2, lowest"
    ],
-   "narration": "Quick check: add a local field, so H is Z one Z two minus Z one. Which state is lowest? For one zero, the energy is minus one plus one, zero. For zero one, it is minus one minus one, minus two. So zero one is the unique ground state.",
+   "narration": "Here is your end-of-class challenge. Quick check: add a local field, so H is Z one Z two minus Z one. Which state is lowest? Let's work through it together. For one zero, the energy is minus one plus one, zero. For zero one, it is minus one minus one, minus two. So zero one is the unique ground state. If you chose something else, compare your reasoning with these steps.",
    "id": "seg_11_s2",
    "section": "Recap",
-   "durationInSeconds": 25
+   "durationInSeconds": 25,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false,
+   "subheading": "H = Z₁Z₂ − Z₁:  which state is lowest?"
+  },
+  {
+   "id": "module_revision",
+   "type": "module_revision",
+   "section": "Module Revision",
+   "heading": "B9 Module Revision",
+   "subheading": "Universal Gates & the Quantum Circuit Model",
+   "revisionItems": [
+    {
+     "question": "H on q0, then CNOT, then Z on q1:  U = ?",
+     "answer": "U = (I ⊗ Z) · CNOT · (H ⊗ I)",
+     "steps": [
+      "Time: (H ⊗ I), CNOT, (I ⊗ Z)",
+      "U = (I ⊗ Z) · CNOT · (H ⊗ I)"
+     ]
+    },
+    {
+     "question": "100 two-qubit gates, ε = 1%:  P ≈ ?",
+     "answer": "≈ 0.37",
+     "steps": [
+      "0.99¹⁰⁰",
+      "≈ 0.37"
+     ]
+    },
+    {
+     "question": "H = Z₁Z₂ − Z₁:  which state is lowest?",
+     "answer": "|01⟩: energy −1 − 1 = −2, lowest",
+     "steps": [
+      "|10⟩: energy −1 + 1 = 0",
+      "|01⟩: energy −1 − 1 = −2, lowest"
+     ]
+    }
+   ],
+   "thinkSeconds": 30,
+   "invitePause": true,
+   "narration": "That completes this module. Before the next one, here are 3 revision questions, one from each class. Pause the video and answer them all, then play on to check. Question 1: U = (I ⊗ Z) · CNOT · (H ⊗ I). Question 2: ≈ 0.37. Question 3: |01⟩: energy −1 − 1 = −2, lowest."
   },
   {
    "type": "outro",

@@ -15,6 +15,20 @@
    "durationInSeconds": 18
   },
   {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "0.8|0⟩ − 0.6i|1⟩:  ones in 1000 shots?",
+   "steps": [
+    "P(1) = |−0.6i|² = 0.36",
+    "Expected ones ≈ 360"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "narration": "Let us warm up with one question from last class. Quick check: for zero point eight ket zero minus zero point six i ket one, how many ones in a thousand shots? Let's work through it together. The magnitude squared is zero point three six. So expect about three hundred sixty ones."
+  },
+  {
    "type": "comparison",
    "beat": "intuition",
    "sources": [
@@ -128,16 +142,19 @@
     "1·8 + 0·4 + 1·2 + 1·1",
     "= 11"
    ],
-   "narration": "Pause: what number is one zero one one? Use the positions eight, four, two and one. That gives eight, plus zero, plus two, plus one. The answer is eleven.",
+   "narration": "Try this one yourself. What number is one zero one one? Let's check. Use the positions eight, four, two and one. That gives eight, plus zero, plus two, plus one. The answer is eleven. Keep this in mind: Each position is a power of two. Next: Basic Logic Gates.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_02_s3",
    "section": "Binary Numbers",
-   "durationInSeconds": 15
+   "durationInSeconds": 15,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "matrix",
@@ -226,16 +243,19 @@
     "OR: at least one is 1, so 1",
     "They differ only on this row"
    ],
-   "narration": "Pause: what are XOR and OR of one and one? The inputs are equal, so XOR gives zero. At least one is one, so OR gives one. This is the only row where they differ.",
+   "narration": "Let's check that this idea is clear. What are XOR and OR of one and one? Here is the reasoning. The inputs are equal, so XOR gives zero. At least one is one, so OR gives one. This is the only row where they differ. If you chose something else, compare your reasoning with these steps. Next up: NAND Builds Everything.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_03_s3",
    "section": "Basic Logic Gates",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -299,16 +319,19 @@
     "That is (NOT A) NAND (NOT B)",
     "= (A NAND A) NAND (B NAND B)"
    ],
-   "narration": "Pause: how could you build OR from NAND gates alone? A or B equals NOT of, NOT A and NOT B. That is NOT A, NAND, NOT B. And each NOT is a NAND with itself, so three NAND gates do the job.",
+   "narration": "One quick question before we continue. How could you build OR from NAND gates alone? Let's see. A or B equals NOT of, NOT A and NOT B. That is NOT A, NAND, NOT B. And each NOT is a NAND with itself, so three NAND gates do the job. So, remember: Any Boolean function from NAND alone. Keep this in mind as we move on to Adding with Logic.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_04_s3",
    "section": "NAND Builds Everything",
-   "durationInSeconds": 22
+   "durationInSeconds": 22,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -370,16 +393,19 @@
     "Carry: 1 AND 1 = 1",
     "Result: carry 1, sum 0 = 10₂ = 2 ✓"
    ],
-   "narration": "Pause: what does a half adder give for one plus one? The sum bit is one XOR one, which is zero. The carry bit is one AND one, which is one. So the result is one zero in binary: two, as it should be.",
+   "narration": "Before I show you, make a prediction. What does a half adder give for one plus one? Let's work through it together. The sum bit is one XOR one, which is zero. The carry bit is one AND one, which is one. So the result is one zero in binary: two, as it should be. If you reached this answer, well done. The takeaway: Full adders chain to add long numbers. Our next topic: The Problem with Irreversible Gates.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_05_s3",
    "section": "Adding with Logic",
-   "durationInSeconds": 22
+   "durationInSeconds": 22,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -441,16 +467,19 @@
     "Different inputs give different outputs",
     "Yes: applying NOT again undoes it"
    ],
-   "narration": "Pause: is the NOT gate reversible? It sends zero to one and one to zero. Different inputs always give different outputs. So yes, and applying NOT again undoes it.",
+   "narration": "Weigh these two against each other. Is the NOT gate reversible? Let's check. It sends zero to one and one to zero. Different inputs always give different outputs. So yes, and applying NOT again undoes it. Keep this in mind: AND maps (0,1) and (1,0) to 0. Next: Reversible XOR: the CNOT.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_06_s3",
    "section": "The Problem with Irreversible Gates",
-   "durationInSeconds": 15
+   "durationInSeconds": 15,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "matrix",
@@ -537,16 +566,19 @@
     "Second: (1, 1) → (1, 0)",
     "Back to the start: CNOT undoes itself"
    ],
-   "narration": "Pause: what happens if we apply CNOT twice to one, zero? The first application gives one, one. The second gives one, zero again. We are back at the start: CNOT undoes itself.",
+   "narration": "Here is a circuit question. What happens if we apply CNOT twice to one, zero? Here is the reasoning. The first application gives one, one. The second gives one, zero again. We are back at the start: CNOT undoes itself. If you got that, nicely done. Next up: The Toffoli Gate.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_07_s3",
    "section": "Reversible XOR: the CNOT",
-   "durationInSeconds": 16
+   "durationInSeconds": 16,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -610,16 +642,19 @@
     "So the target flips: 1 → 0",
     "Output: (1, 1, 0)"
    ],
-   "narration": "Pause: what does a Toffoli do to one, one, one? Both controls are one. So the target flips from one to zero. The output is one, one, zero.",
+   "narration": "Let's read a circuit. What does a Toffoli do to one, one, one? Let's see. Both controls are one. So the target flips from one to zero. The output is one, one, zero. If you chose something else, compare your reasoning with these steps. So, remember: Builds any reversible logic; about 6 CNOTs on hardware. Keep this in mind as we move on to Ancillas and Uncomputation.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_08_s3",
    "section": "The Toffoli Gate",
-   "durationInSeconds": 14
+   "durationInSeconds": 14,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -683,16 +718,19 @@
     "Apply that Toffoli again after use",
     "Toffoli undoes itself, so a returns to 0"
    ],
-   "narration": "Pause: in our example, how do we reset the ancilla after using it? Its value came from the first Toffoli. So apply that same Toffoli again, after the output is computed. Since Toffoli undoes itself, the ancilla returns to zero.",
+   "narration": "Weigh these two against each other. In our example, how do we reset the ancilla after using it? Let's work through it together. Its value came from the first Toffoli. So apply that same Toffoli again, after the output is computed. Since Toffoli undoes itself, the ancilla returns to zero. The takeaway: Ancillas start at 0 and hold temporary results. Let's bring everything from this class together.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_09_s3",
    "section": "Ancillas and Uncomputation",
-   "durationInSeconds": 20
+   "durationInSeconds": 20,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -740,10 +778,14 @@
     "ab = 1 × 0 = 0",
     "Target unchanged: (1, 0, 1)"
    ],
-   "narration": "Quick check: what does a Toffoli do to one, zero, one? The product of the controls is one times zero, which is zero. So the target is unchanged, and the output is one, zero, one.",
+   "narration": "Let's finish with a challenge that uses today's ideas. Quick check: what does a Toffoli do to one, zero, one? Let's check. The product of the controls is one times zero, which is zero. So the target is unchanged, and the output is one, zero, one. If you reached this answer, well done.",
    "id": "seg_10_s2",
    "section": "Recap",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false,
+   "subheading": "Toffoli on (1, 0, 1) = ?"
   },
   {
    "type": "outro",

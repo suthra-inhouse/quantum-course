@@ -1,0 +1,127 @@
+{
+ "classId": "B1_03",
+ "checks": [
+  {
+   "check": "media",
+   "ok": true,
+   "detail": "{'duration': 912.0, 'video': ('h264', 1920, 1080, 30.0), 'audio': ('aac', 48000)}"
+  },
+  {
+   "check": "duration",
+   "ok": true,
+   "detail": "912.0 s vs cues 912.0 s"
+  },
+  {
+   "check": "voice = sentence list",
+   "ok": true,
+   "detail": "149 cues, 149 sentences"
+  },
+  {
+   "check": "captions = voice cues",
+   "ok": true,
+   "detail": "149 captions, 149 cues"
+  },
+  {
+   "check": "coverage",
+   "ok": true,
+   "detail": "10 planned interactions; missing []"
+  },
+  {
+   "check": "holds",
+   "ok": true,
+   "detail": "10 holds as planned"
+  },
+  {
+   "check": "question card during hold",
+   "ok": true,
+   "detail": "31 scenes planned; without card []"
+  },
+  {
+   "check": "presenter E1 track",
+   "ok": true,
+   "detail": "910.87 s vs 912.0 s"
+  },
+  {
+   "check": "wording",
+   "ok": true,
+   "detail": "banned []; forbidden headings []"
+  }
+ ],
+ "problems": [],
+ "durationSeconds": 912.0,
+ "interactions": 10,
+ "holds": [
+  {
+   "sceneId": "warmup_recall",
+   "plannedSeconds": 8.0,
+   "measuredSeconds": 8.0,
+   "afterSentence": 1,
+   "question": "Can you normalise the vector one, i?"
+  },
+  {
+   "sceneId": "seg_02_s3",
+   "plannedSeconds": 20.0,
+   "measuredSeconds": 20.0,
+   "afterSentence": 2,
+   "question": "Take your time, and pause the video if you need to."
+  },
+  {
+   "sceneId": "seg_03_s3",
+   "plannedSeconds": 10.0,
+   "measuredSeconds": 10.0,
+   "afterSentence": 1,
+   "question": "closely at the matrix: what does the Hadamard gate H do when applied to ket one?"
+  },
+  {
+   "sceneId": "seg_04_s3",
+   "plannedSeconds": 8.0,
+   "measuredSeconds": 8.0,
+   "afterSentence": 1,
+   "question": "he sequence of operations: does it matter whether we apply Z before S, or after?"
+  },
+  {
+   "sceneId": "seg_05_s3",
+   "plannedSeconds": 10.0,
+   "measuredSeconds": 10.0,
+   "afterSentence": 1,
+   "question": "Now, how would you undo the combined sequence of applying X followed by S?"
+  },
+  {
+   "sceneId": "seg_06_s3",
+   "plannedSeconds": 8.0,
+   "measuredSeconds": 8.0,
+   "afterSentence": 1,
+   "question": "Let's verify this together by eye: is the Hadamard matrix H truly unitary?"
+  },
+  {
+   "sceneId": "seg_07_s3",
+   "plannedSeconds": 8.0,
+   "measuredSeconds": 8.0,
+   "afterSentence": 1,
+   "question": "al principle: could a unitary operation ever erase a bit of quantum information?"
+  },
+  {
+   "sceneId": "seg_08_s3",
+   "plannedSeconds": 8.0,
+   "measuredSeconds": 8.0,
+   "afterSentence": 1,
+   "question": "Now, let's test another matrix: is the phase gate S Hermitian?"
+  },
+  {
+   "sceneId": "seg_09_s3",
+   "plannedSeconds": 12.0,
+   "measuredSeconds": 12.0,
+   "afterSentence": 2,
+   "question": "Pause the video if you need more time."
+  },
+  {
+   "sceneId": "seg_10_s2",
+   "plannedSeconds": 10.0,
+   "measuredSeconds": 10.0,
+   "afterSentence": 2,
+   "question": "Which product is it, and what is the result?"
+  }
+ ],
+ "stills": "output/redesign_24-12-26/stills/B1_03/ (10 mid-hold frames)",
+ "passed": true
+}

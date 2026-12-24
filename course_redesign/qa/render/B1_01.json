@@ -1,0 +1,120 @@
+{
+ "classId": "B1_01",
+ "checks": [
+  {
+   "check": "media",
+   "ok": true,
+   "detail": "{'duration': 845.53, 'video': ('h264', 1920, 1080, 30.0), 'audio': ('aac', 48000)}"
+  },
+  {
+   "check": "duration",
+   "ok": true,
+   "detail": "845.5 s vs cues 845.5 s"
+  },
+  {
+   "check": "voice = sentence list",
+   "ok": true,
+   "detail": "133 cues, 133 sentences"
+  },
+  {
+   "check": "captions = voice cues",
+   "ok": true,
+   "detail": "133 captions, 133 cues"
+  },
+  {
+   "check": "coverage",
+   "ok": true,
+   "detail": "9 planned interactions; missing []"
+  },
+  {
+   "check": "holds",
+   "ok": true,
+   "detail": "9 holds as planned"
+  },
+  {
+   "check": "question card during hold",
+   "ok": true,
+   "detail": "30 scenes planned; without card []"
+  },
+  {
+   "check": "presenter E1 track",
+   "ok": true,
+   "detail": "844.4 s vs 845.5 s"
+  },
+  {
+   "check": "wording",
+   "ok": true,
+   "detail": "banned []; forbidden headings []"
+  }
+ ],
+ "problems": [],
+ "durationSeconds": 845.5,
+ "interactions": 9,
+ "holds": [
+  {
+   "sceneId": "seg_02_s3",
+   "plannedSeconds": 15.0,
+   "measuredSeconds": 15.0,
+   "afterSentence": 1,
+   "question": "ice what happens when we simplify higher powers: what is i to the seventh power?"
+  },
+  {
+   "sceneId": "seg_03_s3",
+   "plannedSeconds": 8.0,
+   "measuredSeconds": 8.0,
+   "afterSentence": 1,
+   "question": "Where on this plane would minus two i sit?"
+  },
+  {
+   "sceneId": "seg_04_s3",
+   "plannedSeconds": 20.0,
+   "measuredSeconds": 20.0,
+   "afterSentence": 2,
+   "question": "Pause the video if you need more time."
+  },
+  {
+   "sceneId": "seg_05_s3",
+   "plannedSeconds": 20.0,
+   "measuredSeconds": 20.0,
+   "afterSentence": 2,
+   "question": "Take your time, and pause the video if you need to."
+  },
+  {
+   "sceneId": "seg_06_s3",
+   "plannedSeconds": 10.0,
+   "measuredSeconds": 10.0,
+   "afterSentence": 1,
+   "question": "Now, test your geometric intuition: at ninety degrees, what are cosine and sine?"
+  },
+  {
+   "sceneId": "seg_07_s3",
+   "plannedSeconds": 20.0,
+   "measuredSeconds": 20.0,
+   "afterSentence": 2,
+   "question": "Pause the video if you need more time."
+  },
+  {
+   "sceneId": "seg_08_s3",
+   "plannedSeconds": 15.0,
+   "measuredSeconds": 15.0,
+   "afterSentence": 1,
+   "question": "Notice how elegant this is using angles: what is one plus i squared?"
+  },
+  {
+   "sceneId": "seg_09_s3",
+   "plannedSeconds": 12.0,
+   "measuredSeconds": 12.0,
+   "afterSentence": 2,
+   "question": "Pause the video if you need more time."
+  },
+  {
+   "sceneId": "seg_10_s2",
+   "plannedSeconds": 20.0,
+   "measuredSeconds": 20.0,
+   "afterSentence": 2,
+   "question": "Pause the video if you need more time."
+  }
+ ],
+ "stills": "output/masterclass_review/B1_01_sceneNN_<pct>.png (9 mid-hold frames)",
+ "passed": true
+}

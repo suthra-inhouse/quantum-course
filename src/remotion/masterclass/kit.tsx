@@ -36,6 +36,7 @@ export interface SceneTime {
   start: number;
   end: number;
   cues: number[];
+  qEnd?: number;
   holdEnd?: number;
 }
 export const cueAt = (t: SceneTime, k: number) => t.cues[Math.max(0, Math.min(t.cues.length - 1, k))] ?? t.start;

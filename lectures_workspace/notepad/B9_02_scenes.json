@@ -15,6 +15,20 @@
    "durationInSeconds": 15
   },
   {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "H on q0, then CNOT, then Z on q1:  U = ?",
+   "steps": [
+    "Time: (H ⊗ I), CNOT, (I ⊗ Z)",
+    "U = (I ⊗ Z) · CNOT · (H ⊗ I)"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "narration": "First, a quick question from our previous class. Quick check: H on qubit zero, then a CNOT, then Z on qubit one. What is the circuit's matrix? Here is the reasoning. In time, the order is H tensor I, CNOT, then I tensor Z. Reversed, U is I tensor Z, times CNOT, times H tensor I."
+  },
+  {
    "type": "comparison",
    "beat": "intuition",
    "sources": [
@@ -125,16 +139,19 @@
     "Reuse a qubit to cut width",
     "But reuse usually adds depth"
    ],
-   "narration": "Pause: your device has only six qubits, but the width is seven. What can you do? Width seven does not fit as it stands. You could reuse a qubit to cut the width. But reuse usually adds depth, so designs balance the two.",
+   "narration": "Here is a question for you. your device has only six qubits, but the width is seven. What can you do? Let's work through it together. Width seven does not fit as it stands. You could reuse a qubit to cut the width. But reuse usually adds depth, so designs balance the two. The takeaway: Width counts all qubits, including ancillas. Our next topic: Depth.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_02_s3",
    "section": "Width",
-   "durationInSeconds": 22
+   "durationInSeconds": 22,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "circuit",
@@ -214,16 +231,19 @@
     "Idle qubits decohere while waiting",
     "Shallower circuits suffer less noise"
    ],
-   "narration": "Pause: why is depth often a better predictor of success than gate count? Every layer takes time. Idle qubits decohere while they wait for other gates to finish. So shallower circuits suffer less noise.",
+   "narration": "Explain this to yourself first. Why is depth often a better predictor of success than gate count? Let's check. Every layer takes time. Idle qubits decohere while they wait for other gates to finish. So shallower circuits suffer less noise. Keep this in mind: Transpilation usually increases depth. Next: Gate Counts.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_03_s3",
    "section": "Depth",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -295,16 +315,19 @@
     "On fault-tolerant machines: T-count",
     "Optimise the one your hardware cares about"
    ],
-   "narration": "Pause: which gate count matters most? On today's noisy devices, the two-qubit gate count. On future fault-tolerant machines, the T-count. So optimise the number your target hardware cares about.",
+   "narration": "Time to test the idea. Which gate count matters most? Here is the reasoning. On today's noisy devices, the two-qubit gate count. On future fault-tolerant machines, the T-count. So optimise the number your target hardware cares about. Next up: Estimating Success.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_04_s3",
    "section": "Gate Counts",
-   "durationInSeconds": 15
+   "durationInSeconds": 15,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -363,16 +386,19 @@
     "Divide ε by 10",
     "About 10× more gates for the same success"
    ],
-   "narration": "Pause: what does a ten times lower error rate buy you? Success roughly depends on n times epsilon. Divide epsilon by ten. Then about ten times more gates fit within the same success probability. This simple model ignores idle errors and correlated noise.",
+   "narration": "Try this one yourself. What does a ten times lower error rate buy you? Let's see. Success roughly depends on n times epsilon. Divide epsilon by ten. Then about ten times more gates fit within the same success probability. This simple model ignores idle errors and correlated noise. Keep this in mind as we move on to Dynamic Circuits.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_05_s3",
    "section": "Estimating Success",
-   "durationInSeconds": 22
+   "durationInSeconds": 22,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -434,16 +460,19 @@
     "Fast classical decisions",
     "Conditional gates in real time"
    ],
-   "narration": "Pause: what must hardware offer to run a dynamic circuit? It must measure without ending the circuit. It must make classical decisions fast. And it must apply conditional gates in real time.",
+   "narration": "Think about what this circuit does. What must hardware offer to run a dynamic circuit? Let's work through it together. It must measure without ending the circuit. It must make classical decisions fast. And it must apply conditional gates in real time. If you reached this answer, well done. The takeaway: Measure mid-way and decide the next gates. Our next topic: Mid-Circuit Measurement.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_06_s3",
    "section": "Dynamic Circuits",
-   "durationInSeconds": 16
+   "durationInSeconds": 16,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "circuit",
@@ -526,16 +555,19 @@
     "q0 = 1 keeps only |11⟩",
     "q1 is |1⟩"
    ],
-   "narration": "Pause: qubit zero reads one. What state is qubit one in, before its Hadamard? Before measuring, the pair was the Bell state. Reading one keeps only the term one one. So qubit one is ket one.",
+   "narration": "Let's see if you can predict the result. qubit zero reads one. What state is qubit one in, before its Hadamard? Let's check. Before measuring, the pair was the Bell state. Reading one keeps only the term one one. So qubit one is ket one. If your answer was different, look for the step where it changed. Keep this in mind: Measured qubit collapses; others continue. Next: Classical Feed-Forward.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_07_s3",
    "section": "Mid-Circuit Measurement",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "code_snippet",
@@ -592,16 +624,19 @@
     "The correction arrives too late",
     "Vendors report feed-forward latency for this reason"
    ],
-   "narration": "Pause: what happens if the classical decision is too slow? The waiting qubits keep decohering. The correction arrives too late to help. That is why hardware vendors report their feed-forward latency.",
+   "narration": "Before I show you, make a prediction. What happens if the classical decision is too slow? Here is the reasoning. The waiting qubits keep decohering. The correction arrives too late to help. That is why hardware vendors report their feed-forward latency. If you got that, nicely done. The key point: Latency must be short compared with coherence. Next up: Reset and Qubit Reuse.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_08_s3",
    "section": "Classical Feed-Forward",
-   "durationInSeconds": 16
+   "durationInSeconds": 16,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "code_snippet",
@@ -655,16 +690,19 @@
     "Measure, reset, repeat",
     "One qubit replaces a whole register"
    ],
-   "narration": "Pause: which algorithm uses a single counting qubit over and over? Iterative phase estimation. It measures, resets and repeats. So one qubit replaces a whole counting register.",
+   "narration": "Here is a question for you. Which algorithm uses a single counting qubit over and over? Let's see. Iterative phase estimation. It measures, resets and repeats. So one qubit replaces a whole counting register. Keep this in mind as we move on to Deferred Measurement.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_09_s3",
    "section": "Reset and Qubit Reuse",
-   "durationInSeconds": 14
+   "durationInSeconds": 14,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "circuit",
@@ -741,16 +779,19 @@
     "Extra two-qubit gates are added",
     "True dynamic circuits are often more efficient"
    ],
-   "narration": "Pause: if deferring always works, why not always defer? More qubits must stay alive until the end. Extra two-qubit gates are added. So on capable hardware, true dynamic circuits are often more efficient.",
+   "narration": "Here is a comparison to make. If deferring always works, why not always defer? Let's work through it together. More qubits must stay alive until the end. Extra two-qubit gates are added. So on capable hardware, true dynamic circuits are often more efficient. Time to review what we covered.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_10_s3",
    "section": "Deferred Measurement",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -797,10 +838,14 @@
     "0.99¹⁰⁰",
     "≈ 0.37"
    ],
-   "narration": "Quick check: a hundred two-qubit gates, each with one percent error. What is the rough success probability? Zero point nine nine to the hundred. That is only about thirty-seven percent.",
+   "narration": "Here is your end-of-class challenge. Quick check: a hundred two-qubit gates, each with one percent error. What is the rough success probability? Let's check. Zero point nine nine to the hundred. That is only about thirty-seven percent. If you reached this answer, well done.",
    "id": "seg_11_s2",
    "section": "Recap",
-   "durationInSeconds": 15
+   "durationInSeconds": 15,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false,
+   "subheading": "100 two-qubit gates, ε = 1%:  P ≈ ?"
   },
   {
    "type": "outro",

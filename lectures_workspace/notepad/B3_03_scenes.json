@@ -15,6 +15,23 @@
    "durationInSeconds": 17
   },
   {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "beat": "check",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "0.8|0⟩ + 0.6|1⟩ gives 1.  Next measurement?",
+   "steps": [
+    "The state is now |1⟩",
+    "Result 1, with certainty"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "holdAfter": 2,
+   "holdText": "First, a quick question from our previous class. Quick check: a qubit in zero point eight ket zero plus zero point six ket one is measured and gives one. What will the next measurement give?",
+   "narration": "First, a quick question from our previous class. Quick check: a qubit in zero point eight ket zero plus zero point six ket one is measured and gives one. What will the next measurement give? Let's work through it together. The state has collapsed to ket one. So the next result is one, with certainty. Good. Now let's see what today's class adds."
+  },
+  {
    "type": "comparison",
    "beat": "intuition",
    "sources": [
@@ -130,16 +147,21 @@
     "Same basis, same result",
     "1 with certainty"
    ],
-   "narration": "Suppose ket plus was measured and yielded outcome one. What does an immediate second measurement in the same basis produce? The state collapsed to ket one. The same basis gives the same result. So one, with certainty.",
+   "narration": "Before I show you, make a prediction. Suppose ket plus was measured and yielded outcome one. What does an immediate second measurement in the same basis produce? Here is the reasoning. The state collapsed to ket one. The same basis gives the same result. So one, with certainty. If you chose something else, compare your reasoning with these steps. The key point: Measuring part-way is done only on purpose. Next up: Incompatible Observables.",
    "stageCues": [
     0,
     1,
-    2,
-    3
+    4,
+    5
    ],
    "id": "seg_02_s3",
    "section": "Collapse, Revisited",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "holdAfter": 2,
+   "holdText": "Before I show you, make a prediction. Suppose ket plus was measured and yielded outcome one. What does an immediate second measurement in the same basis produce?",
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": true
   },
   {
    "type": "comparison",
@@ -203,16 +225,21 @@
     "Incompatible observables can't both be definite",
     "So no: only one at a time"
    ],
-   "narration": "Can a qubit ever possess simultaneously definite values for both Pauli X and Pauli Z observables? X and Z are incompatible. Incompatible observables cannot both be definite in one state. So no, only one at a time.",
+   "narration": "Here is a yes-or-no question. Can a qubit ever possess simultaneously definite values for both Pauli X and Pauli Z observables? Let's see. X and Z are incompatible. Incompatible observables cannot both be definite in one state. So no, only one at a time. So, remember: X, Y, Z are mutually incompatible. Keep this in mind as we move on to The Uncertainty Relation.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_03_s3",
    "section": "Incompatible Observables",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "holdAfter": 1,
+   "holdText": "Here is a yes-or-no question. Can a qubit ever possess simultaneously definite values for both Pauli X and Pauli Z observables?",
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -272,16 +299,21 @@
     "⟨X⟩² ≤ 0.64",
     "⟨X⟩ at most 0.8"
    ],
-   "narration": "If the Z expectation value is zero point six and the Y expectation value is zero, how large can the X expectation value be? Its square is at most one minus zero point three six, which is zero point six four. So the X average is at most zero point eight.",
+   "narration": "Let's check that this idea is clear. If the Z expectation value is zero point six and the Y expectation value is zero, how large can the X expectation value be? Let's work through it together. Its square is at most one minus zero point three six, which is zero point six four. So the X average is at most zero point eight. The takeaway: A property of nature, not instruments. Our next topic: Disturbance Reveals Eavesdroppers.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_04_s3",
    "section": "The Uncertainty Relation",
-   "durationInSeconds": 25
+   "durationInSeconds": 25,
+   "holdAfter": 1,
+   "holdText": "Let's check that this idea is clear. If the Z expectation value is zero point six and the Y expectation value is zero, how large can the X expectation value be?",
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -345,16 +377,21 @@
     "Then Bob's result is wrong half the time",
     "½ × ½ = ¼ of the checked bits"
    ],
-   "narration": "Why is the eavesdropping error rate in BB84 about twenty-five percent, rather than fifty percent? Eve picks the wrong basis only half the time. When she does, Bob's result is wrong half the time. A half times a half is a quarter.",
+   "narration": "Try to put this in your own words. Why is the eavesdropping error rate in BB84 about twenty-five percent, rather than fifty percent? Pause the video if you need more time. Let's check. Eve picks the wrong basis only half the time. When she does, Bob's result is wrong half the time. A half times a half is a quarter. Keep this in mind: Wrong-basis measurement disturbs the state. Next: What Makes a Qubit.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    4,
+    5,
+    6
    ],
    "id": "seg_05_s3",
    "section": "Disturbance Reveals Eavesdroppers",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "holdAfter": 2,
+   "holdText": "Try to put this in your own words. Why is the eavesdropping error rate in BB84 about twenty-five percent, rather than fifty percent? Pause the video if you need more time.",
+   "thinkSeconds": 12,
+   "invitePause": true,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -414,16 +451,21 @@
     "Ways to control it",
     "Ways to read it out"
    ],
-   "narration": "What fundamental physical capabilities does a system require to function as a viable quantum processor qubit? Two states that can be clearly told apart. A way to control and change it. And a way to read it out.",
+   "narration": "Before we move on, let me ask you something. What fundamental physical capabilities does a system require to function as a viable quantum processor qubit? Here is the reasoning. Two states that can be clearly told apart. A way to control and change it. And a way to read it out. The key point: A qubit needs two distinguishable states. Next up: Electron Spin.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_06_s3",
    "section": "What Makes a Qubit",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "holdAfter": 1,
+   "holdText": "Before we move on, let me ask you something. What fundamental physical capabilities does a system require to function as a viable quantum processor qubit?",
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -485,16 +527,21 @@
     "Then x: random, 50/50",
     "Then z again: random, the first result is lost"
    ],
-   "narration": "Predict the sequence: if we measure spin along z, then along x, and then along z again, what happens to the state? The first z measurement gives a definite result. The x measurement is a fifty-fifty gamble. And the final z result is random again, exactly like a qubit.",
+   "narration": "Let's see if you can predict the result. Predict the sequence: if we measure spin along z, then along x, and then along z again, what happens to the state? Let's see. The first z measurement gives a definite result. The x measurement is a fifty-fifty gamble. And the final z result is random again, exactly like a qubit. If you got that, nicely done. So, remember: Up or down along any axis. Keep this in mind as we move on to Photon Polarisation.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_07_s3",
    "section": "Electron Spin",
-   "durationInSeconds": 25
+   "durationInSeconds": 25,
+   "holdAfter": 1,
+   "holdText": "Let's see if you can predict the result. Predict the sequence: if we measure spin along z, then along x, and then along z again, what happens to the state?",
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -558,16 +605,21 @@
     "With little disturbance",
     "Photons are the natural choice"
    ],
-   "narration": "Which physical qubit implementation would you select to transmit quantum information across cities? It must travel far. And it must suffer little disturbance on the way. So photons are the natural choice.",
+   "narration": "Let's put that idea to work. Which physical qubit implementation would you select to transmit quantum information across cities? Let's work through it together. It must travel far. And it must suffer little disturbance on the way. So photons are the natural choice. The takeaway: Filters and beam splitters measure. Our next topic: Engineered Qubits and Leakage.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_08_s3",
    "section": "Photon Polarisation",
-   "durationInSeconds": 16
+   "durationInSeconds": 16,
+   "holdAfter": 1,
+   "holdText": "Let's put that idea to work. Which physical qubit implementation would you select to transmit quantum information across cities?",
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -633,16 +685,21 @@
     "Simple error models and codes ignore that",
     "So special operations return leaked qubits"
    ],
-   "narration": "Why does qubit leakage beyond the computational subspace cause such severe concern for hardware error correction teams? A leaked qubit sits outside ket zero and ket one. Simple error models and most codes ignore that possibility. So teams use special operations to bring leaked qubits back.",
+   "narration": "Explain this to yourself first. Why does qubit leakage beyond the computational subspace cause such severe concern for hardware error correction teams? Pause the video if you need more time. Let's check. A leaked qubit sits outside ket zero and ket one. Simple error models and most codes ignore that possibility. So teams use special operations to bring leaked qubits back. Keep this in mind: Superconducting circuits, ions, atoms, quantum dots, photons. Time to review what we covered.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    4,
+    5,
+    6
    ],
    "id": "seg_09_s3",
    "section": "Engineered Qubits and Leakage",
-   "durationInSeconds": 23
+   "durationInSeconds": 23,
+   "holdAfter": 2,
+   "holdText": "Explain this to yourself first. Why does qubit leakage beyond the computational subspace cause such severe concern for hardware error correction teams? Pause the video if you need more time.",
+   "thinkSeconds": 12,
+   "invitePause": true,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -690,10 +747,55 @@
     "⟨X⟩² ≤ 1 − 0.64 = 0.36",
     "⟨X⟩ ≤ 0.6"
    ],
-   "narration": "Quick check: the Z average is zero point eight and the Y average is zero. How large can the X average be? Its square is at most one minus zero point six four, zero point three six. So it is at most zero point six.",
+   "narration": "Let's finish with a challenge that uses today's ideas. Quick check: the Z average is zero point eight and the Y average is zero. How large can the X average be? Here is the reasoning. Its square is at most one minus zero point six four, zero point three six. So it is at most zero point six. If you chose a different answer, let's trace that step together.",
    "id": "seg_10_s2",
    "section": "Recap",
-   "durationInSeconds": 23
+   "durationInSeconds": 23,
+   "holdAfter": 2,
+   "holdText": "Let's finish with a challenge that uses today's ideas. Quick check: the Z average is zero point eight and the Y average is zero. How large can the X average be?",
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false,
+   "subheading": "⟨Z⟩ = 0.8, ⟨Y⟩ = 0:  largest ⟨X⟩?"
+  },
+  {
+   "id": "module_revision",
+   "type": "module_revision",
+   "beat": "check",
+   "section": "Module Revision",
+   "heading": "B3 Module Revision",
+   "subheading": "Quantum Physics for Computing",
+   "revisionItems": [
+    {
+     "question": "Paths with amplitudes 0.5 and 0.5:  P = ?",
+     "answer": "P = 1² = 1",
+     "steps": [
+      "0.5 + 0.5 = 1",
+      "P = 1² = 1"
+     ]
+    },
+    {
+     "question": "0.8|0⟩ + 0.6|1⟩ gives 1.  Next measurement?",
+     "answer": "Result 1, with certainty",
+     "steps": [
+      "The state is now |1⟩",
+      "Result 1, with certainty"
+     ]
+    },
+    {
+     "question": "⟨Z⟩ = 0.8, ⟨Y⟩ = 0:  largest ⟨X⟩?",
+     "answer": "⟨X⟩ ≤ 0.6",
+     "steps": [
+      "⟨X⟩² ≤ 1 − 0.64 = 0.36",
+      "⟨X⟩ ≤ 0.6"
+     ]
+    }
+   ],
+   "thinkSeconds": 30,
+   "invitePause": true,
+   "holdAfter": 2,
+   "holdText": "That completes this module. Before the next one, here are 3 revision questions, one from each class. Pause the video and answer them all, then play on to check.",
+   "narration": "That completes this module. Before the next one, here are 3 revision questions, one from each class. Pause the video and answer them all, then play on to check. Let's check them one at a time. Question 1. Add first, to get one. Then square: the probability is one. Question 2. The state has collapsed to ket one. So the next result is one, with certainty. Question 3. Its square is at most one minus zero point six four, zero point three six. So it is at most zero point six."
   },
   {
    "type": "outro",

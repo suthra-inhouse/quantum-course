@@ -15,6 +15,23 @@
    "durationInSeconds": 14
   },
   {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "beat": "check",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "θ = 120°:  P(0) = ?",
+   "steps": [
+    "θ/2 = 60°",
+    "cos²(60°) = 0.25"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "holdAfter": 1,
+   "holdText": "Before we start, a quick look back at last class. Quick check: at theta equal to one hundred twenty degrees, what is the chance of zero?",
+   "narration": "Before we start, a quick look back at last class. Quick check: at theta equal to one hundred twenty degrees, what is the chance of zero? Let's check. Half the angle is sixty degrees. Cos squared of sixty degrees is zero point two five. Good. Now let's see what today's class adds."
+  },
+  {
    "type": "measurement",
    "beat": "intuition",
    "sources": [
@@ -125,16 +142,21 @@
     "|0.8i| = |0.8| = 0.8",
     "Same odds as 0.8: the i is a phase"
    ],
-   "narration": "Pause: does the factor i change the odds compared with plain zero point eight? Only the magnitude matters. The magnitude of zero point eight i is zero point eight. So the odds are the same; the i is a phase.",
+   "narration": "Yes or no: decide before the reveal. Does the factor i change the odds compared with plain zero point eight? Here is the reasoning. Only the magnitude matters. The magnitude of zero point eight i is zero point eight. So the odds are the same; the i is a phase. Next up: Counts Are Estimates.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_02_s3",
    "section": "The Born Rule",
-   "durationInSeconds": 20
+   "durationInSeconds": 20,
+   "holdAfter": 1,
+   "holdText": "Yes or no: decide before the reveal. Does the factor i change the odds compared with plain zero point eight?",
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "measurement",
@@ -200,16 +222,21 @@
     "It is ordinary shot noise",
     "More shots shrink the relative wobble"
    ],
-   "narration": "Pause: you expected three hundred zeros but counted three hundred nine. Is the prediction wrong? Three hundred nine is within the normal spread. It is ordinary shot noise. More shots would shrink the relative wobble.",
+   "narration": "Weigh these two against each other. you expected three hundred zeros but counted three hundred nine. Is the prediction wrong? Let's see. Three hundred nine is within the normal spread. It is ordinary shot noise. More shots would shrink the relative wobble. So, remember: Frequencies approximate the Born probabilities. Keep this in mind as we move on to Collapse.",
    "stageCues": [
     0,
     1,
-    2,
-    3
+    4,
+    5
    ],
    "id": "seg_03_s3",
    "section": "Counts Are Estimates",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "holdAfter": 2,
+   "holdText": "Weigh these two against each other. you expected three hundred zeros but counted three hundred nine. Is the prediction wrong?",
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -273,16 +300,21 @@
     "The original superposition is gone",
     "One qubit cannot be re-read for more information"
    ],
-   "narration": "Pause: could a second measurement tell us what the state was before? No, it only sees the collapsed state. The original superposition cannot be recovered. That is why one qubit yields only one bit.",
+   "narration": "Let's see if you can predict the result. Could a second measurement tell us what the state was before? Let's work through it together. No, it only sees the collapsed state. The original superposition cannot be recovered. That is why one qubit yields only one bit. If you chose a different answer, let's trace that step together. The takeaway: The qubit becomes the observed basis state. Our next topic: Measuring in Other Bases.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_04_s3",
    "section": "Collapse",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "holdAfter": 1,
+   "holdText": "Let's see if you can predict the result. Could a second measurement tell us what the state was before?",
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -346,16 +378,21 @@
     "Measure: 1 every time",
     "So the X result is − with certainty"
    ],
-   "narration": "Pause: what do we get if we measure ket minus in the X basis? Applying H turns ket minus into ket one. Measuring then gives one every time. So the X-basis result is minus, with certainty.",
+   "narration": "Before I show you, make a prediction. What do we get if we measure ket minus in the X basis? Let's check. Applying H turns ket minus into ket one. Measuring then gives one every time. So the X-basis result is minus, with certainty. If you reached this answer, well done. Next: Measurement Is Not a Gate.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_05_s3",
    "section": "Measuring in Other Bases",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "holdAfter": 1,
+   "holdText": "Before I show you, make a prediction. What do we get if we measure ket minus in the X basis?",
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -393,9 +430,9 @@
    "steps": [
     "Apply H, then H again: back to |+⟩",
     "Measure instead: |0⟩ or |1⟩",
-    "No operation brings |+⟩ back"
+    "No operation brings back an unknown state"
    ],
-   "narration": "Apply H twice to ket plus, and we are back where we started. Measure it instead, and we are left with ket zero or ket one. No operation can bring back the original ket plus.",
+   "narration": "Apply H twice to ket plus, and we are back where we started. Measure it instead, and we are left with ket zero or ket one. No operation can bring back an unknown original state.",
    "stageCues": [
     0,
     1,
@@ -419,16 +456,21 @@
     "Later gates would act on a collapsed state",
     "So we measure last, unless we need the result early"
    ],
-   "narration": "Pause: why do quantum computations usually end with measurement? Measuring destroys the superposition. Any gates after it would act on a collapsed state. So we measure last, unless we deliberately need a result early.",
+   "narration": "Explain this to yourself first. Why do quantum computations usually end with measurement? Take your time, and pause the video if you need to. Here is the reasoning. Measuring destroys the superposition. Any gates after it would act on a collapsed state. So we measure last, unless we deliberately need a result early. The key point: Irreversible, random, no unitary matrix. Next up: Designing for Measurement.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    4,
+    5,
+    6
    ],
    "id": "seg_06_s3",
    "section": "Measurement Is Not a Gate",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "holdAfter": 2,
+   "holdText": "Explain this to yourself first. Why do quantum computations usually end with measurement? Take your time, and pause the video if you need to.",
+   "thinkSeconds": 12,
+   "invitePause": true,
+   "refersToVisual": false
   },
   {
    "type": "bar_chart",
@@ -501,16 +543,21 @@
     "Repeats reveal the most probable answer",
     "More shots, more confidence"
    ],
-   "narration": "Pause: if an algorithm makes the answer likely, why run it many times? Each shot gives just one random outcome. Repeats reveal which answer is most probable. And more shots give more confidence.",
+   "narration": "One quick question before we continue. If an algorithm makes the answer likely, why run it many times? Let's see. Each shot gives just one random outcome. Repeats reveal which answer is most probable. And more shots give more confidence. So, remember: Algorithms make the correct answer the most probable result. Now let's pull the whole class together.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_07_s3",
    "section": "Designing for Measurement",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "holdAfter": 1,
+   "holdText": "One quick question before we continue. If an algorithm makes the answer likely, why run it many times?",
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -556,10 +603,63 @@
     "P(1) = |−0.6i|² = 0.36",
     "Expected ones ≈ 360"
    ],
-   "narration": "Quick check: for zero point eight ket zero minus zero point six i ket one, how many ones in a thousand shots? The magnitude squared is zero point three six. So expect about three hundred sixty ones.",
+   "narration": "Here is your end-of-class challenge. Quick check: for zero point eight ket zero minus zero point six i ket one, how many ones in a thousand shots? Let's work through it together. The magnitude squared is zero point three six. So expect about three hundred sixty ones. If you chose something else, compare your reasoning with these steps.",
    "id": "seg_08_s2",
    "section": "Recap",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "holdAfter": 1,
+   "holdText": "Here is your end-of-class challenge. Quick check: for zero point eight ket zero minus zero point six i ket one, how many ones in a thousand shots?",
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false,
+   "subheading": "0.8|0⟩ − 0.6i|1⟩:  ones in 1000 shots?"
+  },
+  {
+   "id": "module_revision",
+   "type": "module_revision",
+   "beat": "check",
+   "section": "Module Revision",
+   "heading": "B4 Module Revision",
+   "subheading": "Qubits & Superposition",
+   "revisionItems": [
+    {
+     "question": "α = 0.6:  |β| = ?",
+     "answer": "|β| = 0.8",
+     "steps": [
+      "|β|² = 1 − 0.36 = 0.64",
+      "|β| = 0.8"
+     ]
+    },
+    {
+     "question": "⟨1|+⟩ = ?   P(1) = ?",
+     "answer": "P(1) = (1/√2)² = 0.5",
+     "steps": [
+      "⟨1|+⟩ = 1/√2",
+      "P(1) = (1/√2)² = 0.5"
+     ]
+    },
+    {
+     "question": "θ = 120°:  P(0) = ?",
+     "answer": "cos²(60°) = 0.25",
+     "steps": [
+      "θ/2 = 60°",
+      "cos²(60°) = 0.25"
+     ]
+    },
+    {
+     "question": "0.8|0⟩ − 0.6i|1⟩:  ones in 1000 shots?",
+     "answer": "Expected ones ≈ 360",
+     "steps": [
+      "P(1) = |−0.6i|² = 0.36",
+      "Expected ones ≈ 360"
+     ]
+    }
+   ],
+   "thinkSeconds": 30,
+   "invitePause": true,
+   "holdAfter": 2,
+   "holdText": "That completes this module. Before the next one, here are 4 revision questions, one from each class. Pause the video and answer them all, then play on to check.",
+   "narration": "That completes this module. Before the next one, here are 4 revision questions, one from each class. Pause the video and answer them all, then play on to check. Let's check them one at a time. Question 1. Its square must be one minus zero point three six, which is zero point six four. So the size of beta is zero point eight. Question 2. The overlap is one over root two. Squared, that gives a probability of one half. Question 3. Half the angle is sixty degrees. Cos squared of sixty degrees is zero point two five. Question 4. The magnitude squared is zero point three six. So expect about three hundred sixty ones."
   },
   {
    "type": "outro",

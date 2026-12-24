@@ -15,6 +15,20 @@
    "durationInSeconds": 15
   },
   {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "(|01⟩ − |10⟩)/√2:  product or entangled?",
+   "steps": [
+    "ad = 0, bc = −1/2",
+    "ad ≠ bc: entangled"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "narration": "First, a quick question from our previous class. Quick check: is ket zero one minus ket one zero, over root two, a product or entangled? Let's work through it together. Here a d is zero, while b c is minus one half. They differ, so the state is entangled."
+  },
+  {
    "type": "comparison",
    "beat": "intuition",
    "sources": [
@@ -128,16 +142,19 @@
     "Only 01 and 10 appear",
     "Each about half the time"
    ],
-   "narration": "Pause: if we measure psi minus in Z, which bit-strings appear? Psi means opposite bits. So only zero one and one zero appear. Each shows up about half the time.",
+   "narration": "Before I show you, make a prediction. If we measure psi minus in Z, which bit-strings appear? Here is the reasoning. Psi means opposite bits. So only zero one and one zero appear. Each shows up about half the time. If you chose something else, compare your reasoning with these steps. The key point: Φ: equal bits; Ψ: opposite bits; ± is a relative phase. Next up: Creating Bell States.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_02_s3",
    "section": "The Four Bell States",
-   "durationInSeconds": 15
+   "durationInSeconds": 15,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "circuit",
@@ -212,16 +229,19 @@
     "CNOT flips it whenever qubit 0 is 1",
     "So the two bits always end up opposite"
    ],
-   "narration": "Pause: why does starting from ket zero one give a psi state? Qubit one starts as one. CNOT flips it exactly when qubit zero is one. So the two bits always end up opposite, which is the psi pattern.",
+   "narration": "Explain this to yourself first. Why does starting from ket zero one give a psi state? Let's see. Qubit one starts as one. CNOT flips it exactly when qubit zero is one. So the two bits always end up opposite, which is the psi pattern. Keep this in mind as we move on to Reading the Counts.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_03_s3",
    "section": "Creating Bell States",
-   "durationInSeconds": 20
+   "durationInSeconds": 20,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "code_snippet",
@@ -286,16 +306,19 @@
     "Those 3% are errors",
     "A quick benchmark for this qubit pair"
    ],
-   "narration": "Pause: on real hardware, three percent of the shots give zero one or one zero. What does that mean? An ideal phi plus never produces them. So those shots are errors. This makes a quick benchmark of the qubit pair.",
+   "narration": "Here is a comparison to make. on real hardware, three percent of the shots give zero one or one zero. What does that mean? Let's work through it together. An ideal phi plus never produces them. So those shots are errors. This makes a quick benchmark of the qubit pair. The takeaway: Ideal counts: only 00 and 11, about half each. Our next topic: Correlated in Every Basis.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_04_s3",
    "section": "Reading the Counts",
-   "durationInSeconds": 20
+   "durationInSeconds": 20,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -353,16 +376,19 @@
     "A complementary question gets random answers",
     "Agreement drops to chance"
    ],
-   "narration": "Pause: two coins were prepared to agree. What happens if we ask a complementary question? Their agreement was fixed only for one question. A complementary one gets independent random answers. So agreement drops to chance, unlike the Bell pair.",
+   "narration": "Before I show you, make a prediction. two coins were prepared to agree. What happens if we ask a complementary question? Let's check. Their agreement was fixed only for one question. A complementary one gets independent random answers. So agreement drops to chance, unlike the Bell pair. If your answer was different, look for the step where it changed. Keep this in mind: Classical coins cannot agree in complementary bases. Next: The Bell Measurement.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_05_s3",
    "section": "Correlated in Every Basis",
-   "durationInSeconds": 20
+   "durationInSeconds": 20,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "circuit",
@@ -442,16 +468,19 @@
     "Sending two bits in one qubit (Module B11)",
     "Linking distant pairs (Module B11)"
    ],
-   "narration": "Pause: will this reverse circuit appear again? Yes, in the protocols of Module B11. There it helps send a qubit state, send two bits with one qubit, and link distant pairs. Keep it in mind, because we build all three in Module B11.",
+   "narration": "Here is a yes-or-no question. Will this reverse circuit appear again? Here is the reasoning. Yes, in the protocols of Module B11. There it helps send a qubit state, send two bits with one qubit, and link distant pairs. Keep it in mind, because we build all three in Module B11. The key point: CNOT then H maps each Bell state to a bit pair. Next up: Local Hidden Variables.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_06_s3",
    "section": "The Bell Measurement",
-   "durationInSeconds": 22
+   "durationInSeconds": 22,
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -515,16 +544,19 @@
     "Quantum theory forbids such messages",
     "It just does not fit the classical picture"
    ],
-   "narration": "Pause: if locality fails in this sense, can we send messages faster than light? No, each side still sees only random results. Quantum mechanics forbids such messages. It simply does not fit the classical picture either.",
+   "narration": "Let's put that idea to work. If locality fails in this sense, can we send messages faster than light? Let's see. No, each side still sees only random results. Quantum mechanics forbids such messages. It simply does not fit the classical picture either. So, remember: Predetermined answers plus locality. Keep this in mind as we move on to The CHSH Quantity.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_07_s3",
    "section": "Local Hidden Variables",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -583,16 +615,19 @@
     "Always opposite: E = −1",
     "So each E lies between −1 and +1"
    ],
-   "narration": "Pause: what values can a single correlation take? If results are always equal, E is plus one. If always opposite, E is minus one. So every E lies between minus one and plus one.",
+   "narration": "Work this one out yourself first. What values can a single correlation take? Let's work through it together. If results are always equal, E is plus one. If always opposite, E is minus one. So every E lies between minus one and plus one. If that matches your answer, great. Our next topic: Classical Limit versus Quantum Value.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_08_s3",
    "section": "The CHSH Quantity",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "bar_chart",
@@ -658,16 +693,19 @@
     "But 2.4 is still above 2",
     "No classical model fits: entanglement confirmed"
    ],
-   "narration": "Pause: a real device measures S equal to two point four. Did the experiment fail? Noise always pulls S below two point eight three. But two point four is still above two. So no classical model fits, and entanglement is confirmed.",
+   "narration": "Here is a yes-or-no question. a real device measures S equal to two point four. Did the experiment fail? Let's check. Noise always pulls S below two point eight three. But two point four is still above two. So no classical model fits, and entanglement is confirmed. Keep this in mind: Loophole-free tests in 2015. Next: Running the CHSH Experiment.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_09_s3",
    "section": "Classical Limit versus Quantum Value",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "circuit",
@@ -753,16 +791,19 @@
     "So S has statistical uncertainty",
     "The claim needs S clearly above 2"
    ],
-   "narration": "Pause: why must we report S with error bars? Each correlation is estimated from a finite number of shots. So S carries statistical uncertainty. To claim entanglement, S must sit clearly above two, beyond its error bar.",
+   "narration": "Say it in your own words before the reveal. Why must we report S with error bars? Here is the reasoning. Each correlation is estimated from a finite number of shots. So S carries statistical uncertainty. To claim entanglement, S must sit clearly above two, beyond its error bar. Time to review what we covered.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_10_s3",
    "section": "Running the CHSH Experiment",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -809,10 +850,14 @@
     "1.9 is not above 2",
     "A classical model could explain it"
    ],
-   "narration": "Quick check: a noisy device measures S equal to one point nine. Does that prove entanglement? It is not above two. So a classical model could still explain it, and the test is inconclusive.",
+   "narration": "Here is your end-of-class challenge. Quick check: a noisy device measures S equal to one point nine. Does that prove entanglement? Let's see. It is not above two. So a classical model could still explain it, and the test is inconclusive. If you got that, nicely done.",
    "id": "seg_11_s2",
    "section": "Recap",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": false,
+   "subheading": "Measured S = 1.9 ± 0.05.  Entangled?"
   },
   {
    "type": "outro",

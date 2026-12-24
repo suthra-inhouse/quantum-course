@@ -15,6 +15,20 @@
    "durationInSeconds": 13
   },
   {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "counts = {'0': 250, '1': 750}:  P(1) = ?",
+   "steps": [
+    "total = 250 + 750 = 1000",
+    "P(1) = 750 / 1000 = 0.75"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "narration": "Let us warm up with one question from last class. Quick check: two hundred fifty zeros and seven hundred fifty ones. What is the probability of one? Let's work through it together. The total is one thousand. So it is seven hundred fifty over a thousand, zero point seven five."
+  },
+  {
    "type": "comparison",
    "beat": "intuition",
    "sources": [
@@ -133,16 +147,19 @@
     "This is a bit-flip error",
     "Codes catch it by comparing parities"
    ],
-   "narration": "Pause: what do we call it when noise applies an X we did not ask for? It swaps zero and one, like a flipped classical bit. So it is called a bit-flip error. Repetition codes detect it by comparing qubit parities.",
+   "narration": "Quick recall. What do we call it when noise applies an X we did not ask for? Here is the reasoning. It swaps zero and one, like a flipped classical bit. So it is called a bit-flip error. Repetition codes detect it by comparing qubit parities. Next up: Z: The Phase Flip.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_02_s3",
    "section": "X: The Bit Flip",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "thinkSeconds": 6,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "matrix",
@@ -210,16 +227,19 @@
     "So Z counts look identical",
     "Only an X-basis measurement reveals it"
    ],
-   "narration": "Pause: could Z-basis counts detect a phase-flip error? Z changes no magnitudes. So the Z counts look identical. Only a measurement in the X basis reveals it, which is why quantum codes must also guard against Z errors.",
+   "narration": "Here is a prediction for you to make. Could Z-basis counts detect a phase-flip error? Let's see. Z changes no magnitudes. So the Z counts look identical. Only a measurement in the X basis reveals it, which is why quantum codes must also guard against Z errors. If you got that, nicely done. So, remember: Unwanted Z is a phase-flip error. Keep this in mind as we move on to Y: Both Flips at Once.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_03_s3",
    "section": "Z: The Phase Flip",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "matrix",
@@ -287,16 +307,19 @@
     "Fixing X errors and Z errors covers it",
     "So codes are built around X and Z only"
    ],
-   "narration": "Pause: why are error-correcting codes designed around X and Z only? Y is just i times X times Z. So a code that fixes both X and Z errors fixes Y too. Two error types are enough.",
+   "narration": "Say it in your own words before the reveal. Why are error-correcting codes designed around X and Z only? Let's work through it together. Y is just i times X times Z. So a code that fixes both X and Z errors fixes Y too. Two error types are enough. The takeaway: Fixing X and Z errors also fixes Y. Our next topic: Pauli Algebra.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_04_s3",
    "section": "Y: Both Flips at Once",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -357,16 +380,19 @@
     "Paulis anticommute: YX = −XY",
     "So YX = −iZ"
    ],
-   "narration": "Pause: what is Y times X? We know X times Y is i Z. The Paulis anticommute, so Y X is minus X Y. Therefore Y times X is minus i Z.",
+   "narration": "Here is a calculation to try. What is Y times X? Let's check. We know X times Y is i Z. The Paulis anticommute, so Y X is minus X Y. Therefore Y times X is minus i Z. If that matches your answer, great. Next: The Hadamard Gate.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_05_s3",
    "section": "Pauli Algebra",
-   "durationInSeconds": 16
+   "durationInSeconds": 16,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "matrix",
@@ -435,16 +461,19 @@
     "Probabilities would sum to 2",
     "1/√2 restores 1/2 + 1/2 = 1"
    ],
-   "narration": "Pause: why does H carry the factor one over root two? Without it, H on ket zero would be ket zero plus ket one. Its probabilities would add to two. The factor makes them one half plus one half, which is one.",
+   "narration": "Explain this to yourself first. Why does H carry the factor one over root two? Here is the reasoning. Without it, H on ket zero would be ket zero plus ket one. Its probabilities would add to two. The factor makes them one half plus one half, which is one. The key point: Unitary and Hermitian. Next up: H Undoes Itself.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_06_s3",
    "section": "The Hadamard Gate",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -542,16 +571,19 @@
     "|+⟩ → H → |0⟩",
     "Back where we started"
    ],
-   "narration": "Pause: trace ket zero through two Hadamards. What comes out? The first H gives ket plus. The second H turns ket plus back into ket zero. We are back where we started.",
+   "narration": "Try this one yourself. trace ket zero through two Hadamards. What comes out? Let's see. The first H gives ket plus. The second H turns ket plus back into ket zero. We are back where we started. Keep this in mind as we move on to Changing Basis with H.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_07_s4",
    "section": "H Undoes Itself",
-   "durationInSeconds": 16
+   "durationInSeconds": 16,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -618,16 +650,19 @@
     "Every run gives 0",
     "So the X-basis reading is +"
    ],
-   "narration": "Pause: what do we read if we apply H to ket plus and then measure? H turns ket plus into ket zero. So every run gives zero. That means the X-basis reading is plus.",
+   "narration": "Before I show you, make a prediction. What do we read if we apply H to ket plus and then measure? Let's work through it together. H turns ket plus into ket zero. So every run gives zero. That means the X-basis reading is plus. If you got that, nicely done. The takeaway: H swaps the Z and X bases. Our next topic: Hadamards on Many Qubits.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_08_s3",
    "section": "Changing Basis with H",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "circuit",
@@ -714,16 +749,19 @@
     "2¹⁰ = 1024 bit-strings",
     "All 1024 equal, from only 10 gates"
    ],
-   "narration": "Pause: how many equal amplitudes do ten Hadamards create? With ten qubits there are two to the ten bit-strings. That is ten twenty-four. All of them get equal amplitudes, from only ten gates.",
+   "narration": "Here is a calculation to try. How many equal amplitudes do ten Hadamards create? Let's check. With ten qubits there are two to the ten bit-strings. That is ten twenty-four. All of them get equal amplitudes, from only ten gates. If you chose something else, compare your reasoning with these steps. Next: Superposition Is Not a Speedup.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_09_s3",
    "section": "Hadamards on Many Qubits",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -788,16 +826,19 @@
     "No answer comes out by itself",
     "Interference is the real ingredient"
    ],
-   "narration": "Pause: someone says ten qubits check all ten twenty-four inputs at once. What is missing? Measuring gives just one random input. No answer comes out by itself. The real ingredient is the interference that follows.",
+   "narration": "Before we move on, let me ask you something. someone says ten qubits check all ten twenty-four inputs at once. What is missing? Here is the reasoning. Measuring gives just one random input. No answer comes out by itself. The real ingredient is the interference that follows. The key point: Measuring a uniform superposition gives a random string. Let's bring everything from this class together.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_10_s3",
    "section": "Superposition Is Not a Speedup",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -844,10 +885,14 @@
     "H·X·H = Z",
     "Z|+⟩ = |−⟩"
    ],
-   "narration": "Quick check: what is H X H applied to ket plus? First, H X H equals Z. And Z turns ket plus into ket minus.",
+   "narration": "Here is your end-of-class challenge. Quick check: what is H X H applied to ket plus? Let's see. First, H X H equals Z. And Z turns ket plus into ket minus. If you reached this answer, well done.",
    "id": "seg_11_s2",
    "section": "Recap",
-   "durationInSeconds": 13
+   "durationInSeconds": 13,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false,
+   "subheading": "H·X·H |+⟩ = ?"
   },
   {
    "type": "outro",

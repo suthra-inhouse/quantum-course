@@ -15,6 +15,20 @@
    "durationInSeconds": 15
   },
   {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "CNOT · (|0⟩ + |1⟩)/√2 ⊗ |1⟩ = ?",
+   "steps": [
+    "|01⟩ → |01⟩, |11⟩ → |10⟩",
+    "Result: (|01⟩ + |10⟩)/√2 = |Ψ⁺⟩"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "narration": "First, a quick question from our previous class. Quick check: what does CNOT do to ket plus on the control, with ket one on the target? Let's check. Zero one stays zero one, and one one becomes one zero. The result is the Bell state psi plus."
+  },
+  {
    "type": "comparison",
    "beat": "intuition",
    "sources": [
@@ -128,16 +142,19 @@
     "Rotate it onto Z with H",
     "Then read 0 as +1 and 1 as −1"
    ],
-   "narration": "Pause: how do we measure the observable X, if hardware only reads Z? X's eigenbasis is ket plus and ket minus. A Hadamard rotates that basis onto Z. Then we read zero as plus one and one as minus one.",
+   "narration": "One quick question before we continue. How do we measure the observable X, if hardware only reads Z? Let's see. X's eigenbasis is ket plus and ket minus. A Hadamard rotates that basis onto Z. Then we read zero as plus one and one as minus one. So, remember: Eigenvalues are the possible results; Paulis give ±1. Keep this in mind as we move on to Single-Qubit Expectation Values.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_02_s3",
    "section": "Observables and Their Values",
-   "durationInSeconds": 20
+   "durationInSeconds": 20,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -198,16 +215,19 @@
     "√((1 − 0.16)/1000) ≈ 0.03",
     "Report ⟨Z⟩ = 0.40 ± 0.03"
    ],
-   "narration": "Pause: how precise is that zero point four? The error is about the square root of one minus Z squared, over the shots. That gives about zero point zero three. So we report zero point four, plus or minus zero point zero three.",
+   "narration": "Work this one out yourself first. How precise is that zero point four? Let's work through it together. The error is about the square root of one minus Z squared, over the shots. That gives about zero point zero three. So we report zero point four, plus or minus zero point zero three. If you chose something else, compare your reasoning with these steps. Our next topic: Expectation from the State.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_03_s3",
    "section": "Single-Qubit Expectation Values",
-   "durationInSeconds": 22
+   "durationInSeconds": 22,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -266,16 +286,19 @@
     "−0.28 is the long-run average",
     "Slightly more ones than zeros"
    ],
-   "narration": "Pause: can a single shot ever give minus zero point two eight? No, each shot gives plus one or minus one only. Minus zero point two eight is the long-run average. It tells us ones are slightly more common than zeros.",
+   "narration": "Decide for yourself first. Can a single shot ever give minus zero point two eight? Let's check. No, each shot gives plus one or minus one only. Minus zero point two eight is the long-run average. It tells us ones are slightly more common than zeros. Keep this in mind: Rotate first for X or Y. Next: Parity Observables.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_04_s3",
    "section": "Expectation from the State",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "bar_chart",
@@ -349,16 +372,19 @@
     "A strong positive correlation",
     "ZZ terms model pair interactions, as in Max-Cut"
    ],
-   "narration": "Pause: what does zero point eight tell us? The two bits usually match. That is a strong positive correlation between the qubits. Terms like this describe pair interactions, for example in Max-Cut problems.",
+   "narration": "Let's put that idea to work. What does zero point eight tell us? Here is the reasoning. The two bits usually match. That is a strong positive correlation between the qubits. Terms like this describe pair interactions, for example in Max-Cut problems. Next up: Correlations of a Bell State.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_05_s3",
    "section": "Parity Observables",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -422,16 +448,19 @@
     "Every shot has odd parity: −1",
     "⟨Z⊗Z⟩ = −1"
    ],
-   "narration": "Pause: what is Z Z for psi plus? Only zero one and one zero appear. Every shot has odd parity, worth minus one. So the expectation is exactly minus one.",
+   "narration": "Here is a prediction for you to make. What is Z Z for psi plus? Let's see. Only zero one and one zero appear. Every shot has odd parity, worth minus one. So the expectation is exactly minus one. If your answer was different, look for the step where it changed. Keep this in mind as we move on to Hamiltonians as Pauli Sums.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_06_s3",
    "section": "Correlations of a Bell State",
-   "durationInSeconds": 15
+   "durationInSeconds": 15,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -482,16 +511,19 @@
     "0.3 × 0.2 = 0.06",
     "⟨H⟩ = 0.46"
    ],
-   "narration": "Pause: suppose we measured Z Z equal to zero point eight and X I equal to zero point two. What is the energy? Zero point five times zero point eight is zero point four. Zero point three times zero point two is zero point zero six. So the energy is zero point four six.",
+   "narration": "Work this one out yourself first. suppose we measured Z Z equal to zero point eight and X I equal to zero point two. What is the energy? Let's work through it together. Zero point five times zero point eight is zero point four. Zero point three times zero point two is zero point zero six. So the energy is zero point four six. If you got that, nicely done. The takeaway: Different terms need different bases; Estimator automates this. Our next topic: The GHZ State.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_07_s3",
    "section": "Hamiltonians as Pauli Sums",
-   "durationInSeconds": 27
+   "durationInSeconds": 27,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "measurement",
@@ -558,16 +590,19 @@
     "Each CNOT adds error",
     "Fidelity shows how many qubits a device can entangle"
    ],
-   "narration": "Pause: why do labs report GHZ fidelity as a benchmark? Each extra qubit needs another CNOT. Each CNOT adds error. So the fidelity shows how many qubits a device can reliably entangle.",
+   "narration": "Try to put this in your own words. Why do labs report GHZ fidelity as a benchmark? Let's check. Each extra qubit needs another CNOT. Each CNOT adds error. So the fidelity shows how many qubits a device can reliably entangle. Keep this in mind: All qubits agree; fidelity falls with n. Next: Building GHZ States Efficiently.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_08_s3",
    "section": "The GHZ State",
-   "durationInSeconds": 16
+   "durationInSeconds": 16,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "circuit",
@@ -648,16 +683,19 @@
     "Tree: log₂ 16 = 4 layers",
     "Same 15 CNOTs, far shallower"
    ],
-   "narration": "Pause: for sixteen qubits, how deep is each layout? A chain needs about sixteen layers. A tree needs log base two of sixteen, which is four. Both use fifteen CNOTs, but the tree is far shallower.",
+   "narration": "Grab a pen for this one. For sixteen qubits, how deep is each layout? Here is the reasoning. A chain needs about sixteen layers. A tree needs log base two of sixteen, which is four. Both use fifteen CNOTs, but the tree is far shallower. If that matches your answer, great. The key point: H plus n − 1 CNOTs. Next up: The W State.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_09_s3",
    "section": "Building GHZ States Efficiently",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -723,16 +761,19 @@
     "So every shot shows exactly one 1",
     "Never 000 and never 111"
    ],
-   "narration": "Pause: how many ones will each shot of the W state show? Every term contains exactly one one. So every shot shows exactly one. You never see all zeros or all ones.",
+   "narration": "Let's see if you can predict the result. How many ones will each shot of the W state show? Let's see. Every term contains exactly one one. So every shot shows exactly one. You never see all zeros or all ones. If you reached this answer, well done. So, remember: Needs controlled rotations. Keep this in mind as we move on to Fragile versus Robust.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_10_s3",
    "section": "The W State",
-   "durationInSeconds": 16
+   "durationInSeconds": 16,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -794,16 +835,19 @@
     "Losing a W qubit leaves pairs entangled",
     "Choose W"
    ],
-   "narration": "Pause: a network expects to lose photons now and then. Should it share GHZ or W states? Losing a GHZ qubit destroys all the entanglement. Losing a W qubit still leaves an entangled pair. So choose W.",
+   "narration": "Here is a question for you. a network expects to lose photons now and then. Should it share GHZ or W states? Let's work through it together. Losing a GHZ qubit destroys all the entanglement. Losing a W qubit still leaves an entangled pair. So choose W. The takeaway: Measuring a GHZ qubit leaves a product state; W stays entangled. Time to review what we covered.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_11_s3",
    "section": "Fragile versus Robust",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -850,10 +894,14 @@
     "Even: 800, odd: 200",
     "(800 − 200)/1000 = 0.6"
    ],
-   "narration": "Quick check: counts of four hundred, one hundred, one hundred and four hundred. What is Z Z? Even parity gives eight hundred, odd gives two hundred. So Z Z is six hundred over a thousand, zero point six.",
+   "narration": "One last challenge before we finish. Quick check: counts of four hundred, one hundred, one hundred and four hundred. What is Z Z? Let's check. Even parity gives eight hundred, odd gives two hundred. So Z Z is six hundred over a thousand, zero point six. If you got that, nicely done.",
    "id": "seg_12_s2",
    "section": "Recap",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false,
+   "subheading": "00: 400, 01: 100, 10: 100, 11: 400.  ⟨Z⊗Z⟩ = ?"
   },
   {
    "type": "outro",

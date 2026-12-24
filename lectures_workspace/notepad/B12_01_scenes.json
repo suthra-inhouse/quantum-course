@@ -15,6 +15,20 @@
    "durationInSeconds": 14
   },
   {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "Diagonal: 97%, 96%, 95%, 95%.  Success rate?",
+   "steps": [
+    "(97 + 96 + 95 + 95) / 4",
+    "≈ 95.75%"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "narration": "Let us warm up with one question from last class. The confusion matrix diagonal reads ninety-seven, ninety-six, ninety-five and ninety-five percent. What is the overall success rate? Let's see. Average them. That gives about ninety-five point seven five percent."
+  },
+  {
    "type": "comparison",
    "beat": "intuition",
    "sources": [
@@ -127,16 +141,19 @@
     "Then no algorithm would be needed",
     "Strict rules keep the comparison fair"
    ],
-   "narration": "Pause: why are we not allowed to peek inside the oracle? Peeking could reveal the answer directly. Then no algorithm would be needed at all. The strict rules keep the comparison fair.",
+   "narration": "Try to put this in your own words. Why are we not allowed to peek inside the oracle? Let's work through it together. Peeking could reveal the answer directly. Then no algorithm would be needed at all. The strict rules keep the comparison fair. The takeaway: Count oracle calls, not internal gates. Our next topic: Bit Oracles.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_02_s3",
    "section": "The Black-Box Model",
-   "durationInSeconds": 16
+   "durationInSeconds": 16,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -195,16 +212,19 @@
     "Then X on y gives y ⊕ x ⊕ 1",
     "That is y ⊕ NOT x"
    ],
-   "narration": "Pause: how would you build the oracle for f of x equal to NOT x? A CNOT from x to y gives y XOR x. Then an X on y adds one more flip. That gives y XOR NOT x, exactly as required.",
+   "narration": "Let's check that this idea is clear. How would you build the oracle for f of x equal to NOT x? Let's check. A CNOT from x to y gives y XOR x. Then an X on y adds one more flip. That gives y XOR NOT x, exactly as required. Next: Phase Oracles.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_03_s3",
    "section": "Bit Oracles",
-   "durationInSeconds": 22
+   "durationInSeconds": 22,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -274,16 +294,19 @@
     "Each outcome still has probability 1/4",
     "The mark is invisible without interference"
    ],
-   "narration": "Pause: if we measured right after the CZ, could we spot the marked input? Every amplitude still has size one half. So every outcome still has probability one quarter. Without interference, the mark is invisible.",
+   "narration": "Here is a circuit question. If we measured right after the CZ, could we spot the marked input? Here is the reasoning. Every amplitude still has size one half. So every outcome still has probability one quarter. Without interference, the mark is invisible. If you got that, nicely done. Next up: From Bit Oracle to Phase Oracle.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_04_s3",
    "section": "Phase Oracles",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -342,16 +365,19 @@
     "Algorithms usually want phase oracles",
     "One |−⟩ converts with no redesign"
    ],
-   "narration": "Pause: why is this conversion so useful? Oracles are naturally built from reversible logic, as bit oracles. But most algorithms want phase oracles. A single output qubit in ket minus converts one into the other, with no redesign.",
+   "narration": "Try to put this in your own words. Why is this conversion so useful? Let's see. Oracles are naturally built from reversible logic, as bit oracles. But most algorithms want phase oracles. A single output qubit in ket minus converts one into the other, with no redesign. Keep this in mind as we move on to Deutsch's Problem.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_05_s3",
    "section": "From Bit Oracle to Phase Oracle",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -414,16 +440,19 @@
     "f could be f₁ (constant) or f₃ (balanced)",
     "We must also query f(1): two queries"
    ],
-   "narration": "Pause: classically, could one query ever settle it? Suppose we learn f of zero equals zero. Then f could be the constant f one, or the balanced f three. So we must also query f of one, two queries in total.",
+   "narration": "Work this one out yourself first. Classically, could one query ever settle it? Let's work through it together. Suppose we learn f of zero equals zero. Then f could be the constant f one, or the balanced f three. So we must also query f of one, two queries in total. If that matches your answer, great. The takeaway: Four one-bit functions: two constant, two balanced. Our next topic: Preparing the Input.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_06_s3",
    "section": "Deutsch's Problem",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "circuit",
@@ -495,16 +524,19 @@
     "X|+⟩ = |+⟩: no sign appears",
     "No kickback, so no answer"
    ],
-   "narration": "Pause: what if we forgot the X, so the second qubit started in zero? The Hadamard would give ket plus, not ket minus. Flipping ket plus changes nothing, so no sign appears. Without kickback, there is no answer.",
+   "narration": "Let's see if you can predict the result. What if we forgot the X, so the second qubit started in zero? Let's check. The Hadamard would give ket plus, not ket minus. Flipping ket plus changes nothing, so no sign appears. Without kickback, there is no answer. If you reached this answer, well done. Next: One Oracle Call.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_07_s3",
    "section": "Preparing the Input",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -566,16 +598,19 @@
     "First qubit: (−|0⟩ + |1⟩)/√2 = −|−⟩",
     "Balanced → ±|−⟩, as expected"
    ],
-   "narration": "Pause: what happens for the NOT function? Ket zero gets minus one, and ket one gets plus one. So the first qubit is minus ket zero plus ket one, which is minus ket minus. Balanced, as expected.",
+   "narration": "Time to test the idea. What happens for the NOT function? Here is the reasoning. Ket zero gets minus one, and ket one gets plus one. So the first qubit is minus ket zero plus ket one, which is minus ket minus. Balanced, as expected. Next up: Readout by Interference.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_08_s3",
    "section": "One Oracle Call",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "circuit",
@@ -667,16 +702,19 @@
     "First qubit ends in ±|+⟩",
     "Final H gives 0 every time"
    ],
-   "narration": "Pause: replace the CNOT with an X on the second qubit, the constant one function. What do we measure? F is constant, so the first qubit ends in ket plus. The final Hadamard gives zero, every time.",
+   "narration": "Think about what this circuit does. replace the CNOT with an X on the second qubit, the constant one function. What do we measure? Let's see. F is constant, so the first qubit ends in ket plus. The final Hadamard gives zero, every time. If you got that, nicely done. So, remember: Deterministic, one query. Keep this in mind as we move on to Why This Tiny Algorithm Matters.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_09_s3",
    "section": "Readout by Interference",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -740,16 +778,19 @@
     "That is f(0) ⊕ f(1)",
     "A global property, from one query"
    ],
-   "narration": "Pause: after running Deutsch's algorithm, do we know f of zero and f of one? No, only whether they are equal. That is f of zero XOR f of one. A global property, learned from one query.",
+   "narration": "Let's check that this idea is clear. After running Deutsch's algorithm, do we know f of zero and f of one? Let's work through it together. No, only whether they are equal. That is f of zero XOR f of one. A global property, learned from one query. The takeaway: Same preparation in Deutsch–Jozsa and Bernstein–Vazirani. Let's bring everything from this class together.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_10_s3",
    "section": "Why This Tiny Algorithm Matters",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -796,10 +837,14 @@
     "f(0) = f(1): constant",
     "Output 0"
    ],
-   "narration": "Quick check: f of zero is one and f of one is one. What does Deutsch's algorithm output? The two values are equal, so f is constant. The output is zero.",
+   "narration": "Here is your end-of-class challenge. Quick check: f of zero is one and f of one is one. What does Deutsch's algorithm output? Let's check. The two values are equal, so f is constant. The output is zero. If that matches your answer, great.",
    "id": "seg_11_s2",
    "section": "Recap",
-   "durationInSeconds": 16
+   "durationInSeconds": 16,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false,
+   "subheading": "f(0) = 1, f(1) = 1:  Deutsch's output = ?"
   },
   {
    "type": "outro",

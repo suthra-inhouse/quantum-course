@@ -15,6 +15,23 @@
    "durationInSeconds": 14
   },
   {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "beat": "check",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "|3 + 4i| = ?",
+   "steps": [
+    "3² + 4² = 9 + 16 = 25",
+    "|3 + 4i| = √25 = 5"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "holdAfter": 1,
+   "holdText": "Let us warm up with one question from last class. Quick check: what is the size of three plus four i?",
+   "narration": "Let us warm up with one question from last class. Quick check: what is the size of three plus four i? Here is the reasoning. Square three and four to get nine and sixteen, summing to twenty-five. The square root is five. Good. Now let's see what today's class adds."
+  },
+  {
    "type": "equation_build",
    "beat": "example",
    "heading": "Warm-up: last class’s homework",
@@ -191,16 +208,21 @@
     "Bottom: i × i = i² = −1",
     "Result: [i, −1]"
    ],
-   "narration": "Now, let's see what happens when we scale by the imaginary unit i. What is i times the vector one, i? The top entry becomes i times one, which is i. The bottom entry becomes i times i, which is minus one. So the result is the column i, minus one.",
+   "narration": "Here is a calculation to try. Now, let's see what happens when we scale by the imaginary unit i. What is i times the vector one, i? Let's check. The top entry becomes i times one, which is i. The bottom entry becomes i times i, which is minus one. So the result is the column i, minus one. If you reached this answer, well done. Keep this in mind: Vectors add entry by entry and scale by a number. Next: Kets: Names for Columns.",
    "stageCues": [
     0,
     1,
-    2,
-    3
+    4,
+    5
    ],
    "id": "seg_02_s3",
    "section": "Adding and Scaling Vectors",
-   "durationInSeconds": 25
+   "durationInSeconds": 25,
+   "holdAfter": 2,
+   "holdText": "Here is a calculation to try. Now, let's see what happens when we scale by the imaginary unit i. What is i times the vector one, i?",
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "vector_plane",
@@ -283,16 +305,21 @@
     "Bottom entry goes with |1⟩: −0.6|1⟩",
     "Result: 0.8|0⟩ − 0.6|1⟩"
    ],
-   "narration": "Now, let's test our understanding: how would you write the column vector zero point eight, minus zero point six using kets? The top entry goes with ket zero. The bottom entry goes with ket one. So it is zero point eight ket zero, minus zero point six ket one.",
+   "narration": "Try this one yourself. Now, let's test our understanding: how would you write the column vector zero point eight, minus zero point six using kets? Here is the reasoning. The top entry goes with ket zero. The bottom entry goes with ket one. So it is zero point eight ket zero, minus zero point six ket one. Next up: Linear Combinations Are Superpositions.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_03_s3",
    "section": "Kets: Names for Columns",
-   "durationInSeconds": 25
+   "durationInSeconds": 25,
+   "holdAfter": 1,
+   "holdText": "Try this one yourself. Now, let's test our understanding: how would you write the column vector zero point eight, minus zero point six using kets?",
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "vector_plane",
@@ -392,16 +419,21 @@
     "What is special is the physical meaning",
     "Amplitudes set probabilities, and their phases matter later"
    ],
-   "narration": "Before moving ahead, consider this key conceptual question: is superposition mysterious mathematics? No, mathematically it is just adding scaled vectors. What is special is its physical meaning. The amplitudes set the probabilities, and their phases will matter later in the course.",
+   "narration": "Decide for yourself first. Before moving ahead, consider this key conceptual question: is superposition mysterious mathematics? Let's see. No, mathematically it is just adding scaled vectors. What is special is its physical meaning. The amplitudes set the probabilities, and their phases will matter later in the course. So, remember: A linear combination of basis states is a superposition. Keep this in mind as we move on to Basis and Independence.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_04_s3",
    "section": "Linear Combinations Are Superpositions",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "holdAfter": 1,
+   "holdText": "Decide for yourself first. Before moving ahead, consider this key conceptual question: is superposition mysterious mathematics?",
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": true
   },
   {
    "type": "equation_build",
@@ -513,16 +545,21 @@
     "One is built from the other",
     "So no: they cannot form a basis"
    ],
-   "narration": "Here is a crucial check: are the vectors one, one and two, two truly independent? Two, two is just two times one, one. So one is built from the other. They are not independent, and cannot form a basis.",
+   "narration": "Yes or no: decide before the reveal. Here is a crucial check: are the vectors one, one and two, two truly independent? Let's work through it together. Two, two is just two times one, one. So one is built from the other. They are not independent, and cannot form a basis. The takeaway: A basis builds every vector in exactly one way. Our next topic: Dimension Doubles with Each Qubit.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_05_s3",
    "section": "Basis and Independence",
-   "durationInSeconds": 20
+   "durationInSeconds": 20,
+   "holdAfter": 1,
+   "holdText": "Yes or no: decide before the reveal. Here is a crucial check: are the vectors one, one and two, two truly independent?",
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "bar_chart",
@@ -595,16 +632,21 @@
     "000, 001, 010, 011, 100, 101, 110, 111",
     "2³ = 8 entries"
    ],
-   "narration": "Notice how quickly dimension grows: what are the basis labels for three qubits? Every three-bit string is one label. They run from zero zero zero up to one one one. That is two cubed, eight entries.",
+   "narration": "Before we move on, let me ask you something. Notice how quickly dimension grows: what are the basis labels for three qubits? Let's check. Every three-bit string is one label. They run from zero zero zero up to one one one. That is two cubed, eight entries. Next: The Inner Product.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_06_s3",
    "section": "Dimension Doubles with Each Qubit",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "holdAfter": 1,
+   "holdText": "Before we move on, let me ask you something. Notice how quickly dimension grows: what are the basis labels for three qubits?",
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -665,16 +707,21 @@
     "⟨b|a⟩ = ((1 − i)/2)* = (1 + i)/2",
     "Same size, so the same 0.5"
    ],
-   "narration": "Now, notice what happens when we reverse the order and compute the inner product of b with a. Swapping the order conjugates the result. So it becomes one plus i, over two. Its size is unchanged, so the squared size is still zero point five.",
+   "narration": "Grab a pen for this one. Now, notice what happens when we reverse the order and compute the inner product of b with a. Here is the reasoning. Swapping the order conjugates the result. So it becomes one plus i, over two. Its size is unchanged, so the squared size is still zero point five. If you chose a different answer, let's trace that step together. Next up: Length and Normalisation.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_07_s3",
    "section": "The Inner Product",
-   "durationInSeconds": 23
+   "durationInSeconds": 23,
+   "holdAfter": 1,
+   "holdText": "Grab a pen for this one. Now, notice what happens when we reverse the order and compute the inner product of b with a.",
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -764,16 +811,21 @@
     "Length = 5",
     "Divide: [0.6, 0.8], since 0.36 + 0.64 = 1"
    ],
-   "narration": "Let's apply this directly: how would you normalise the vector three, four to unit length? Its inner product with itself is nine plus sixteen, twenty-five. So its length is five. Dividing gives zero point six, zero point eight, whose squares add to one.",
+   "narration": "Let's do a short calculation. Let's apply this directly: how would you normalise the vector three, four to unit length? Let's see. Its inner product with itself is nine plus sixteen, twenty-five. So its length is five. Dividing gives zero point six, zero point eight, whose squares add to one. If you reached this answer, well done. So, remember: States have length 1; divide by the norm. Keep this in mind as we move on to Orthogonal Vectors.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_08_s3",
    "section": "Length and Normalisation",
-   "durationInSeconds": 22
+   "durationInSeconds": 22,
+   "holdAfter": 1,
+   "holdText": "Let's do a short calculation. Let's apply this directly: how would you normalise the vector three, four to unit length?",
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": true
   },
   {
    "type": "vector_plane",
@@ -914,16 +966,21 @@
     "A spy who reads them makes mistakes",
     "Those mistakes can be detected"
    ],
-   "narration": "Consider the physical consequence: why would quantum cryptography deliberately use overlapping states? Overlapping states can never be told apart with certainty. So anyone trying to read them makes mistakes. And those mistakes can be detected.",
+   "narration": "Explain this to yourself first. Consider the physical consequence: why would quantum cryptography deliberately use overlapping states? Take your time, and pause the video if you need to. Let's work through it together. Overlapping states can never be told apart with certainty. So anyone trying to read them makes mistakes. And those mistakes can be detected. The takeaway: Orthogonal states are perfectly distinguishable. Our next topic: Orthonormal Bases and Probabilities.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    4,
+    5,
+    6
    ],
    "id": "seg_09_s3",
    "section": "Orthogonal Vectors",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "holdAfter": 2,
+   "holdText": "Explain this to yourself first. Consider the physical consequence: why would quantum cryptography deliberately use overlapping states? Take your time, and pause the video if you need to.",
+   "thinkSeconds": 12,
+   "invitePause": true,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -1026,16 +1083,21 @@
     "⟨−|+⟩ = 0, so P(−) = 0",
     "Certain: the basis decides what we see"
    ],
-   "narration": "Now, predict what happens if we measure ket plus in the basis of ket plus and ket minus instead. Its overlap with ket plus is one, so that result is certain. Its overlap with ket minus is zero. So the basis we choose decides what we see.",
+   "narration": "Let's see if you can predict the result. Now, predict what happens if we measure ket plus in the basis of ket plus and ket minus instead. Let's check. Its overlap with ket plus is one, so that result is certain. Its overlap with ket minus is zero. So the basis we choose decides what we see. If you got that, nicely done. Keep this in mind: Orthonormal: unit length and mutually orthogonal. Let's bring everything from this class together.",
    "stageCues": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "id": "seg_10_s3",
    "section": "Orthonormal Bases and Probabilities",
-   "durationInSeconds": 24
+   "durationInSeconds": 24,
+   "holdAfter": 1,
+   "holdText": "Let's see if you can predict the result. Now, predict what happens if we measure ket plus in the basis of ket plus and ket minus instead.",
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -1083,10 +1145,16 @@
     "⟨v|v⟩ = 1·1 + (−i)·i = 1 + 1 = 2",
     "Normalised: [1, i]/√2"
    ],
-   "narration": "Quick check: normalise the vector one, i. With conjugation, its inner product with itself is one plus minus i times i, which is one plus one, two. So the normalised vector is one, i, over root two.",
+   "narration": "Here is your end-of-class challenge. Quick check: normalise the vector one, i. Here is the reasoning. With conjugation, its inner product with itself is one plus minus i times i, which is one plus one, two. So the normalised vector is one, i, over root two. If you chose something else, compare your reasoning with these steps.",
    "id": "seg_11_s2",
    "section": "Recap",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "holdAfter": 1,
+   "holdText": "Here is your end-of-class challenge. Quick check: normalise the vector one, i.",
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false,
+   "subheading": "Normalise [1, i]"
   },
   {
    "type": "outro",

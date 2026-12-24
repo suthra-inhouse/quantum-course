@@ -738,40 +738,129 @@ export const InnerProductStage: React.FC<StageProps> = ({ t, w, spec }) => {
   );
 };
 
-// ═══ F · knowledge check (question + quiet thinking progress bar) ═════════════════════════════════════════
+// ═══ F · knowledge check (question + quiet thinking progress bar + options + visual reference) ═════════
 export const CheckStage: React.FC<StageProps & { qCue: number }> = ({ t, w, h, scene, qCue }) => {
   const p0 = prog(t, t.start, 8);
   const pq = prog(t, t.start + 3, 8);
-  const qEnd = cueAt(t, qCue + 1) > cueAt(t, qCue) ? cueAt(t, qCue + 1) : t.end;
-  const holdStart = t.holdEnd !== undefined ? t.holdEnd - 120 : qEnd;
-  const think = t.holdEnd !== undefined ? interpolate(t.frame, [holdStart, t.holdEnd], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }) : 0;
+  const qEnd = t.qEnd ?? (cueAt(t, qCue + 1) > cueAt(t, qCue) ? cueAt(t, qCue + 1) : t.end);
+  const holdEnd = t.holdEnd ?? qEnd + 138;
+  const think = t.holdEnd !== undefined ? interpolate(t.frame, [qEnd, holdEnd], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }) : 0;
+  const remSec = Math.max(0, Math.ceil((holdEnd - t.frame) / 30));
   const rawQ = String(scene.subheading ?? scene.question ?? scene.heading ?? '').trim();
   const qText = rawQ && !rawQ.endsWith('?') ? `${rawQ}?` : rawQ;
-  const qSize = qText.length > 65 ? 42 : 48;
+  const options: string[] = Array.isArray(scene.options) ? scene.options.slice(0, 4) : [];
+  const revItems: Array<{ question?: string; topic?: string }> = Array.isArray(scene.revisionItems) ? scene.revisionItems.slice(0, 4) : [];
+  const qSize = qText.length > 70 ? 40 : 46;
   const qLines = wrapText(qText, qSize, w - 220, true, 600).slice(0, 3);
-  const hint = scene.formula ? `Given: ${scene.formula}` : scene.section ? `Topic: ${scene.section}` : 'Predict the result before the reveal';
-  const barW = Math.min(640, w - 240);
+  const sameAsQ = (x: unknown) => String(x ?? '').replace(/[\s?]/g, '') === qText.replace(/[\s?]/g, '');
+  const hint = scene.formula && !sameAsQ(scene.formula) ? `Given: ${scene.formula}` : scene.refersToVisual ? 'Use the lesson diagram / state shown on screen' : 'Work it out before the reveal'; // no "Topic:" hint: it repeated the header
+  const barW = Math.min(680, w - 240);
   const barX = (w - barW) / 2;
-  const barY = Math.min(h - 90, 660);
+  const barY = Math.min(h - 86, 676);
+
   return (
     <g>
-      <T x={w / 2} y={96} size={TYPE_MC.small} anchor="middle" color={MC.amber} weight={700} opacity={p0}>KNOWLEDGE CHECK</T>
-      <T x={w / 2} y={152} size={fitSize(scene.heading ?? '', TYPE_MC.subtitle, w - 160, false, 600)} anchor="middle" color={MC.muted} opacity={p0}>{scene.heading ?? ''}</T>
-      <g opacity={pq} transform={`translate(0 ${(1 - pq) * 14})`}>
-        <Card x={80} y={200} w={w - 160} h={270} color={MC.amber} fill={0.1} edge={1.6} r={22} />
-        {qLines.map((ln, idx) => (
-          <T key={idx} x={w / 2} y={288 + idx * (qSize * 1.3) + (qLines.length === 1 ? 45 : 0)} size={qSize} anchor="middle" math weight={600} color={MC.text}>{ln}</T>
-        ))}
-      </g>
-      <g opacity={pq}>
-        <Card x={80} y={500} w={w - 160} h={84} color={MC.cyan} fill={0.07} edge={1.2} r={14} />
-        <T x={w / 2} y={552} size={fitSize(hint, 30, w - 200, true, 500)} anchor="middle" math color={MC.muted}>{hint}</T>
-      </g>
+      <T x={w / 2} y={84} size={TYPE_MC.small} anchor="middle" color={MC.amber} weight={700} opacity={p0}>
+        {revItems.length ? 'MODULE REVISION' : 'KNOWLEDGE CHECK'}
+      </T>
+      <T x={w / 2} y={136} size={fitSize(scene.heading ?? '', TYPE_MC.subtitle, w - 160, false, 600)} anchor="middle" color={MC.muted} opacity={p0}>
+        {scene.heading ?? ''}
+      </T>
+
+      {revItems.length ? (
+        <g opacity={pq}>
+          {revItems.map((it, idx) => {
+            const ry = 176 + idx * 112;
+            const qt = String(it.question ?? '');
+            return (
+              <g key={idx}>
+                <Card x={80} y={ry} w={w - 160} h={96} color={MC.amber} fill={0.08} edge={1.3} r={16} />
+                <T x={114} y={ry + 58} size={fitSize(`${idx + 1}. ${qt}`, 32, w - 230, true, 600)} math color={MC.text} weight={600}>
+                  {`${idx + 1}. ${qt}`}
+                </T>
+              </g>
+            );
+          })}
+        </g>
+      ) : (
+        <>
+          <g opacity={pq} transform={`translate(0 ${(1 - pq) * 12})`}>
+            <Card x={80} y={182} w={w - 160} h={options.length ? 210 : 264} color={MC.amber} fill={0.1} edge={1.6} r={22} />
+            {qLines.map((ln, idx) => (
+              <T key={idx} x={w / 2} y={(options.length ? 250 : 268) + idx * (qSize * 1.28) + (qLines.length === 1 ? 36 : 0)} size={qSize} anchor="middle" math weight={600} color={MC.text}>
+                {ln}
+              </T>
+            ))}
+          </g>
+          {options.length > 0 ? (
+            <g opacity={pq}>
+              {options.map((opt, idx) => {
+                const col = idx % 2;
+                const row = Math.floor(idx / 2);
+                const ow = (w - 188) / 2;
+                const ox = 80 + col * (ow + 28);
+                const oy = 414 + row * 94;
+                return (
+                  <g key={idx}>
+                    <Card x={ox} y={oy} w={ow} h={78} color={MC.cyan} fill={0.07} edge={1.2} r={14} />
+                    <T x={ox + 28} y={oy + 49} size={fitSize(opt, 30, ow - 56, true, 500)} math color={MC.text}>
+                      {opt}
+                    </T>
+                  </g>
+                );
+              })}
+            </g>
+          ) : (
+            <g opacity={pq}>
+              <Card x={80} y={474} w={w - 160} h={84} color={MC.cyan} fill={0.07} edge={1.2} r={14} />
+              <T x={w / 2} y={526} size={fitSize(hint, 30, w - 200, true, 500)} anchor="middle" math color={MC.muted}>
+                {hint}
+              </T>
+            </g>
+          )}
+        </>
+      )}
+
       <g opacity={pq}>
         <rect x={barX} y={barY} width={barW} height={10} rx={5} fill={MC.panelEdge} />
-        <rect x={barX} y={barY} width={barW * Math.max(0.03, think)} height={10} rx={5} fill={MC.amber} />
-        <T x={w / 2} y={barY + 42} size={TYPE_MC.small} anchor="middle" color={MC.muted}>Thinking interval — predict before the reveal</T>
+        <rect x={barX} y={barY} width={barW * Math.max(0.02, think)} height={10} rx={5} fill={MC.amber} />
+        <T x={w / 2} y={barY + 42} size={TYPE_MC.small} anchor="middle" color={MC.muted}>
+          {scene.invitePause
+            ? `Pause the video if you need more time (${remSec}s)`
+            : `Thinking interval — predict before the reveal (${remSec}s)`}
+        </T>
       </g>
+    </g>
+  );
+};
+
+// ═══ F2 · module revision reveal ══════════════════════════════════════════════════════════════════════════
+export const ModuleRevisionStage: React.FC<StageProps> = ({ t, w, h, scene }) => {
+  const p0 = prog(t, t.start, 8);
+  const items: Array<{ question?: string; answer?: string; topic?: string }> = Array.isArray(scene.revisionItems) ? scene.revisionItems.slice(0, 4) : [];
+  const startY = 160;
+  const rowH = Math.min(138, Math.floor((h - startY - 40) / Math.max(1, items.length)) - 14);
+  return (
+    <g>
+      <T x={56} y={78} size={fitSize(scene.heading ?? 'Module Revision', TYPE_MC.subtitle, w - 112, false, 700)} weight={700} color={MC.cyan} opacity={p0}>
+        {scene.heading ?? 'Module Revision'}
+      </T>
+      <T x={56} y={120} size={26} color={MC.muted} opacity={p0}>Answers & key takeaways from this module</T>
+      {items.map((it, idx) => {
+        const pi = prog(t, cueAt(t, Math.min(idx + 1, Math.max(0, t.cues.length - 1))), 8);
+        const y = startY + idx * (rowH + 14);
+        return (
+          <g key={idx} opacity={0.45 + 0.55 * pi}>
+            <Card x={56} y={y} w={w - 112} h={rowH} color={MC.amber} fill={0.08} edge={1.3} r={14} />
+            <T x={84} y={y + 44} size={fitSize(`${idx + 1}. ${it.question ?? ''}`, 28, w - 170, true, 600)} math color={MC.text} weight={600}>
+              {`${idx + 1}. ${it.question ?? ''}`}
+            </T>
+            <T x={84} y={y + 92} size={fitSize(`Answer: ${it.answer ?? ''}`, 30, w - 170, true, 700)} math color={MC.amber} weight={700} opacity={pi}>
+              {`Answer: ${it.answer ?? ''}`}
+            </T>
+          </g>
+        );
+      })}
     </g>
   );
 };
@@ -1569,11 +1658,13 @@ export const MathFormulaStage: React.FC<StageProps> = ({ t, w, h, scene }) => {
         const startY = formula ? 328 : 168;
         const rowH = Math.min(100, Math.floor((h - startY - 40) / Math.max(1, items.length)) - 12);
         const y = startY + i * (rowH + 12);
-        const col = i % 2 === 0 ? MC.cyan : MC.violet;
+        const isResult = i === items.length - 1 && items.length > 1;
+        const col = isResult ? MC.amber : i % 2 === 0 ? MC.cyan : MC.violet;
         return (
           <g key={i} opacity={0.45 + 0.55 * pi} transform={`translate(0 ${(1 - pi) * 10})`}>
-            <Card x={56} y={y} w={w - 112} h={rowH} color={col} fill={0.07} edge={1.1} r={14} />
-            <T x={84} y={y + rowH * 0.64} size={Math.max(26, fitSize(pt, 38, w - 170, false, 500))} color={MC.text} weight={500}>{pt}</T>
+            <Card x={56} y={y} w={w - 112} h={rowH} color={col} fill={isResult ? 0.12 : 0.07} edge={isResult ? 1.6 : 1.1} r={14} />
+            <T x={84} y={y + rowH * 0.64} size={Math.max(26, fitSize(pt, 38, w - (isResult ? 290 : 170), false, isResult ? 700 : 500))} color={isResult ? MC.amber : MC.text} weight={isResult ? 700 : 500}>{pt}</T>
+            {isResult && <T x={w - 84} y={y + rowH * 0.62} size={20} weight={700} anchor="end" color={MC.amber}>RESULT</T>}
           </g>
         );
       })}
@@ -1630,7 +1721,8 @@ export const MeasurementStage: React.FC<StageProps> = ({ t, w, h, scene }) => {
   const p0 = prog(t, t.start, 18);
   // episode data names the field `probability`; older plans used `prob`. Never fall back to a made-up 50%.
   const outcomes: Array<{ label: string; prob?: number; probability?: number; count?: number }> = scene.outcomes ?? [];
-  const shots = scene.shots ? `${scene.shots} shots` : 'Ideal Born-rule distribution';
+  // D4 (2026-12-23): the bars are the ideal Born-rule probabilities, not sampled counts, so no "N shots" label
+  const shots = 'Ideal Born-rule distribution';
 
   return (
     <g>
@@ -2029,4 +2121,5 @@ export const STAGES: Record<string, React.FC<any>> = {
   sternGerlach: SternGerlachStage,
   photonPolarization: PhotonPolarizationStage,
   adiabaticGap: AdiabaticGapStage,
+  moduleRevision: ModuleRevisionStage,
 };

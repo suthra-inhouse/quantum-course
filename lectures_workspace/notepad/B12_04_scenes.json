@@ -15,6 +15,20 @@
    "durationInSeconds": 12
   },
   {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "Runs: y = 011 and y = 100.  s = ? (n = 3)",
+   "steps": [
+    "100 → s₀ = 0;  011 → s₁ ⊕ s₂ = 0",
+    "s₁ = s₂ = 1 → s = 011"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "narration": "Let us warm up with one question from last class. Quick check: two runs gave zero one one and one zero zero. What is s? Let's see. One zero zero says s zero is zero. Zero one one says s one equals s two. Since s is non-zero, s is zero one one."
+  },
+  {
    "type": "comparison",
    "beat": "intuition",
    "sources": [
@@ -124,16 +138,19 @@
     "Measuring precisely is sensing",
     "So it belongs to the sensing pillar"
    ],
-   "narration": "Pause: which pillar does an atomic clock belong to? It measures time with extreme precision. Precise measurement is the job of sensing. So the atomic clock sits in the sensing pillar, not computing.",
+   "narration": "One quick question before we continue. Which pillar does an atomic clock belong to? Let's check. It measures time with extreme precision. Precise measurement is the job of sensing. So the atomic clock sits in the sensing pillar, not computing. Keep this in mind: Examples: cloud QPUs, QKD fibre links, atomic clocks. Next: Quantum Computing Today.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_02_s3",
    "section": "The Three Pillars",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -199,16 +216,19 @@
     "Low error rates let results be trusted",
     "The smaller, precise device can be more useful"
    ],
-   "narration": "Pause: which is more useful, a large noisy device or a smaller one with low error rates? Noise spoils long computations. Low error rates let us trust the results. So the smaller, precise device can be the more useful one.",
+   "narration": "Before we move on, let me ask you something. Which is more useful, a large noisy device or a smaller one with low error rates? Here is the reasoning. Noise spoils long computations. Low error rates let us trust the results. So the smaller, precise device can be the more useful one. The key point: Several competing platforms, accessed through the cloud. Next up: Quantum Communication.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_03_s3",
    "section": "Quantum Computing Today",
-   "durationInSeconds": 20
+   "durationInSeconds": 20,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -270,16 +290,19 @@
     "Real devices can leak through side channels",
     "An authenticated classical channel is still needed"
    ],
-   "narration": "Pause: does physics make a real Q K D system perfectly secure? Physics protects the key itself. But real devices must still guard against side-channel attacks. And they still need an authenticated classical channel.",
+   "narration": "Decide for yourself first. Does physics make a real Q K D system perfectly secure? Let's see. Physics protects the key itself. But real devices must still guard against side-channel attacks. And they still need an authenticated classical channel. So, remember: QKD keys are secured by physics, not computational difficulty. Keep this in mind as we move on to Quantum Sensing.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_04_s3",
    "section": "Quantum Communication",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -341,16 +364,19 @@
     "Atomic clocks are already commercial products",
     "So sensing is expected to pay off earlier"
    ],
-   "narration": "Pause: which pillar do you expect to create commercial value first? Sensing does not need large error-corrected machines. Atomic clocks are already commercial products. So sensing is expected to pay off earlier than large-scale computing.",
+   "narration": "Before I show you, make a prediction. Which pillar do you expect to create commercial value first? Let's work through it together. Sensing does not need large error-corrected machines. Atomic clocks are already commercial products. So sensing is expected to pay off earlier than large-scale computing. If you got that, nicely done. The takeaway: Sensitivity that harms qubits helps sensors. Our next topic: The NISQ Era.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_05_s3",
    "section": "Quantum Sensing",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -416,10 +442,14 @@
     "Logical qubits beating physical ones",
     "Longer, reliable computations"
    ],
-   "narration": "So where is the field heading? Today's noisy physical qubits are giving way to logical qubits that outperform physical ones. And short programs should grow into longer, reliable computations as early fault tolerance arrives.",
+   "narration": "Time to test the idea. So where is the field heading? Let's check. Today's noisy physical qubits are giving way to logical qubits that outperform physical ones. And short programs should grow into longer, reliable computations as early fault tolerance arrives. Keep this in mind: Noisy, tens to thousands of qubits, not error-corrected. Next: What Is a Good Fit?.",
    "id": "seg_06_s3",
    "section": "The NISQ Era",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false,
+   "subheading": "Where Is the Field Heading?"
   },
   {
    "type": "equation_build",
@@ -483,16 +513,19 @@
     "Experts separate real opportunities from hype",
     "Always compare with a strong classical baseline"
    ],
-   "narration": "Pause: why would an employer care whether you know this boundary? Clients hear many bold claims. People who separate genuine opportunities from hype are valuable. That is why every project compares quantum results with strong classical baselines.",
+   "narration": "Say it in your own words before the reveal. Why would an employer care whether you know this boundary? Here is the reasoning. Clients hear many bold claims. People who separate genuine opportunities from hype are valuable. That is why every project compares quantum results with strong classical baselines. The key point: Ground-state energies and factoring fit; portfolio optimisation uncertain; email does not. Next up: Strong Theoretical Cases.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_07_s3",
    "section": "What Is a Good Fit?",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -554,16 +587,19 @@
     "Factoring: periodicity",
     "Chemistry: the physics of electrons"
    ],
-   "narration": "Pause: what do these two strong cases share? In both, the problem's structure matches quantum mechanics. For factoring, that structure is periodicity. For chemistry, it is the quantum physics of electrons themselves.",
+   "narration": "Try to put this in your own words. What do these two strong cases share? Let's see. In both, the problem's structure matches quantum mechanics. For factoring, that structure is periodicity. For chemistry, it is the quantum physics of electrons themselves. So, remember: Chemistry simulation and Shor's factoring have exponential-type speedups. Keep this in mind as we move on to Promising but Unproven.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_08_s3",
    "section": "Strong Theoretical Cases",
-   "durationInSeconds": 16
+   "durationInSeconds": 16,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -625,16 +661,19 @@
     "Was it the best known classical method?",
     "Has anyone since matched the result?"
    ],
-   "narration": "Pause: a headline claims quantum advantage in optimisation. What should you ask? First, which classical method was beaten? Second, was it the best known method? And third, has a classical method since matched the result?",
+   "narration": "One quick question before we continue. a headline claims quantum advantage in optimisation. What should you ask? Let's work through it together. First, which classical method was beaten? Second, was it the best known method? And third, has a classical method since matched the result? The takeaway: Optimisation and QML are active research, no general advantage yet. Our next topic: Where Quantum Does Not Help.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_09_s3",
    "section": "Promising but Unproven",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -694,17 +733,20 @@
     "Processing the outputs",
     "Beat the best classical total"
    ],
-   "narration": "Pause: what belongs in a fair comparison? Loading the input data, which can be slow. Running error correction and repeating runs for statistics. Processing the outputs. Only if the total beats the best classical approach is the advantage real.",
+   "narration": "Before we move on, let me ask you something. What belongs in a fair comparison? Let's check. Loading the input data, which can be slow. Running error correction and repeating runs for statistics. Processing the outputs. Only if the total beats the best classical approach is the advantage real. Keep this in mind: Everyday tasks stay classical. Let's bring everything from this class together.",
    "stageCues": [
-    0,
     1,
     2,
     3,
-    4
+    4,
+    5
    ],
    "id": "seg_10_s3",
    "section": "Where Quantum Does Not Help",
-   "durationInSeconds": 20
+   "durationInSeconds": 20,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -753,10 +795,58 @@
     "Strong case, needs fault tolerance",
     "Stays classical"
    ],
-   "narration": "Quick check: is simulating a catalyst molecule a good fit? Yes, it is a strong case, once fault-tolerant hardware exists. And is streaming a video a good fit? No, that task stays classical.",
+   "narration": "Here is your end-of-class challenge. Quick check: is simulating a catalyst molecule a good fit? Here is the reasoning. Yes, it is a strong case, once fault-tolerant hardware exists. And is streaming a video a good fit? No, that task stays classical. If you chose something else, compare your reasoning with these steps.",
    "id": "seg_11_s2",
    "section": "Recap",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": false,
+   "subheading": "Quick Check: Good Fit?"
+  },
+  {
+   "id": "module_revision",
+   "type": "module_revision",
+   "section": "Module Revision",
+   "heading": "B12 Module Revision",
+   "subheading": "First Quantum Algorithms & the Quantum Landscape",
+   "revisionItems": [
+    {
+     "question": "f(0) = 1, f(1) = 1:  Deutsch's output = ?",
+     "answer": "Output 0",
+     "steps": [
+      "f(0) = f(1): constant",
+      "Output 0"
+     ]
+    },
+    {
+     "question": "DJ, n = 3: measured 010.  Constant or balanced?",
+     "answer": "So f is balanced",
+     "steps": [
+      "010 is not all zeros",
+      "So f is balanced"
+     ]
+    },
+    {
+     "question": "Runs: y = 011 and y = 100.  s = ? (n = 3)",
+     "answer": "s₁ = s₂ = 1 → s = 011",
+     "steps": [
+      "100 → s₀ = 0;  011 → s₁ ⊕ s₂ = 0",
+      "s₁ = s₂ = 1 → s = 011"
+     ]
+    },
+    {
+     "question": "Quick Check: Good Fit?",
+     "answer": "Streaming a video → Stays classical",
+     "steps": [
+      "Simulating a catalyst molecule → Strong case, needs fault tolerance",
+      "Streaming a video → Stays classical"
+     ]
+    }
+   ],
+   "thinkSeconds": 30,
+   "invitePause": true,
+   "narration": "That completes this module. Before the next one, here are 4 revision questions, one from each class. Pause the video and answer them all, then play on to check. Question 1: Output 0. Question 2: So f is balanced. Question 3: s₁ = s₂ = 1 → s = 011. Question 4: Streaming a video → Stays classical."
   },
   {
    "type": "outro",

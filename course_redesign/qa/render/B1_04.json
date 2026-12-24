@@ -1,0 +1,127 @@
+{
+ "classId": "B1_04",
+ "checks": [
+  {
+   "check": "media",
+   "ok": true,
+   "detail": "{'duration': 958.33, 'video': ('h264', 1920, 1080, 30.0), 'audio': ('aac', 48000)}"
+  },
+  {
+   "check": "duration",
+   "ok": true,
+   "detail": "958.3 s vs cues 958.3 s"
+  },
+  {
+   "check": "voice = sentence list",
+   "ok": true,
+   "detail": "149 cues, 149 sentences"
+  },
+  {
+   "check": "captions = voice cues",
+   "ok": true,
+   "detail": "149 captions, 149 cues"
+  },
+  {
+   "check": "coverage",
+   "ok": true,
+   "detail": "10 planned interactions; missing []"
+  },
+  {
+   "check": "holds",
+   "ok": true,
+   "detail": "10 holds as planned"
+  },
+  {
+   "check": "question card during hold",
+   "ok": true,
+   "detail": "29 scenes planned; without card []"
+  },
+  {
+   "check": "presenter E1 track",
+   "ok": true,
+   "detail": "957.23 s vs 958.3 s"
+  },
+  {
+   "check": "wording",
+   "ok": true,
+   "detail": "banned []; forbidden headings []"
+  }
+ ],
+ "problems": [],
+ "durationSeconds": 958.3,
+ "interactions": 10,
+ "holds": [
+  {
+   "sceneId": "warmup_recall",
+   "plannedSeconds": 8.0,
+   "measuredSeconds": 8.0,
+   "afterSentence": 2,
+   "question": "Which product is it, and what is the result?"
+  },
+  {
+   "sceneId": "seg_02_s3",
+   "plannedSeconds": 8.0,
+   "measuredSeconds": 8.0,
+   "afterSentence": 1,
+   "question": ", let's test our understanding: is the state ket plus an eigenvector of Pauli Z?"
+  },
+  {
+   "sceneId": "seg_03_s3",
+   "plannedSeconds": 15.0,
+   "measuredSeconds": 15.0,
+   "afterSentence": 1,
+   "question": "e eigenvalues of Pauli Z using the exact same characteristic determinant method?"
+  },
+  {
+   "sceneId": "seg_04_s3",
+   "plannedSeconds": 12.0,
+   "measuredSeconds": 12.0,
+   "afterSentence": 2,
+   "question": "Pause the video if you need more time."
+  },
+  {
+   "sceneId": "seg_05_s3",
+   "plannedSeconds": 12.0,
+   "measuredSeconds": 12.0,
+   "afterSentence": 1,
+   "question": "erimental result: what happens if we measure observable X on the state ket plus?"
+  },
+  {
+   "sceneId": "seg_06_s3",
+   "plannedSeconds": 10.0,
+   "measuredSeconds": 10.0,
+   "afterSentence": 1,
+   "question": " order: which two-qubit state combination does the third vector entry represent?"
+  },
+  {
+   "sceneId": "seg_07_s3",
+   "plannedSeconds": 8.0,
+   "measuredSeconds": 8.0,
+   "afterSentence": 1,
+   "question": "is state: is the vector with four equal entries of one half a separable product?"
+  },
+  {
+   "sceneId": "seg_08_s3",
+   "plannedSeconds": 15.0,
+   "measuredSeconds": 15.0,
+   "afterSentence": 1,
+   "question": "f Hilbert space: how many matrix entries are needed to describe just ten qubits?"
+  },
+  {
+   "sceneId": "seg_09_s2",
+   "plannedSeconds": 15.0,
+   "measuredSeconds": 15.0,
+   "afterSentence": 1,
+   "question": "Quick check: what is zero point six, zero point eight, tensor one, zero?"
+  },
+  {
+   "sceneId": "module_revision",
+   "plannedSeconds": 30.0,
+   "measuredSeconds": 30.0,
+   "afterSentence": 2,
+   "question": "Pause the video and answer them all, then play on to check."
+  }
+ ],
+ "stills": "output/redesign_24-12-26/stills/B1_04/ (10 mid-hold frames)",
+ "passed": true
+}

@@ -138,10 +138,15 @@
    "sources": [
     "Slide 14"
    ],
-   "narration": "Now, notice what happens when we simplify higher powers: what is i to the seventh power? Seven breaks into four plus three. The four-step lap resets to one, leaving i cubed, which evaluates directly to minus i.",
+   "narration": "Grab a pen for this one. Now, notice what happens when we simplify higher powers: what is i to the seventh power? Here is the reasoning. Seven breaks into four plus three. The four-step lap resets to one, leaving i cubed, which evaluates directly to minus i. If you chose something else, compare your reasoning with these steps. The key point: Powers of i cycle: i, −1, −i, 1. Next up: The Complex Plane.",
    "id": "seg_02_s3",
    "section": "The Imaginary Unit",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "holdAfter": 1,
+   "holdText": "Grab a pen for this one. Now, notice what happens when we simplify higher powers: what is i to the seventh power?",
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "complex_plane",
@@ -207,10 +212,15 @@
    "sources": [
     "Slide 12"
    ],
-   "narration": "Where on this plane would minus two i sit? The real part is zero, so there is no movement across. The imaginary part is minus two, dropping straight down on the vertical axis.",
+   "narration": "Here is a question for you. Where on this plane would minus two i sit? Let's see. The real part is zero, so there is no movement across. The imaginary part is minus two, dropping straight down on the vertical axis. If that matches your answer, great. So, remember: Plot a across, b up. Keep this in mind as we move on to Adding and Multiplying.",
    "id": "seg_03_s3",
    "section": "The Complex Plane",
-   "durationInSeconds": 17
+   "durationInSeconds": 17,
+   "holdAfter": 1,
+   "holdText": "Here is a question for you. Where on this plane would minus two i sit?",
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": true
   },
   {
    "type": "equation_build",
@@ -288,10 +298,15 @@
    "sources": [
     "Slide 13"
    ],
-   "narration": "Let's see how multiplication works in practice: what is one plus i squared? Expanding the brackets gives one plus two i plus i squared. Since i squared is minus one, the real parts cancel out, leaving exactly two i.",
+   "narration": "Work this one out yourself first. Let's see how multiplication works in practice: what is one plus i squared? Pause the video if you need more time. Let's work through it together. Expanding the brackets gives one plus two i plus i squared. Since i squared is minus one, the real parts cancel out, leaving exactly two i. If you chose a different answer, let's trace that step together. The takeaway: Add part by part. Our next topic: Conjugate and Magnitude.",
    "id": "seg_04_s3",
    "section": "Adding and Multiplying",
-   "durationInSeconds": 20
+   "durationInSeconds": 20,
+   "holdAfter": 2,
+   "holdText": "Work this one out yourself first. Let's see how multiplication works in practice: what is one plus i squared? Pause the video if you need more time.",
+   "thinkSeconds": 20,
+   "invitePause": true,
+   "refersToVisual": false
   },
   {
    "type": "conjugate_motion",
@@ -360,10 +375,15 @@
    "sources": [
     "Slide 13"
    ],
-   "narration": "Now, let's look at division: what is one divided by one plus i? We multiply both numerator and denominator by the complex conjugate, one minus i. The denominator simplifies to two, giving zero point five minus zero point five i.",
+   "narration": "Here is a calculation to try. Now, let's look at division: what is one divided by one plus i? Take your time, and pause the video if you need to. Let's check. We multiply both numerator and denominator by the complex conjugate, one minus i. The denominator simplifies to two, giving zero point five minus zero point five i. If you reached this answer, well done. Keep this in mind: Division: multiply top and bottom by the conjugate. Next: Angles, Sine and Cosine.",
    "id": "seg_05_s3",
    "section": "Conjugate and Magnitude",
-   "durationInSeconds": 20
+   "durationInSeconds": 20,
+   "holdAfter": 2,
+   "holdText": "Here is a calculation to try. Now, let's look at division: what is one divided by one plus i? Take your time, and pause the video if you need to.",
+   "thinkSeconds": 20,
+   "invitePause": true,
+   "refersToVisual": false
   },
   {
    "type": "unit_circle_motion",
@@ -427,10 +447,15 @@
    "sources": [
     "Slide 17"
    ],
-   "narration": "Now, test your geometric intuition: at ninety degrees, what are cosine and sine? A ninety-degree quarter-turn points straight to the top of the unit circle. Its horizontal reach is zero, so cosine is zero, while its vertical height is one, giving sine equal to one.",
+   "narration": "Try this one yourself. Now, test your geometric intuition: at ninety degrees, what are cosine and sine? Here is the reasoning. A ninety-degree quarter-turn points straight to the top of the unit circle. Its horizontal reach is zero, so cosine is zero, while its vertical height is one, giving sine equal to one. Next up: Euler’s Formula and Polar Form.",
    "id": "seg_06_s3",
    "section": "Angles, Sine and Cosine",
-   "durationInSeconds": 23
+   "durationInSeconds": 23,
+   "holdAfter": 1,
+   "holdText": "Try this one yourself. Now, test your geometric intuition: at ninety degrees, what are cosine and sine?",
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "unit_circle_motion",
@@ -501,10 +526,15 @@
    "sources": [
     "Slide 17"
    ],
-   "narration": "Now, consider the phase angle: what angle does one plus i make? Both a and b equal one, so tangent theta is one. That places our angle theta at pi over four, or exactly forty-five degrees.",
+   "narration": "Let's do a short calculation. Now, consider the phase angle: what angle does one plus i make? Pause the video if you need more time. Let's see. Both a and b equal one, so tangent theta is one. That places our angle theta at pi over four, or exactly forty-five degrees. If you got that, nicely done. So, remember: Always magnitude 1. Keep this in mind as we move on to Multiplying Rotates.",
    "id": "seg_07_s3",
    "section": "Euler’s Formula and Polar Form",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "holdAfter": 2,
+   "holdText": "Let's do a short calculation. Now, consider the phase angle: what angle does one plus i make? Pause the video if you need more time.",
+   "thinkSeconds": 20,
+   "invitePause": true,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -579,10 +609,15 @@
     "Slide 17",
     "Slide 19"
    ],
-   "narration": "Notice how elegant this is using angles: what is one plus i squared? The number has magnitude root two and angle forty-five degrees. Squaring doubles the angle to ninety degrees and squares the length to two, landing precisely on two i.",
+   "narration": "Work this one out yourself first. Notice how elegant this is using angles: what is one plus i squared? Let's work through it together. The number has magnitude root two and angle forty-five degrees. Squaring doubles the angle to ninety degrees and squares the length to two, landing precisely on two i. If you chose something else, compare your reasoning with these steps. Our next topic: Why Quantum Needs Complex Numbers.",
    "id": "seg_08_s3",
    "section": "Multiplying Rotates",
-   "durationInSeconds": 21
+   "durationInSeconds": 21,
+   "holdAfter": 1,
+   "holdText": "Work this one out yourself first. Notice how elegant this is using angles: what is one plus i squared?",
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": true
   },
   {
    "type": "comparison",
@@ -672,10 +707,15 @@
     "Slide 15",
     "Slide 19"
    ],
-   "narration": "Consider this fundamental distinction: why cannot classical probabilities cancel? Real probabilities are strictly non-negative, so they only accumulate. In quantum mechanics, complex amplitudes carry phase angles, allowing opposite signs to subtract and cancel destructively to zero.",
+   "narration": "Explain this to yourself first. Consider this fundamental distinction: why cannot classical probabilities cancel? Pause the video if you need more time. Let's check. Real probabilities are strictly non-negative, so they only accumulate. In quantum mechanics, complex amplitudes carry phase angles, allowing opposite signs to subtract and cancel destructively to zero. Keep this in mind: Phase decides how amplitudes combine. Now let's pull the whole class together.",
    "id": "seg_09_s3",
    "section": "Why Quantum Needs Complex Numbers",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "holdAfter": 2,
+   "holdText": "Explain this to yourself first. Consider this fundamental distinction: why cannot classical probabilities cancel? Pause the video if you need more time.",
+   "thinkSeconds": 12,
+   "invitePause": true,
+   "refersToVisual": true
   },
   {
    "type": "equation_build",
@@ -726,10 +766,15 @@
     "Slide 15",
     "Slide 16"
    ],
-   "narration": "Quick check: what is the size of three plus four i? Square three and four to get nine and sixteen, summing to twenty-five. The square root is five.",
+   "narration": "Let's finish with a challenge that uses today's ideas. Quick check: what is the size of three plus four i? Pause the video if you need more time. Here is the reasoning. Square three and four to get nine and sixteen, summing to twenty-five. The square root is five. If you chose a different answer, let's trace that step together.",
    "id": "seg_10_s2",
    "section": "Recap",
-   "durationInSeconds": 14
+   "durationInSeconds": 14,
+   "holdAfter": 2,
+   "holdText": "Let's finish with a challenge that uses today's ideas. Quick check: what is the size of three plus four i? Pause the video if you need more time.",
+   "thinkSeconds": 20,
+   "invitePause": true,
+   "refersToVisual": false
   },
   {
    "type": "outro",

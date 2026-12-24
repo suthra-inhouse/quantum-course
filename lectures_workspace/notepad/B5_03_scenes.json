@@ -15,6 +15,20 @@
    "durationInSeconds": 14
   },
   {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "f = θ², θ = 2, η = 0.25:  next θ?",
+   "steps": [
+    "f'(2) = 2 × 2 = 4",
+    "θ = 2 − 0.25 × 4 = 1"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "narration": "Before we start, a quick look back at last class. Quick check: f is theta squared, theta is two, and eta is a quarter. What is the next theta? Let's work through it together. The slope at two is four. So the next value is two minus a quarter times four, which is one."
+  },
+  {
    "type": "comparison",
    "beat": "intuition",
    "sources": [
@@ -123,16 +137,19 @@
     "Slow gates and extra error-handling act like huge constants",
     "They can delay any practical advantage"
    ],
-   "narration": "Pause: does better Big-O always mean faster in practice? No, because Big-O ignores constant factors. For quantum computers, slow gates and the extra work of handling errors act like huge constants. They can delay any practical advantage.",
+   "narration": "Yes or no: decide before the reveal. Does better Big-O always mean faster in practice? Let's see. No, because Big-O ignores constant factors. For quantum computers, slow gates and the extra work of handling errors act like huge constants. They can delay any practical advantage. So, remember: Constants matter in practice. Keep this in mind as we move on to P and NP.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_02_s3",
    "section": "Big-O Notation",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -196,16 +213,19 @@
     "A fast method for one gives all of NP",
     "So it would prove P = NP"
    ],
-   "narration": "Pause: suppose someone finds a fast method for one N P complete problem. What follows? These problems are all linked to each other. A fast method for one gives a fast method for all of N P. So it would prove that P equals N P.",
+   "narration": "Here is a prediction for you to make. Suppose someone finds a fast method for one N P complete problem. What follows? Let's work through it together. These problems are all linked to each other. A fast method for one gives a fast method for all of N P. So it would prove that P equals N P. If that matches your answer, great. The takeaway: P: solvable efficiently; NP: checkable efficiently. Our next topic: BQP and Kinds of Speedup.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_03_s3",
    "section": "P and NP",
-   "durationInSeconds": 23
+   "durationInSeconds": 23,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -268,16 +288,19 @@
     "If it is already fast, the gain is tiny",
     "Overheads may leave no benefit at all"
    ],
-   "narration": "Pause: someone claims a quadratic speedup on a problem classical computers already solve quickly. What should you ask? First ask what the best classical method is. If it is already fast, the gain is tiny. And hardware overheads may leave no benefit at all.",
+   "narration": "Let's check that this idea is clear. someone claims a quadratic speedup on a problem classical computers already solve quickly. What should you ask? Let's check. First ask what the best classical method is. If it is already fast, the gain is tiny. And hardware overheads may leave no benefit at all. Keep this in mind: BQP contains factoring and quantum simulation. Next: Python Essentials.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_04_s3",
    "section": "BQP and Kinds of Speedup",
-   "durationInSeconds": 22
+   "durationInSeconds": 22,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "code_snippet",
@@ -335,16 +358,19 @@
     "It prints 1 × 1, then 2 × 2, then 3 × 3",
     "Output: 1, 4, 9"
    ],
-   "narration": "Pause: what does this loop print? It runs once for each item in the list. It prints one times one, then two times two, then three times three. So the output is one, four, nine.",
+   "narration": "Read the code carefully. What does this loop print? Here is the reasoning. It runs once for each item in the list. It prints one times one, then two times two, then three times three. So the output is one, four, nine. If your answer was different, look for the step where it changed. The key point: Variables, lists and loops. Next up: Dictionaries and Functions.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_05_s3",
    "section": "Python Basics",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "code_snippet",
@@ -399,16 +425,19 @@
     "'0': 300 / 1000 = 0.3",
     "'1': 700 / 1000 = 0.7"
    ],
-   "narration": "Pause: what does our function return for three hundred zeros and seven hundred ones? The total is one thousand. Zero gets three hundred over a thousand, zero point three. And one gets zero point seven.",
+   "narration": "Let's do a short calculation. What does our function return for three hundred zeros and seven hundred ones? Let's see. The total is one thousand. Zero gets three hundred over a thousand, zero point three. And one gets zero point seven. If you got that, nicely done. So, remember: Counts arrive as dictionaries. Keep this in mind as we move on to NumPy Arrays.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_06_s3",
    "section": "Dictionaries and Functions",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "code_snippet",
@@ -466,16 +495,19 @@
     "Squared sizes: [0, 1]",
     "Prints [0 1]: always result 1"
    ],
-   "narration": "Pause: what prints if we replace H with the matrix X? X times ket zero is zero, one. Its squared sizes are zero and one. So the code prints zero, one: result one every time.",
+   "narration": "Here is a question for you. What prints if we replace H with the matrix X? Let's work through it together. X times ket zero is zero, one. Its squared sizes are zero and one. So the code prints zero, one: result one every time. The takeaway: np.array makes vectors and matrices. Our next topic: More Linear Algebra in NumPy.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_07_s3",
    "section": "NumPy Arrays",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "code_snippet",
@@ -530,16 +562,19 @@
     "The tensor product multiplies sizes",
     "Result: a 4 × 4 matrix"
    ],
-   "narration": "Pause: what shape is np dot kron of X and I? X is two by two, and so is I. The tensor product multiplies the sizes. So the result is a four by four matrix, acting on two qubits.",
+   "narration": "Read the code carefully. What shape is np dot kron of X and I? Let's check. X is two by two, and so is I. The tensor product multiplies the sizes. So the result is a four by four matrix, acting on two qubits. If that matches your answer, great. Keep this in mind: np.kron builds tensor products. Next: Plotting with Matplotlib.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_08_s3",
    "section": "More Linear Algebra in NumPy",
-   "durationInSeconds": 20
+   "durationInSeconds": 20,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "code_snippet",
@@ -595,16 +630,19 @@
     "Problems like reversed bit order stand out",
     "Readers can judge the result at a glance"
    ],
-   "narration": "Pause: why plot the ideal prediction next to the measured data? The gap between them shows the effect of noise. Mistakes, like a reversed bit order, stand out at once. And readers can judge the result at a glance.",
+   "narration": "Explain this to yourself first. Why plot the ideal prediction next to the measured data? Here is the reasoning. The gap between them shows the effect of noise. Mistakes, like a reversed bit order, stand out at once. And readers can judge the result at a glance. The key point: Bar charts for counts; line plots for training. Next up: Notebooks and Reproducibility.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_09_s3",
    "section": "Plotting with Matplotlib",
-   "durationInSeconds": 20
+   "durationInSeconds": 20,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -669,16 +707,19 @@
     "Or on a variable defined and later deleted",
     "Fix it until a clean top-to-bottom run works"
    ],
-   "narration": "Pause: a notebook worked yesterday, but fails after restart and run all. Why? It probably depended on cells run out of order. Or on a variable that was defined and later deleted. Fix it until a clean run from top to bottom works.",
+   "narration": "Time to spot the problem. A notebook worked yesterday, but fails after restart and run all. Why? Let's see. It probably depended on cells run out of order. Or on a variable that was defined and later deleted. Fix it until a clean run from top to bottom works. If your answer was different, look for the step where it changed. So, remember: Notebooks mix code, output and explanation; Colab needs no install. Now let's pull the whole class together.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_10_s3",
    "section": "Notebooks and Reproducibility",
-   "durationInSeconds": 22
+   "durationInSeconds": 22,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -726,10 +767,50 @@
     "total = 250 + 750 = 1000",
     "P(1) = 750 / 1000 = 0.75"
    ],
-   "narration": "Quick check: two hundred fifty zeros and seven hundred fifty ones. What is the probability of one? The total is one thousand. So it is seven hundred fifty over a thousand, zero point seven five.",
+   "narration": "Here is your end-of-class challenge. Quick check: two hundred fifty zeros and seven hundred fifty ones. What is the probability of one? Take your time, and pause the video if you need to. Let's work through it together. The total is one thousand. So it is seven hundred fifty over a thousand, zero point seven five. If you got that, nicely done.",
    "id": "seg_11_s2",
    "section": "Recap",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 20,
+   "invitePause": true,
+   "refersToVisual": false,
+   "subheading": "counts = {'0': 250, '1': 750}:  P(1) = ?"
+  },
+  {
+   "id": "module_revision",
+   "type": "module_revision",
+   "section": "Module Revision",
+   "heading": "B5 Module Revision",
+   "subheading": "Computing Toolkit: Logic, Optimization & Python",
+   "revisionItems": [
+    {
+     "question": "Toffoli on (1, 0, 1) = ?",
+     "answer": "Target unchanged: (1, 0, 1)",
+     "steps": [
+      "ab = 1 × 0 = 0",
+      "Target unchanged: (1, 0, 1)"
+     ]
+    },
+    {
+     "question": "f = θ², θ = 2, η = 0.25:  next θ?",
+     "answer": "θ = 2 − 0.25 × 4 = 1",
+     "steps": [
+      "f'(2) = 2 × 2 = 4",
+      "θ = 2 − 0.25 × 4 = 1"
+     ]
+    },
+    {
+     "question": "counts = {'0': 250, '1': 750}:  P(1) = ?",
+     "answer": "P(1) = 750 / 1000 = 0.75",
+     "steps": [
+      "total = 250 + 750 = 1000",
+      "P(1) = 750 / 1000 = 0.75"
+     ]
+    }
+   ],
+   "thinkSeconds": 30,
+   "invitePause": true,
+   "narration": "That completes this module. Before the next one, here are 3 revision questions, one from each class. Pause the video and answer them all, then play on to check. Question 1: Target unchanged: (1, 0, 1). Question 2: θ = 2 − 0.25 × 4 = 1. Question 3: P(1) = 750 / 1000 = 0.75."
   },
   {
    "type": "outro",

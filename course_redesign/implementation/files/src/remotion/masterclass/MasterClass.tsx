@@ -50,6 +50,9 @@ export interface MasterClassProps {
   fullStagePresenter?: boolean;
   /** D5: scenes that show the prominent presenter (from render_masterclass.ts); default = first and last scene */
   prominentScenes?: boolean[];
+  /** User request 2026-12-24: the prominent presenter while she asks each knowledge-check question and during its
+   * thinking pause (the check segment); she returns to the inset when the answer is revealed. */
+  prominentChecks?: boolean;
 }
 
 const MODE: Record<Mode, { name: string; color: string }> = {
@@ -89,8 +92,9 @@ const stageRect = (layout: Layout, isOpeningOrOutro = false) => {
 
 type Segment = { scene: number; from: number; layout: Layout; stage?: StageSpec; check?: boolean };
 
-export const MasterClass: React.FC<MasterClassProps> = ({ scenes, cues, specs, notes, voiceLevels = [], photo, fullStagePresenter = true, prominentScenes }) => {
+export const MasterClass: React.FC<MasterClassProps> = ({ scenes, cues, specs, notes, voiceLevels = [], photo, fullStagePresenter = true, prominentScenes, prominentChecks = false }) => {
   const isProminent = (i: number) => (prominentScenes ? Boolean(prominentScenes[i]) : i === 0 || i === scenes.length - 1);
+  const segBig = (sg?: { scene: number; check?: boolean }) => Boolean(sg) && (isProminent(sg!.scene) || (prominentChecks && Boolean(sg!.check)));
   useLocalFonts();
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
@@ -143,7 +147,7 @@ export const MasterClass: React.FC<MasterClassProps> = ({ scenes, cues, specs, n
 
   const renderStage = (sg: Segment | undefined, opacity: number) => {
     if (!sg || sg.layout === 'notebook' || opacity <= 0.01) return null;
-    const r = stageRect(sg.layout, isProminent(sg.scene));
+    const r = stageRect(sg.layout, segBig(sg));
     const sc = scenes[sg.scene];
     const t = timeOf(sg.scene);
     let body: React.ReactNode = null;
@@ -171,7 +175,7 @@ export const MasterClass: React.FC<MasterClassProps> = ({ scenes, cues, specs, n
   const chapter = Math.max(1, plan.sections.indexOf(scene.section) + 1);
   // the hardware background only behind the title (the warm-up recall is a check, not a chapter opening)
   const isChapterOpening = seg.scene === 0 || (seg.scene === 1 && scenes[0]?.section !== scene.section && scene.id !== 'warmup_recall' && !/warm-up/i.test(String(scene.section ?? '')));
-  const isBookend = isProminent(seg.scene);
+  const isBookend = segBig(seg);
   const sceneTitle = scene.heading ?? scene.title ?? scene.headline ?? '';
 
   return (
@@ -218,7 +222,7 @@ export const MasterClass: React.FC<MasterClassProps> = ({ scenes, cues, specs, n
 
       {/* Presenter: prominent for intro/outro (left of stage), small inset in reserved bottom-left margin during detailed work (no equalizers, no zoom loop) */}
       {(() => {
-        const prevBookend = isProminent(prevSeg?.scene ?? seg.scene);
+        const prevBookend = segBig(prevSeg ?? seg);
         const p0 = prevBookend ? 1 : 0;
         const p1 = isBookend ? 1 : 0;
         const bp = L(p0, p1);

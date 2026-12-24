@@ -15,6 +15,20 @@
    "durationInSeconds": 15
   },
   {
+   "id": "warmup_recall",
+   "type": "pause_question",
+   "section": "Warm-up",
+   "heading": "From last class",
+   "subheading": "|+⟩|+⟩ → CNOT → H on control → ?",
+   "steps": [
+    "Eigenvalue +1: no sign kicked back",
+    "Control stays |+⟩, so H gives 0"
+   ],
+   "thinkSeconds": 8,
+   "invitePause": false,
+   "narration": "Let us warm up with one question from last class. Quick check: now the target is ket plus instead of ket minus. What does the control read? Let's see. X leaves ket plus unchanged, with eigenvalue plus one. So no sign is kicked back, and the control reads zero."
+  },
+  {
    "type": "comparison",
    "beat": "intuition",
    "sources": [
@@ -146,16 +160,19 @@
     "Column 2: CNOT",
     "Depth 2, before measurement"
    ],
-   "narration": "Pause: how many time steps does this circuit take before measurement? The first column holds H and X together. The second holds the CNOT. So the depth is two, and parallel gates kept it short, which matters on noisy hardware.",
+   "narration": "Here is a calculation to try. How many time steps does this circuit take before measurement? Let's check. The first column holds H and X together. The second holds the CNOT. So the depth is two, and parallel gates kept it short, which matters on noisy hardware. If you chose something else, compare your reasoning with these steps. Keep this in mind: One wire per qubit; time left to right. Next: Control Dots and ⊕.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_02_s3",
    "section": "Wires, Gates and Time",
-   "durationInSeconds": 20
+   "durationInSeconds": 20,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "circuit",
@@ -225,16 +242,19 @@
     "X applied only if both are 1",
     "A Toffoli gate"
    ],
-   "narration": "Pause: a diagram shows dots on qubits zero and one, joined to a circled plus on qubit two. What gate is it? Two controls are joined to one target. X is applied only if both controls are one. So it is a Toffoli gate.",
+   "narration": "Think about what this circuit does. a diagram shows dots on qubits zero and one, joined to a circled plus on qubit two. What gate is it? Here is the reasoning. Two controls are joined to one target. X is applied only if both controls are one. So it is a Toffoli gate. If that matches your answer, great. Next up: Measurement and Classical Bits.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_03_s3",
    "section": "Control Dots and ⊕",
-   "durationInSeconds": 22
+   "durationInSeconds": 22,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "circuit",
@@ -301,16 +321,19 @@
     "They assume every qubit is measured at the end",
     "Always check which qubits are read"
    ],
-   "narration": "Pause: a paper's diagram shows no meters at all. What should you assume? Some diagrams simply omit measurements. They assume every qubit is measured at the end. When interpreting results, always check which qubits are read.",
+   "narration": "Before we move on, let me ask you something. a paper's diagram shows no meters at all. What should you assume? Let's see. Some diagrams simply omit measurements. They assume every qubit is measured at the end. When interpreting results, always check which qubits are read. So, remember: After measurement the wire is classical. Keep this in mind as we move on to A Circuit Is One Unitary.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_04_s3",
    "section": "Measurement and Classical Bits",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -369,16 +392,19 @@
     "Matrix order is reversed",
     "U = H · X"
    ],
-   "narration": "Pause: a circuit applies X and then H to one qubit. Which matrix product describes it? In time, X comes first and H second. Matrix order is the reverse. So the circuit's matrix is H times X.",
+   "narration": "Let's compare the options. a circuit applies X and then H to one qubit. Which matrix product describes it? Let's work through it together. In time, X comes first and H second. Matrix order is the reverse. So the circuit's matrix is H times X. Our next topic: From Code to Diagram.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_05_s3",
    "section": "A Circuit Is One Unitary",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "code_snippet",
@@ -433,16 +459,19 @@
     "Unitary is 1024 × 1024",
     "About a million entries"
    ],
-   "narration": "Pause: how large is the full unitary for ten qubits? The state has ten twenty-four amplitudes. So the unitary is ten twenty-four by ten twenty-four. That is about a million entries, already unwieldy by hand.",
+   "narration": "Here is a prediction for you to make. How large is the full unitary for ten qubits? Let's check. The state has ten twenty-four amplitudes. So the unitary is ten twenty-four by ten twenty-four. That is about a million entries, already unwieldy by hand. If you got that, nicely done. Keep this in mind: Diagrams, code and matrices describe the same circuit. Next: What Universality Means.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_06_s3",
    "section": "From Code to Diagram",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -503,16 +532,19 @@
     "If they are universal, any algorithm can run",
     "Compilers translate everything into them"
    ],
-   "narration": "Pause: why do hardware builders care about universality? A device offers only a few native gates. If those gates are universal, any algorithm can run on it. And compilers can translate every circuit into them.",
+   "narration": "Say it in your own words before the reveal. Why do hardware builders care about universality? Here is the reasoning. A device offers only a few native gates. If those gates are universal, any algorithm can run on it. And compilers can translate every circuit into them. The key point: Approximate any unitary within ε.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_07_s3",
    "section": "What Universality Means",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 12,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -577,16 +609,19 @@
     "Clifford circuits can be simulated classically",
     "No: it needs a non-Clifford gate like T"
    ],
-   "narration": "Pause: is the set H, S and CNOT universal? All three are Clifford gates. Clifford circuits can be simulated efficiently on a classical computer. So no, the set needs a non-Clifford gate such as T.",
+   "narration": "Let's compare the options. Is the set H, S and CNOT universal? Let's see. All three are Clifford gates. Clifford circuits can be simulated efficiently on a classical computer. So no, the set needs a non-Clifford gate such as T. So, remember: H, S, CNOT generate the Clifford group; adding T makes it universal. Keep this in mind as we move on to The Gottesman–Knill Theorem.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_08_s3",
    "section": "Clifford + T",
-   "durationInSeconds": 18
+   "durationInSeconds": 18,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "comparison",
@@ -650,16 +685,19 @@
     "A classical computer can match it",
     "The claim must be wrong"
    ],
-   "narration": "Pause: someone claims quantum advantage with a circuit of only H, S and CNOT gates. What do you conclude? It uses only Clifford gates. So a classical computer can reproduce it just as fast. The claim must be wrong.",
+   "narration": "Let's check that this idea is clear. someone claims quantum advantage with a circuit of only H, S and CNOT gates. What do you conclude? Let's work through it together. It uses only Clifford gates. So a classical computer can reproduce it just as fast. The claim must be wrong. The takeaway: Clifford circuits are classically simulable, even 1000 qubits. Our next topic: Solovay–Kitaev: Efficient Approximation.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_09_s3",
    "section": "The Gottesman–Knill Theorem",
-   "durationInSeconds": 20
+   "durationInSeconds": 20,
+   "thinkSeconds": 10,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "math_formula",
@@ -725,16 +763,19 @@
     "50 × 100 = 5000",
     "About 5000 T gates just for rotations"
    ],
-   "narration": "Pause: an algorithm needs fifty arbitrary rotations, each at precision ten to the minus ten. How many T gates is that? About one hundred each. Fifty times one hundred gives five thousand T gates, just for rotations.",
+   "narration": "Here is a calculation to try. an algorithm needs fifty arbitrary rotations, each at precision ten to the minus ten. How many T gates is that? Let's check. About one hundred each. Fifty times one hundred gives five thousand T gates, just for rotations. If your answer was different, look for the step where it changed. Keep this in mind: Cost grows polylogarithmically. Let's bring everything from this class together.",
    "stageCues": [
-    0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "id": "seg_10_s3",
    "section": "Solovay–Kitaev: Efficient Approximation",
-   "durationInSeconds": 19
+   "durationInSeconds": 19,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false
   },
   {
    "type": "equation_build",
@@ -781,10 +822,14 @@
     "Time: (H ⊗ I), CNOT, (I ⊗ Z)",
     "U = (I ⊗ Z) · CNOT · (H ⊗ I)"
    ],
-   "narration": "Quick check: H on qubit zero, then a CNOT, then Z on qubit one. What is the circuit's matrix? In time, the order is H tensor I, CNOT, then I tensor Z. Reversed, U is I tensor Z, times CNOT, times H tensor I.",
+   "narration": "Here is your end-of-class challenge. Quick check: H on qubit zero, then a CNOT, then Z on qubit one. What is the circuit's matrix? Here is the reasoning. In time, the order is H tensor I, CNOT, then I tensor Z. Reversed, U is I tensor Z, times CNOT, times H tensor I. If you got that, nicely done.",
    "id": "seg_11_s2",
    "section": "Recap",
-   "durationInSeconds": 22
+   "durationInSeconds": 22,
+   "thinkSeconds": 15,
+   "invitePause": false,
+   "refersToVisual": false,
+   "subheading": "H on q0, then CNOT, then Z on q1:  U = ?"
   },
   {
    "type": "outro",
